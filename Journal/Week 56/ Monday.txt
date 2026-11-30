@@ -1,0 +1,111 @@
+Journal Entry – November 30, 2026 | Week 56, Day 1
+==================================================
+
+ROBOTICS ROADMAP
+--------------------------------------------------
+Topic Studied:
+- Rotation Matrices
+
+Progress:
+- Learned how to apply Rodrigues' Formula to represent rotations in three-dimensional space
+
+Definitions:
+- Rotation Matrix:
+  A special matrix used to describe the orientation of an object or coordinate frame in 3D space. Rotation matrices preserve distances and angles during a rotation.
+
+- Axis of Rotation:
+  The imaginary line about which a body rotates.
+
+- Rodrigues' Formula:
+  A mathematical method used to compute the rotation matrix associated with a rotation about a specified axis by a given angle. It provides a compact way to describe 3D rotational motion and is widely used in robotics, computer vision, and kinematics.
+
+Key Takeaways:
+1. Rotation matrices provide a convenient way to represent and combine rotations.
+2. Rodrigues' Formula converts an axis-angle representation into a rotation matrix.
+3. Understanding rotations is fundamental for describing robot motion and orientation.
+
+Next Steps:
+1. Understand the derivation of Rodrigues' Formula
+2. Watch Chapter 3 video lectures from Modern Robotics
+
+Time Spent:
+- 1 hour
+
+--------------------------------------------------
+
+PROJECTS
+--------------------------------------------------
+Project:
+- Reverse Engineering a Three-Phase Induction Motor
+
+Work Completed:
+- Understood how to use Mohr's Circle to determine principal stresses and principal strains
+
+Definitions:
+- Mohr's Circle:
+  A graphical method used in mechanics of materials to determine stresses and strains acting on different planes within a material.
+
+- Principal Stress:
+  The maximum and minimum normal stresses acting on a plane where shear stress is zero.
+
+- Principal Strain:
+  The maximum and minimum normal strains occurring at a point in a material.
+
+Lessons Learned:
+1. Mohr's Circle simplifies the analysis of complex stress states.
+2. Principal stresses help engineers identify critical loading conditions.
+3. Understanding stress distribution is essential for designing reliable machine components.
+
+Next Steps:
+- Complete Chapter 3
+
+Time Spent:
+- 1 hour 30 minutes
+
+--------------------------------------------------
+
+SKILL DEVELOPMENT
+--------------------------------------------------
+Skill:
+- C++
+
+Progress:
+- Understood functions and arrays
+
+Definitions:
+- Function:
+  A reusable block of code designed to perform a specific task.
+
+- Array:
+  A collection of elements of the same data type stored in contiguous memory locations.
+
+Next Step:
+- Learn about strings and string manipulation
+
+--------------------------------------------------
+
+PROFESSIONAL DEVELOPMENT
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
+
+Outcomes:
+- Replaced a faulty sensor
+- Resolved leakage issues on a Poki machine
+- Successfully changed Poki machine settings from 80 mL to 50 mL
+
+--------------------------------------------------
+
+GENERAL OBSERVATIONS
+--------------------------------------------------
+1. Financial challenges appear to be affecting many people around the world.
+2. Recent reports of cyberattacks on financial institutions highlight the growing importance of cybersecurity professionals and secure digital infrastructure.
+
+--------------------------------------------------
+
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Complete Chapter 3 of Shigley's Mechanical Engineering Design
+2. Finish the Chapter 3 video lectures from Modern Robotics
+
+==================================================
