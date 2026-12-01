@@ -1,0 +1,86 @@
+Journal Entry – December 1, 2026 | Week 56, Day 2
+==================================================
+
+ROBOTICS ROADMAP
+--------------------------------------------------
+Topic Studied:
+- Rodrigues' Rotation Formula
+
+Definition:
+- Rodrigues' Rotation Formula:
+  A mathematical formula used to rotate a vector about a specified axis by a given angle. It provides a compact way to compute three-dimensional rotations and forms the basis for many robotics, computer vision, and aerospace applications.
+
+Key Concepts:
+- Rotation Axis:
+  A unit vector that defines the direction about which a rotation occurs.
+
+- Rotation Angle:
+  The amount of rotation measured in degrees or radians.
+
+- Axis-Angle Representation:
+  A method of describing a rotation using a rotation axis and a rotation angle.
+
+Key Takeaways:
+1. Rodrigues' Formula converts an axis-angle representation into a rotation operation.
+2. It provides an efficient alternative to performing multiple coordinate transformations.
+3. Understanding Rodrigues' Formula is important for robot kinematics, motion planning, and orientation control.
+
+Next Step:
+- Complete the Chapter 3 video lectures from Modern Robotics
+
+Time Spent:
+- 45 minutes
+
+--------------------------------------------------
+
+PROJECTS
+--------------------------------------------------
+Project:
+- Reverse Engineering a Three-Phase Induction Motor
+
+Work Completed:
+- Studied Torsion from Shigley's Mechanical Engineering Design
+
+Definitions:
+- Torsion:
+  The twisting of a structural member caused by an applied torque.
+
+- Torque:
+  A rotational force that tends to cause an object to rotate about an axis.
+
+- Shear Stress:
+  The stress developed within a material when forces act parallel to a surface.
+
+Key Takeaways:
+1. Circular shafts primarily experience shear stress when subjected to torsion.
+2. Higher torque generally results in higher torsional stress.
+3. Torsion analysis is essential for designing shafts used in motors, gears, and power transmission systems.
+
+Next Steps:
+- Complete Chapter 3
+
+Time Spent:
+- 1 hour
+
+--------------------------------------------------
+
+PROFESSIONAL DEVELOPMENT
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
+
+Outcomes:
+- Replaced a broken cutting blade on a Poki machine
+- Replaced a faulty sensor
+
+Lessons Learned:
+- Properly functioning sensors and cutting mechanisms are critical to maintaining production efficiency and product quality.
+
+--------------------------------------------------
+
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Complete Chapter 3 of Shigley's Mechanical Engineering Design
+2. Finish the Chapter 3 video lectures from Modern Robotics
+
+==================================================
