@@ -1,0 +1,106 @@
+Study Notes — Wednesday, December 2, 2026
+
+============================================================
+MACHINE DESIGN
+============================================================
+
+Main Objectives
+1. Understand how machine components function.
+2. Design machine components so that they perform their intended functions safely and without failure.
+
+------------------------------------------------------------
+PREREQUISITE TOPICS
+------------------------------------------------------------
+
+1. Statics of Rigid Bodies
+2. Mechanics of Materials
+3. Analysis of Loads and Stresses
+4. Deformation of Prismatic Members Under Basic Loading Conditions
+
+------------------------------------------------------------
+IMPORTANT ADVICE
+------------------------------------------------------------
+
+Before performing stress, strain, or deflection analysis, it is essential to understand the nature of the forces acting on the member.
+
+A proper understanding of loading conditions helps in selecting the correct analysis method and prevents errors in design calculations.
+
+------------------------------------------------------------
+STATIC EQUILIBRIUM
+------------------------------------------------------------
+
+Definition:
+A body is said to be in static equilibrium when it remains at rest and the resultant force and resultant moment acting on it are zero.
+
+Conditions for Equilibrium:
+
+1. ΣF = 0
+   The sum of all external forces acting on the body must be zero.
+
+2. ΣM = 0
+   The sum of all moments acting on the body must be zero.
+
+Where:
+- F = Forces acting on the member.
+- M = Moments acting on the member.
+
+------------------------------------------------------------
+SIGN CONVENTIONS
+------------------------------------------------------------
+
+Moments:
+- Clockwise moments are taken as positive.
+- Anti-clockwise moments are taken as negative.
+
+(Note: Some textbooks use the opposite convention. Always remain consistent within a given analysis.)
+
+Shear Force:
+- Upward shear force is positive.
+- Downward shear force is negative.
+
+------------------------------------------------------------
+FUNDAMENTAL RELATIONSHIPS
+------------------------------------------------------------
+
+1. Relationship Between Shear Force and Bending Moment
+
+   V = dM/dx
+
+Where:
+- V = Shear force
+- M = Bending moment
+- x = Distance along the beam
+
+Interpretation:
+The shear force at a section is equal to the rate of change of bending moment with respect to distance.
+
+------------------------------------------------------------
+
+2. Relationship Between Load Intensity and Shear Force
+
+   q = dV/dx
+
+Where:
+- q = Distributed load intensity (N/m)
+- V = Shear force
+- x = Distance along the beam
+
+Interpretation:
+The load intensity at a section is equal to the rate of change of shear force with respect to distance.
+
+------------------------------------------------------------
+
+SUMMARY
+------------------------------------------------------------
+
+Static Equilibrium:
+   ΣF = 0
+   ΣM = 0
+
+Beam Relationships:
+   V = dM/dx
+   q = dV/dx
+
+Positive Sign Convention:
+   - Upward shear = Positive
+   - Clockwise moment = Positive
