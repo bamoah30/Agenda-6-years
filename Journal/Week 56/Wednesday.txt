@@ -1,0 +1,66 @@
+Journal Entry – November 2, 2026
+Week 56, Day 3
+
+
+ROBOTICS ROADMAP
+Topic Studied: Representarion of Transformation and  Motion of Rigid bodies 
+
+Progress: Completely watched youtube videos on Chapter 3 of Modern Robotics
+
+Next Step: Read Chapter 3 of the book
+
+Key Takeaway (optional):
+1. exp : 
+a. so(3) --->SO(3) ( Special orthogonal group , dim 3)[ It's transpose is equal to it's inverse)
+b . se(3) --->SE(3) (special euclidean group, dim 3) [ it's transpose = -1( it's inverse]
+NB: log does the opposite 
+
+Properties of Rotational matrix:
+1. It is closure under multiplication
+2. It's associative
+3. It's not communitative
+4. It's determinant is either 1 or -1
+
+Time Spent:
+1 hr
+
+
+
+PROJECTS
+Project: Three Phase Inducrion Motor
+
+Work Completed:
+-Re-reading Chapter 3 with new resolve: trying  to emulate each equatiin with C++
+
+Next Steps: Read 3.4
+
+Time Spent:
+1hr
+
+Skills: Mastering C++
+Course: Introduction to C++, MIT
+Topic: Class and Functions in C++
+Lessons:
+1. Class is a way of defining your own data tyle in c++
+2.Construct is a method in a function that run when the class is instanciated .
+
+PROFESSIONAL DEVELOPMENT
+Activity: Worked at Palate Foods Gh
+
+Outcome: 
+1.Fixed leakahe problems in a poki machine.
+2. Serviced a cam with gear box attached to a shared shaft
+
+
+Lesson :
+1. When bearing wabbles during inspection: it mostly caused by wear out of the bolt or scree joing the bearing to the main component
+
+
+Tomorrow’s Focus:
+1. Finish chapter 3 of Modern Robotics
+2.Complete MIT'S lecture 7
+
+
+
+
+
