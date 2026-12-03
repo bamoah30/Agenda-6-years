@@ -1,23 +1,183 @@
-Thursday, December 3, 2026
-Mohr's Circle:
-Steps:
-1.Draw you the x-axis as the naormal stress axis and y-axis as the shear stress axis.
+Study Notes — Thursday, December 3, 2026
 
-NB: 1.Clockiwise shear is positve and and anticlockwise shear is negative.
-2.Tensile stress is positbe and compressive stress is negative.
+============================================================
+MOHR'S CIRCLE
+============================================================
 
-2.Represent the x-face stresses on your drawn axis with regards to the sign convention. Label it A
+Purpose:
+Mohr's Circle is a graphical method used to determine:
 
-3. Represent the y-face stresses on your axis with regards to the sign convention. Label it B
+- Principal stresses
+- Principal planes
+- Maximum and minimum shear stresses
+- Orientations of stresses on rotated planes
 
-NB: The x-face and y-face are 90° apart but on the axis, they are 180° apart. This means angle on drawn axis are twice angle on object.
+------------------------------------------------------------
+SIGN CONVENTIONS
+------------------------------------------------------------
 
-4. |AB| is the diameter of the circle and where it crosses the stress axis is the center. Draw your circle.
+1. Shear Stress
+   - Clockwise shear stress is positive.
+   - Anticlockwise shear stress is negative.
 
-5.Where the circle intersects the stress axis are the principal stresses.
+2. Normal Stress
+   - Tensile stress is positive.
+   - Compressive stress is negative.
 
-6.The direction of principal stress on the object is the angle that the stress- axis makes with the line AB divided by 2
+------------------------------------------------------------
+CONSTRUCTION OF MOHR'S CIRCLE
+------------------------------------------------------------
 
-7. The maximum  and minmum shear stress are the maximum and minimum points of the circle on the shear-axis.
+Step 1:
+Draw the coordinate axes:
 
-8. The direction of normal stresses with  corresponding to maximum and minimum shear stresses is the angle between Line AB and the vertical diameter of the circle divided by 2.
+- Horizontal axis (σ-axis) → Normal Stress Axis
+- Vertical axis (τ-axis) → Shear Stress Axis
+
+------------------------------------------------------------
+
+Step 2:
+Plot the stress state acting on the x-face according to the chosen sign convention.
+
+Label this point as A.
+
+Coordinates of A:
+
+   A(σx, τxy)
+
+------------------------------------------------------------
+
+Step 3:
+Plot the stress state acting on the y-face according to the chosen sign convention.
+
+Label this point as B.
+
+Coordinates of B:
+
+   B(σy, -τxy)
+
+------------------------------------------------------------
+
+Important Note:
+
+The x-face and y-face on the physical element are separated by 90°.
+
+However, on Mohr's Circle, the corresponding points A and B are separated by 180°.
+
+Therefore:
+
+Angle on Mohr's Circle = 2 × Angle on the Actual Object
+
+or
+
+Physical Angle = (Angle on Mohr's Circle) / 2
+
+------------------------------------------------------------
+
+Step 4:
+Join points A and B.
+
+The line segment AB forms the diameter of Mohr's Circle.
+
+The midpoint of AB is the centre of the circle.
+
+Using this centre and radius, draw the circle.
+
+------------------------------------------------------------
+
+PRINCIPAL STRESSES
+------------------------------------------------------------
+
+Step 5:
+The points where the circle intersects the normal stress (σ) axis represent the principal stresses.
+
+These are:
+
+- σ₁ = Major Principal Stress
+- σ₂ = Minor Principal Stress
+
+At these points:
+
+τ = 0
+
+This means there is no shear stress acting on the principal planes.
+
+------------------------------------------------------------
+
+DIRECTION OF PRINCIPAL PLANES
+------------------------------------------------------------
+
+Step 6:
+The orientation of the principal planes on the actual object is obtained by measuring the angle between:
+
+- Line AB
+- The normal stress axis
+
+The physical angle is:
+
+θp = (Angle measured on Mohr's Circle) / 2
+
+------------------------------------------------------------
+
+MAXIMUM AND MINIMUM SHEAR STRESSES
+------------------------------------------------------------
+
+Step 7:
+The highest and lowest points on the circle correspond to:
+
+- Maximum Shear Stress (τmax)
+- Minimum Shear Stress (−τmax)
+
+These points lie on the shear stress axis.
+
+------------------------------------------------------------
+
+ORIENTATION OF MAXIMUM SHEAR STRESS
+------------------------------------------------------------
+
+Step 8:
+The orientation of the planes carrying maximum and minimum shear stresses is obtained by measuring the angle between:
+
+- Line AB
+- The vertical diameter of the circle
+
+The corresponding physical angle is:
+
+θs = (Angle measured on Mohr's Circle) / 2
+
+------------------------------------------------------------
+
+KEY FACTS
+------------------------------------------------------------
+
+1. The centre of Mohr's Circle is:
+
+      C = ((σx + σy)/2, 0)
+
+2. The radius of Mohr's Circle is:
+
+      R = √[((σx - σy)/2)² + τxy²]
+
+3. Principal Stresses:
+
+      σ₁ = C + R
+      σ₂ = C - R
+
+4. Maximum Shear Stress:
+
+      τmax = R
+
+5. Angles measured on Mohr's Circle are always twice the corresponding angles on the physical element.
+
+6. Principal stresses occur where shear stress is zero.
+
+7. Maximum shear stress occurs halfway between the principal stress locations on the circle.
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+Draw Axes → Plot A and B → Join AB → Find Centre →
+Draw Circle → Read Principal Stresses →
+Read Maximum Shear Stress → Divide Circle Angles by 2
+to obtain Actual Physical Angles.
