@@ -1,0 +1,57 @@
+Journal Entry – December 3, 2026
+Week 56, Day 4
+
+
+ROBOTICS ROADMAP
+Topic Studied:
+Rigid body motion and transformation
+
+Progress:  Reached Chpater 3.2.2 of Modern Robotics
+
+Next Step: Complete chapter 3
+
+Key Takeaway (optional):
+Rotation matrix are used for ;
+1.Represent the orientation of a body or frame
+2.Transform one frame to the other
+3. Rotate a frame or a body 
+
+Time Spent:
+45 mins
+
+
+PROJECTS
+Project: Three Phase Induction Motor 
+
+Work Completed:
+1.Understood Macaulay's formula
+2. Learnt how to use Mohr's circle to analyze stresses.
+
+Next Steps:
+Finish Chapter 3
+
+Time Spent:
+1hr + 20 mins
+
+PROFESSIONAL DEVELOPMENT
+Activity: Worked at Palate Foods
+
+Outcome:
+-Disassemblied and assembied a gear box with a shafted mounted on by cams and bearings.
+-Fixed leakage problems in Poki machine
+
+
+Lesson :
+-When there's noise form a shaft-gear-bearing-cams combination, something is which should be tight is loose.
+
+
+General Obersavation:
+-Though it's not my review day, I somehow felt , my learning progress is slow.
+
+Tomorrow’s Focus:
+1.Complete chapter three of modern Robotics
+
+
+
+
+
