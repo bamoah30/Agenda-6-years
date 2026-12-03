@@ -1,0 +1,23 @@
+Thursday, December 3, 2026
+Mohr's Circle:
+Steps:
+1.Draw you the x-axis as the naormal stress axis and y-axis as the shear stress axis.
+
+NB: 1.Clockiwise shear is positve and and anticlockwise shear is negative.
+2.Tensile stress is positbe and compressive stress is negative.
+
+2.Represent the x-face stresses on your drawn axis with regards to the sign convention. Label it A
+
+3. Represent the y-face stresses on your axis with regards to the sign convention. Label it B
+
+NB: The x-face and y-face are 90° apart but on the axis, they are 180° apart. This means angle on drawn axis are twice angle on object.
+
+4. |AB| is the diameter of the circle and where it crosses the stress axis is the center. Draw your circle.
+
+5.Where the circle intersects the stress axis are the principal stresses.
+
+6.The direction of principal stress on the object is the angle that the stress- axis makes with the line AB divided by 2
+
+7. The maximum  and minmum shear stress are the maximum and minimum points of the circle on the shear-axis.
+
+8. The direction of normal stresses with  corresponding to maximum and minimum shear stresses is the angle between Line AB and the vertical diameter of the circle divided by 2.
