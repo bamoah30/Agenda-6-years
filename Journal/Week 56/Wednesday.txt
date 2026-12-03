@@ -1,66 +1,156 @@
-Journal Entry – November 2, 2026
-Week 56, Day 3
-
+Journal Entry – December 2, 2026 | Week 56, Day 3
+==================================================
 
 ROBOTICS ROADMAP
-Topic Studied: Representarion of Transformation and  Motion of Rigid bodies 
+--------------------------------------------------
+Topic Studied:
+- Representation of Transformations and Motion of Rigid Bodies
 
-Progress: Completely watched youtube videos on Chapter 3 of Modern Robotics
+Progress:
+- Completed all Chapter 3 video lectures from Modern Robotics
 
-Next Step: Read Chapter 3 of the book
+Definitions:
+- Rigid Body:
+  An object whose shape and dimensions do not change regardless of the forces acting on it.
 
-Key Takeaway (optional):
-1. exp : 
-a. so(3) --->SO(3) ( Special orthogonal group , dim 3)[ It's transpose is equal to it's inverse)
-b . se(3) --->SE(3) (special euclidean group, dim 3) [ it's transpose = -1( it's inverse]
-NB: log does the opposite 
+- Transformation:
+  A mathematical operation used to describe the position and orientation of one coordinate frame relative to another.
 
-Properties of Rotational matrix:
-1. It is closure under multiplication
-2. It's associative
-3. It's not communitative
-4. It's determinant is either 1 or -1
+- Rotation Matrix (R):
+  A matrix used to represent the orientation of a rigid body or coordinate frame in three-dimensional space.
+
+- SO(3) (Special Orthogonal Group):
+  The set of all 3×3 rotation matrices. These matrices represent pure rotations in 3D space.
+  
+  Properties:
+  - RᵀR = I
+  - R⁻¹ = Rᵀ
+  - det(R) = +1
+
+- so(3):
+  The Lie Algebra associated with SO(3). It consists of skew-symmetric matrices used to represent angular velocities and infinitesimal rotations.
+
+- SE(3) (Special Euclidean Group):
+  The set of all rigid-body transformations consisting of both rotation and translation in three-dimensional space.
+
+  Representation:
+
+      T = [ R  p ]
+          [ 0  1 ]
+
+  where:
+  - R = Rotation matrix
+  - p = Position vector
+
+- se(3):
+  The Lie Algebra associated with SE(3). It represents twists, which combine linear and angular motion.
+
+- Exponential Map (exp):
+  A mathematical operation that maps:
+  - so(3) → SO(3)
+  - se(3) → SE(3)
+
+  It converts velocity-based representations into actual rotations and transformations.
+
+- Logarithm Map (log):
+  The inverse of the exponential map.
+  - SO(3) → so(3)
+  - SE(3) → se(3)
+
+Key Takeaways:
+1. The exponential map converts a rotational or motion description into an actual transformation matrix.
+2. The logarithm map extracts motion information from a transformation matrix.
+3. SO(3) describes rotations only, while SE(3) describes both rotations and translations.
+4. Rigid-body motion in robotics is commonly represented using SE(3).
+
+Properties of Rotation Matrices:
+1. Closed under multiplication
+2. Associative
+3. Not commutative
+4. Determinant equals +1
+5. The inverse of a rotation matrix is equal to its transpose
+
+Next Step:
+- Read Chapter 3 of Modern Robotics
 
 Time Spent:
-1 hr
+- 1 hour
 
-
+--------------------------------------------------
 
 PROJECTS
-Project: Three Phase Inducrion Motor
+--------------------------------------------------
+Project:
+- Reverse Engineering a Three-Phase Induction Motor
 
 Work Completed:
--Re-reading Chapter 3 with new resolve: trying  to emulate each equatiin with C++
+- Re-read Chapter 3 with a new objective: implementing each equation in C++
 
-Next Steps: Read 3.4
+Definitions:
+- Computational Modelling:
+  The process of converting mathematical equations into executable code for analysis and simulation.
+
+- C++ Implementation:
+  Translating mathematical relationships into algorithms and programming structures.
+
+Lessons Learned:
+1. Programming engineering equations provides a deeper understanding than simply reading them.
+2. Converting equations into code reveals assumptions and relationships that may be overlooked during passive reading.
+3. Engineering software is built upon the same mathematical principles taught in textbooks.
+
+Next Steps:
+- Read Section 3.4
 
 Time Spent:
-1hr
+- 1 hour
 
-Skills: Mastering C++
-Course: Introduction to C++, MIT
-Topic: Class and Functions in C++
-Lessons:
-1. Class is a way of defining your own data tyle in c++
-2.Construct is a method in a function that run when the class is instanciated .
+--------------------------------------------------
+
+SKILL DEVELOPMENT
+--------------------------------------------------
+Skill:
+- C++
+
+Course:
+- Introduction to C++ (MIT)
+
+Topic:
+- Classes and Functions in C++
+
+Definitions:
+- Class:
+  A user-defined data type that groups variables and functions into a single blueprint for creating objects.
+
+- Object:
+  An instance of a class.
+
+- Constructor:
+  A special member function that automatically executes when an object is created.
+
+Lessons Learned:
+1. Classes help model real-world entities in software.
+2. Constructors simplify object initialization.
+3. Object-oriented programming improves code organisation and reusability.
+
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Worked at Palate Foods Gh
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
-Outcome: 
-1.Fixed leakahe problems in a poki machine.
-2. Serviced a cam with gear box attached to a shared shaft
+Outcomes:
+- Resolved leakage issues on a Poki machine
+- Serviced a cam-and-gearbox assembly mounted on a shared shaft
 
+Lesson Learned:
+- During inspection, bearing wobble is often caused by wear in the bolts, screws, or mounting components securing the bearing assembly.
 
-Lesson :
-1. When bearing wabbles during inspection: it mostly caused by wear out of the bolt or scree joing the bearing to the main component
+--------------------------------------------------
 
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Complete Chapter 3 of Modern Robotics
+2. Complete MIT Introduction to C++ Lecture 7
 
-Tomorrow’s Focus:
-1. Finish chapter 3 of Modern Robotics
-2.Complete MIT'S lecture 7
-
-
-
-
-
+==================================================
