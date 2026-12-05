@@ -1,29 +1,33 @@
-Journal Entry – December 5, 2026
-Week 56, Day 6
-
+Journal Entry – December 5, 2026 | Week 56, Day 6
+==================================================
 
 PROFESSIONAL DEVELOPMENT
+--------------------------------------------------
 Activity:
--Job at Palate Foods 
-Outcome:
--Replaced a faulty FRL (filter Regulator and Lubrocation Unit) on a poki machine.
--Solved problems related to leakages 
+- Worked at Palate Foods Ghana
 
-Lesson :
--Though in FRL unit you can qdhhst the air pressure, at the maximum.pressure of the air, turning the regualtor knob to increase pressure had no effect on the air.
+Outcomes:
+- Replaced a faulty FRL (Filter, Regulator, and Lubricator) unit on a Poki machine
+- Resolved leakage-related issues on production equipment.
+
+Lesson Learned:
+- Although the regulator can be used to adjust air pressure, it cannot increase the pressure beyond the maximum pressure supplied by the compressed air source. Once the supply pressure limit is reached, turning the regulator knob further has no effect.
+
+--------------------------------------------------
 
 REFLECTION
+--------------------------------------------------
 Challenges:
--Deciding between cutting conversations off to go study when it's studtijg time.or keep the conversation going and push my studies later.
+- Deciding whether to end conversations in order to study at the planned time or continue the conversation and postpone studying.
 
 Adjustments:
--Allocate time in my schedule to reach out to friends and family.
+- Intentionally allocate time in my schedule for conversations with friends and family.
+- Separate social time from study time to reduce conflicts between personal relationships and learning goals.
+--------------------------------------------------
 
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Watch at least two Game Theory lectures
+2. Begin introductory lessons on Finance
 
-Tomorrow’s Focus:
-1. Watch at least two Game theory videos.
-2. Start lessons on Finance 
-
-
-
-
+==================================================
