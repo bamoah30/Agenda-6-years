@@ -1,0 +1,45 @@
+Journal Entry – November 4, 2026
+Week 56, Day 5
+
+
+ROBOTICS ROADMAP
+Topic Studied: Rigid Body Motion
+
+Progress: Reached Angular velocity of Modern Robotics chapter 3
+
+Next Step: Understand and finish reading the whole of chapter 3
+
+Key Takeaway (optional):
+1.All rigid body motion can be represented by rotation amd translation along a screw axis, Mozzis Thoerem
+2. Pre-multiply is displacemt in the fixed frame and post multiplying is a dispalcemt in the bkdy frame.
+
+Time Spent:
+3hrs
+
+
+
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Job at Palate Foods
+
+Outcome:
+-Replaced a broken bearing for a poki machine
+-Fixed leakage issues in poki machine 
+
+
+REFLECTION
+Challenges:Early in the morning, it was my goal to complete chapter 3 of modern Robotics before work. I actually did finisj reading it. But my understaning of the concepts were shallow.
+
+Solutions / Adjustments:
+Re-read the whole kf chapter three with the hell of Ai explaining things that are confusing 
+
+
+Tomorrow’s Focus:
+1. Do at least two lectures of Game theory 
+2. Use remainigntome to finish ul chapter 3 of modern robotics
+
+
+
+
+
