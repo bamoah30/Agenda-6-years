@@ -1,0 +1,64 @@
+December 4, 2026
+Euclidean space = Flat space (2d)
+
+NB: For rotational matrix, the angle used in computing entries is the angle between two correspond axis when the origin is aligned .
+
+NB: Rigid body displacement or motion matrix involves one frame whilst change in frame matrix involves two frames.
+
+NB: In displacement analysis, pre-multiplying by a tranformation matrix shows displacement in the fixed frame and post multiplying by a transformation matrix  shows displacement in the body frame.
+
+Use of Rotation Matrix-vector pair:
+1.Used to change frame
+2.Used to represent the orientation of a body
+3.Used to displaced a vector .
+
+
+S = screw axis = (w,sx̌,sŷ)= (w, vx̌,vŷ)
+Sø= displacement coordinate = (pie/2,pie,0)
+Twist = Só =V = set of exponential coordinate
+
+
+NB : Exponential coordinates defines axis of rotation and angle of rotation about that axis .
+
+Chasles-Mozzi theorem; Every rigid-body displacement can be obtained by a finite rotation and translation about a fixed screw axis.
+
+NB:
+For right hand : Xb × Yb = Zb
+For left hand : Xb× Yb = -Zb
+
+
+Properties of Rotational Matrix:
+1.The length of each axis is 1
+2.Any two axis are orthogonal. Thus thekr dot product is zero.
+ SUMMARY: R_trans R = I
+
+
+
+
+Special Orthogonal group SO(3) / Group of Rotation matrices is a ser of 3×3 real matrices that satisfy R_trans R = I and det R = 1
+
+Definition kf Mathematical group:
+If A and B € (of the group). Then:
+1.AB is also a member of the group, Closure .
+2.Identity element exist such that AI =IA = A . Where I is the identity element .
+3. Inverse element exist in the groul such that AA^(-1) = (A^-1)A =I
+
+
+NB: For SO(n) there is no commutative property except SO(2)
+
+
+NB: [x] = -[x]_trans, then [x] = skew symmetric matrix.
+The set of all 3×3 real skew symmetric matrix is called so(3).
+
+For x = [1 2 3]_trans, 
+[x] = [0    -3   2]
+        [3.   0    -1]
+        [-2.  1.   0]
+
+
+Given w€ R³ and R €SO(3):
+R[w]R_trans = [Rw]
+
+NB : [w] = skew symmetric representation of w
+
+Wc = RcdWd.
