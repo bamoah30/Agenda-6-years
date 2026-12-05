@@ -1,64 +1,319 @@
-December 4, 2026
-Euclidean space = Flat space (2d)
+Study Notes — Friday, December 4, 2026
 
-NB: For rotational matrix, the angle used in computing entries is the angle between two correspond axis when the origin is aligned .
+============================================================
+RIGID BODY MOTION AND ROTATION MATRICES
+============================================================
 
-NB: Rigid body displacement or motion matrix involves one frame whilst change in frame matrix involves two frames.
+------------------------------------------------------------
+EUCLIDEAN SPACE
+------------------------------------------------------------
 
-NB: In displacement analysis, pre-multiplying by a tranformation matrix shows displacement in the fixed frame and post multiplying by a transformation matrix  shows displacement in the body frame.
+Definition:
+Euclidean space is the ordinary geometric space in which the familiar rules of geometry apply.
 
-Use of Rotation Matrix-vector pair:
-1.Used to change frame
-2.Used to represent the orientation of a body
-3.Used to displaced a vector .
+Examples:
+- ℝ² : Two-dimensional (2D) Euclidean space
+- ℝ³ : Three-dimensional (3D) Euclidean space
 
+A Euclidean space is often referred to as a "flat space" because it has no intrinsic curvature.
 
-S = screw axis = (w,sx̌,sŷ)= (w, vx̌,vŷ)
-Sø= displacement coordinate = (pie/2,pie,0)
-Twist = Só =V = set of exponential coordinate
+------------------------------------------------------------
+ROTATION MATRICES
+------------------------------------------------------------
 
+Important Note:
 
-NB : Exponential coordinates defines axis of rotation and angle of rotation about that axis .
+When constructing a rotation matrix, the angle used in calculating its entries is the angle between corresponding axes after their origins have been aligned.
 
-Chasles-Mozzi theorem; Every rigid-body displacement can be obtained by a finite rotation and translation about a fixed screw axis.
+------------------------------------------------------------
+RIGID-BODY DISPLACEMENT VS CHANGE OF FRAME
+------------------------------------------------------------
 
-NB:
-For right hand : Xb × Yb = Zb
-For left hand : Xb× Yb = -Zb
+Rigid-Body Displacement:
+- Describes the motion of a body relative to a single reference frame.
+- Focuses on how the body moves.
 
+Change of Frame:
+- Involves two coordinate frames.
+- Focuses on expressing the same quantity in a different coordinate system.
 
-Properties of Rotational Matrix:
-1.The length of each axis is 1
-2.Any two axis are orthogonal. Thus thekr dot product is zero.
- SUMMARY: R_trans R = I
+------------------------------------------------------------
+PRE-MULTIPLICATION VS POST-MULTIPLICATION
+------------------------------------------------------------
 
+In displacement analysis:
 
+Pre-multiplication:
+   R·p
 
+- Describes displacement with respect to the fixed (space) frame.
+- Rotations are interpreted relative to the stationary frame.
 
-Special Orthogonal group SO(3) / Group of Rotation matrices is a ser of 3×3 real matrices that satisfy R_trans R = I and det R = 1
+Post-multiplication:
+   p·R
 
-Definition kf Mathematical group:
-If A and B € (of the group). Then:
-1.AB is also a member of the group, Closure .
-2.Identity element exist such that AI =IA = A . Where I is the identity element .
-3. Inverse element exist in the groul such that AA^(-1) = (A^-1)A =I
+- Describes displacement with respect to the body frame.
+- Rotations are interpreted relative to the moving body.
 
+------------------------------------------------------------
+USES OF A ROTATION MATRIX-VECTOR PAIR
+------------------------------------------------------------
 
-NB: For SO(n) there is no commutative property except SO(2)
+1. Changing coordinate frames.
+2. Representing the orientation of a rigid body.
+3. Describing the displacement or rotation of vectors.
 
+------------------------------------------------------------
+EXPONENTIAL COORDINATES AND TWISTS
+------------------------------------------------------------
 
-NB: [x] = -[x]_trans, then [x] = skew symmetric matrix.
-The set of all 3×3 real skew symmetric matrix is called so(3).
+Screw Axis:
 
-For x = [1 2 3]_trans, 
-[x] = [0    -3   2]
-        [3.   0    -1]
-        [-2.  1.   0]
+The screw axis is commonly represented as:
 
+   S = (ω, v)
 
-Given w€ R³ and R €SO(3):
-R[w]R_trans = [Rw]
+where:
 
-NB : [w] = skew symmetric representation of w
+- ω = angular velocity component
+- v = linear velocity component
 
-Wc = RcdWd.
+A screw axis combines rotational and translational motion into a single representation.
+
+------------------------------------------------------------
+
+Exponential Coordinates:
+
+The exponential coordinate representation of a rigid-body motion is:
+
+   Sθ
+
+where:
+
+- S = screw axis
+- θ = displacement parameter (usually an angle)
+
+The quantity
+
+   V = Sθ
+
+is called the twist coordinate representation or exponential coordinate representation.
+
+------------------------------------------------------------
+
+Important Note:
+
+Exponential coordinates define:
+
+1. The axis about which rotation occurs.
+2. The amount of rotation about that axis.
+
+------------------------------------------------------------
+CHASLES-MOZZI THEOREM
+------------------------------------------------------------
+
+Statement:
+
+Every rigid-body displacement can be represented as a finite rotation and a translation about a fixed screw axis.
+
+Interpretation:
+
+Any rigid-body motion can be viewed as a screw motion.
+
+------------------------------------------------------------
+RIGHT-HAND AND LEFT-HAND COORDINATE SYSTEMS
+------------------------------------------------------------
+
+For a right-handed coordinate system:
+
+   Xb × Yb = Zb
+
+For a left-handed coordinate system:
+
+   Xb × Yb = -Zb
+
+------------------------------------------------------------
+PROPERTIES OF ROTATION MATRICES
+------------------------------------------------------------
+
+1. Each axis vector has unit length.
+
+      ||x|| = ||y|| = ||z|| = 1
+
+2. Any two axes are mutually orthogonal.
+
+      x · y = 0
+      y · z = 0
+      z · x = 0
+
+3. The transpose of a rotation matrix equals its inverse.
+
+      Rᵀ = R⁻¹
+
+4. Rotation matrices satisfy:
+
+      RᵀR = I
+
+where:
+
+- Rᵀ = transpose of R
+- I = identity matrix
+
+------------------------------------------------------------
+SPECIAL ORTHOGONAL GROUP SO(3)
+------------------------------------------------------------
+
+Definition:
+
+The Special Orthogonal Group SO(3) is the set of all 3 × 3 real rotation matrices satisfying:
+
+      RᵀR = I
+
+and
+
+      det(R) = 1
+
+SO(3) represents all possible rotations in three-dimensional space.
+
+------------------------------------------------------------
+MATHEMATICAL GROUP
+------------------------------------------------------------
+
+Definition:
+
+A set G forms a group if the following properties hold:
+
+1. Closure
+
+   If A and B ∈ G,
+
+      AB ∈ G
+
+2. Identity
+
+   There exists an identity element I such that
+
+      AI = IA = A
+
+3. Inverse
+
+   For every A ∈ G,
+
+      AA⁻¹ = A⁻¹A = I
+
+------------------------------------------------------------
+
+Note:
+
+For SO(n), matrix multiplication is generally NOT commutative.
+
+That is:
+
+      AB ≠ BA
+
+Exception:
+
+SO(2) rotations commute because all rotations occur about the same axis perpendicular to the plane.
+
+------------------------------------------------------------
+SKEW-SYMMETRIC MATRICES
+------------------------------------------------------------
+
+Definition:
+
+A matrix [x] is skew-symmetric if
+
+      [x] = -[x]ᵀ
+
+------------------------------------------------------------
+
+The set of all 3 × 3 real skew-symmetric matrices is denoted by:
+
+      so(3)
+
+The Lie algebra so(3) is associated with the rotation group SO(3).
+
+------------------------------------------------------------
+EXAMPLE OF A SKEW-SYMMETRIC MATRIX
+------------------------------------------------------------
+
+Given
+
+      x = [1  2  3]ᵀ
+
+its skew-symmetric representation is
+
+      [x] = [ 0  -3   2 ]
+             [ 3   0  -1 ]
+             [-2   1   0 ]
+
+------------------------------------------------------------
+IMPORTANT IDENTITY
+------------------------------------------------------------
+
+Given
+
+      ω ∈ ℝ³
+      R ∈ SO(3)
+
+then
+
+      R[ω]Rᵀ = [Rω]
+
+where:
+
+      [ω]
+
+is the skew-symmetric representation of ω.
+
+------------------------------------------------------------
+ANGULAR VELOCITY TRANSFORMATION
+------------------------------------------------------------
+
+If:
+
+      ωd = Angular velocity expressed in frame D
+
+and
+
+      Rcd = Rotation matrix from frame D to frame C
+
+then:
+
+      ωc = Rcdωd
+
+This equation transforms the angular velocity vector from frame D to frame C.
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+1. Euclidean space is flat geometric space.
+
+2. Rotation matrices describe orientation and coordinate transformations.
+
+3. Rigid-body motions can be represented using screw axes and exponential coordinates.
+
+4. Every rigid-body displacement can be represented as a screw motion
+   (Chasles-Mozzi Theorem).
+
+5. Rotation matrices satisfy:
+
+      RᵀR = I
+      det(R) = 1
+
+6. SO(3) is the set of all 3D rotation matrices.
+
+7. so(3) is the set of all 3×3 skew-symmetric matrices.
+
+8. A skew-symmetric matrix satisfies:
+
+      [x] = -[x]ᵀ
+
+9. For SO(3), matrix multiplication is generally not commutative.
+
+10. The transformation identity
+
+      R[ω]Rᵀ = [Rω]
+
+is fundamental in rigid-body kinematics and robotics.
