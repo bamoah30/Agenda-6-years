@@ -106,9 +106,8 @@ This means there is no shear stress acting on the principal planes.
 
 DIRECTION OF PRINCIPAL PLANES
 ------------------------------------------------------------
-
-Step 6:
-The orientation of the principal planes on the actual object is obtained by measuring the angle between:
+?xStep 6:?
+The orientation ??s the principal planes on the actual object is obtained by measuring the angle between:
 
 - Line AB
 - The normal stress axis
