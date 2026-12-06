@@ -1,31 +1,45 @@
-Journal Entry – December 6, 2026
-Week 56, Day 7
-
+Journal Entry – December 6, 2026 | Week 56, Day 7
+==================================================
 
 ROBOTICS ROADMAP
-Topic Studied: Rigid Body Motion , ch3 conclusion of Modern Robotics 
+--------------------------------------------------
+Topic Studied:
+- Conclusion of Chapter 3, Modern Robotics
 
-Progress: Completed the Chalter
+Progress:
+- Successfully completed Chapter 3
 
-Next Step: Revise lessons
 
-Time Spent: 3 hrs
 
+Next Step:
+- Revise Chapter 3 and reinforce understanding of key concepts
+
+Time Spent:
+- 3 hours
+
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Job at Palate 
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
-Outcome: Degerminify the poki tanks
+Outcome:
+- Degerminated the Poki tanks
 
+Lesson Learned:
+- Consistent cleaning and sanitisation procedures are critical for maintaining product quality and food safety standards.
 
+--------------------------------------------------
 
+REFLECTION
+--------------------------------------------------
+Observation:
+- Completed a major milestone by finishing Chapter 3 of Modern Robotics. The next challenge is shifting focus from content coverage to retention and understanding through revision.
 
+Tomorrow's Focus:
+1. Continue lessons in C++
+2. Continue Chapter 3 of Shigley's Mechanical Engineering Design
+3. Revise notes from Modern Robotics
 
-Tomorrow’s Focus:
-1. Continue lessons on C++
-2. Read Shigley Chaper 3 continuation
-3. Revise notes on Modern Robotics
-
-
-
-
+==================================================
