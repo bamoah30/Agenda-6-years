@@ -1,0 +1,21 @@
+Monday, December 7, 2026
+Bending stress:
+ax = - My/I
+
+I= second moment about z-axis = &y^2 dA
+
+amax = Mc/I = M/Z, where c = maximum magnitude of y and Z = I/C = section modulus
+
+
+
+For two planes :
+ax = -Mzy/Iz + Myz/Iy
+
+Mz= bending moment along the z-axis = bending along xy plane 
+
+My= bending along the y-axis = bending in the xz plane 
+
+
+
+For solid circular cross section
+amax = (32/pied^3)( My^2 + Mz^2)^1/2

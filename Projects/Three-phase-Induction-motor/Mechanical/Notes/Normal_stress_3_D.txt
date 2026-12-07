@@ -1,0 +1,35 @@
+Monday, December 7, 2026
+- The principal stress are found by finding the roots of the eauation:
+a^3 -(ax + ay +az)a^2 +(axay +axaz + ayaz - txy^2 -tyz^2 - tzx^2)a -( axayaz + 2txytyzyzx - axtyz^2 - aytzx^2 -aztzy^2) = 0
+
+
+
+When you order the above solutions such that :
+a1>a2>a3,
+Principal Shear stress is found by :
+-t1/2 = (a1-a2)/2
+-t2/3 = (a2-a3)/2
+-t1/3 = (a1-a3)/2
+
+
+For a  lateral strain along x, there is a corresponding compressive strain along y and z .
+This is given by :
+ɛz = ɛy=-vɛx = -vax/E, where v = poisson ratio (0.3 for most metals) and E = young modulus.
+
+
+
+For stress element undergoing ax, ay, and az simaultaneously , normal strian ks given by 
+Ɛx = (1/E)[ax-v(ay + az)]
+Ɛy = (1/E)[ay-v(az+ az)]
+Ɛz = (1/E)[az- v(ay + ax)]
+
+
+Hooks law for shear:
+t = Gy, t = shesr stress, y = shear strain, G=shear modulus of elasticity or rigidity.
+
+
+For linear , isotropic , homogenous material:
+ E = 2G(1+v)
+
+
+NB: Slender bar in compression may fail by buckling .
