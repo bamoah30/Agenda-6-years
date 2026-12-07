@@ -1,35 +1,175 @@
-Monday, December 7, 2026
-- The principal stress are found by finding the roots of the eauation:
-a^3 -(ax + ay +az)a^2 +(axay +axaz + ayaz - txy^2 -tyz^2 - tzx^2)a -( axayaz + 2txytyzyzx - axtyz^2 - aytzx^2 -aztzy^2) = 0
+Study Notes — Monday, December 7, 2026
 
+============================================================
+THREE-DIMENSIONAL STRESS AND STRAIN
+============================================================
 
+------------------------------------------------------------
+PRINCIPAL STRESSES IN THREE DIMENSIONS
+------------------------------------------------------------
 
-When you order the above solutions such that :
-a1>a2>a3,
-Principal Shear stress is found by :
--t1/2 = (a1-a2)/2
--t2/3 = (a2-a3)/2
--t1/3 = (a1-a3)/2
+The principal stresses are obtained by solving the characteristic equation:
 
+σ³ - (σx + σy + σz)σ²
++ (σxσy + σxσz + σyσz - τxy² - τyz² - τzx²)σ
+- (σxσyσz + 2τxyτyzτzx - σxτyz² - σyτzx² - σzτxy²)
+= 0
 
-For a  lateral strain along x, there is a corresponding compressive strain along y and z .
-This is given by :
-ɛz = ɛy=-vɛx = -vax/E, where v = poisson ratio (0.3 for most metals) and E = young modulus.
+The three roots of this equation are the principal stresses:
 
+σ1, σ2, σ3
 
+By convention, they are arranged as:
 
-For stress element undergoing ax, ay, and az simaultaneously , normal strian ks given by 
-Ɛx = (1/E)[ax-v(ay + az)]
-Ɛy = (1/E)[ay-v(az+ az)]
-Ɛz = (1/E)[az- v(ay + ax)]
+σ1 ≥ σ2 ≥ σ3
 
+where:
 
-Hooks law for shear:
-t = Gy, t = shesr stress, y = shear strain, G=shear modulus of elasticity or rigidity.
+- σ1 = Major Principal Stress
+- σ2 = Intermediate Principal Stress
+- σ3 = Minor Principal Stress
 
+------------------------------------------------------------
+PRINCIPAL SHEAR STRESSES
+------------------------------------------------------------
 
-For linear , isotropic , homogenous material:
- E = 2G(1+v)
+Once the principal stresses have been determined, the principal shear stresses are:
 
+τ12 = (σ1 - σ2)/2
 
-NB: Slender bar in compression may fail by buckling .
+τ23 = (σ2 - σ3)/2
+
+τ13 = (σ1 - σ3)/2
+
+The maximum shear stress is:
+
+τmax = (σ1 - σ3)/2
+
+------------------------------------------------------------
+POISSON EFFECT
+------------------------------------------------------------
+
+When a member experiences tensile strain in one direction, it undergoes a corresponding compressive strain in the perpendicular directions.
+
+For a uniaxial stress acting along the x-direction:
+
+εy = εz = -νεx
+
+Using Hooke's Law:
+
+εx = σx/E
+
+therefore,
+
+εy = εz = -νσx/E
+
+where:
+
+- ε = Normal strain
+- σ = Normal stress
+- ν = Poisson's ratio
+- E = Young's modulus
+
+For most metals:
+
+ν ≈ 0.30
+
+------------------------------------------------------------
+STRAIN UNDER THREE-DIMENSIONAL STRESS
+------------------------------------------------------------
+
+For a stress element subjected simultaneously to σx, σy, and σz:
+
+εx = (1/E)[σx - ν(σy + σz)]
+
+εy = (1/E)[σy - ν(σx + σz)]
+
+εz = (1/E)[σz - ν(σx + σy)]
+
+These equations account for both:
+
+- Direct strain caused by stress in the same direction.
+- Lateral strain caused by stresses in the other two directions.
+
+------------------------------------------------------------
+HOOKE'S LAW FOR SHEAR
+------------------------------------------------------------
+
+The relationship between shear stress and shear strain is:
+
+τ = Gγ
+
+where:
+
+- τ = Shear stress
+- γ = Shear strain
+- G = Shear modulus of elasticity
+      (also called the modulus of rigidity)
+
+Interpretation:
+
+Shear stress is directly proportional to shear strain within the elastic limit of the material.
+
+------------------------------------------------------------
+RELATIONSHIP BETWEEN ELASTIC CONSTANTS
+------------------------------------------------------------
+
+For a linear, isotropic, and homogeneous material:
+
+E = 2G(1 + ν)
+
+where:
+
+- E = Young's modulus
+- G = Shear modulus
+- ν = Poisson's ratio
+
+This relationship allows any one of the three elastic constants to be determined if the other two are known.
+
+------------------------------------------------------------
+BUCKLING OF SLENDER MEMBERS
+------------------------------------------------------------
+
+Important Note:
+
+A slender bar subjected to compressive loading may fail by buckling before the material reaches its compressive yield strength.
+
+Buckling is a stability failure rather than a material failure.
+
+Factors affecting buckling include:
+
+1. Length of the member
+2. Cross-sectional geometry
+3. End support conditions
+4. Material stiffness (E)
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+Principal Stresses:
+   σ1 ≥ σ2 ≥ σ3
+
+Maximum Shear Stress:
+   τmax = (σ1 - σ3)/2
+
+Poisson Effect:
+   εy = εz = -νεx
+
+Generalized Hooke's Law:
+
+   εx = (1/E)[σx - ν(σy + σz)]
+   εy = (1/E)[σy - ν(σx + σz)]
+   εz = (1/E)[σz - ν(σx + σy)]
+
+Hooke's Law for Shear:
+
+   τ = Gγ
+
+Elastic Constant Relationship:
+
+   E = 2G(1 + ν)
+
+Buckling:
+   Slender members in compression may fail due to instability
+   before material yielding occurs.

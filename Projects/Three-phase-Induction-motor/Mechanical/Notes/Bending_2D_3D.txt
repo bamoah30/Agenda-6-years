@@ -1,21 +1,193 @@
-Monday, December 7, 2026
-Bending stress:
-ax = - My/I
+Study Notes — Monday, December 7, 2026
 
-I= second moment about z-axis = &y^2 dA
+============================================================
+BENDING STRESS
+============================================================
 
-amax = Mc/I = M/Z, where c = maximum magnitude of y and Z = I/C = section modulus
+------------------------------------------------------------
+BENDING STRESS IN A BEAM
+------------------------------------------------------------
 
+When a beam is subjected to a bending moment, normal stresses are developed across its cross-section.
 
+The bending stress at a point is given by:
 
-For two planes :
-ax = -Mzy/Iz + Myz/Iy
+      σx = -My/I
 
-Mz= bending moment along the z-axis = bending along xy plane 
+where:
 
-My= bending along the y-axis = bending in the xz plane 
+- σx = Normal bending stress
+- M = Applied bending moment
+- y = Distance of the point from the neutral axis
+- I = Second moment of area (area moment of inertia)
 
+The negative sign indicates that one side of the beam is in compression while the opposite side is in tension, according to the chosen sign convention.
 
+------------------------------------------------------------
+SECOND MOMENT OF AREA
+------------------------------------------------------------
 
-For solid circular cross section
-amax = (32/pied^3)( My^2 + Mz^2)^1/2
+The second moment of area about the z-axis is:
+
+      Iz = ∫ y² dA
+
+where:
+
+- dA = Differential area element
+- y = Distance from the z-axis
+
+Interpretation:
+
+The second moment of area measures a cross-section's resistance to bending.
+
+A larger value of I results in lower bending stresses for the same applied moment.
+
+------------------------------------------------------------
+MAXIMUM BENDING STRESS
+------------------------------------------------------------
+
+The maximum bending stress occurs at the point furthest from the neutral axis.
+
+      σmax = Mc/I
+
+where:
+
+- c = Maximum distance from the neutral axis
+- M = Bending moment
+- I = Second moment of area
+
+Since
+
+      Z = I/c
+
+where Z is called the section modulus,
+
+the equation may also be written as:
+
+      σmax = M/Z
+
+------------------------------------------------------------
+SECTION MODULUS
+------------------------------------------------------------
+
+Definition:
+
+The section modulus is a geometric property that measures the strength of a cross-section in bending.
+
+      Z = I/c
+
+where:
+
+- I = Second moment of area
+- c = Distance to the furthest fibre
+
+A larger section modulus corresponds to a greater resistance to bending stress.
+
+------------------------------------------------------------
+UNSYMMETRICAL BENDING
+------------------------------------------------------------
+
+When bending moments act simultaneously about both principal axes, the resulting normal stress is:
+
+      σx = -(Mz y)/Iz + (My z)/Iy
+
+where:
+
+- Mz = Bending moment about the z-axis
+- My = Bending moment about the y-axis
+- Iz = Second moment of area about the z-axis
+- Iy = Second moment of area about the y-axis
+- y, z = Coordinates of the point where the stress is evaluated
+
+Interpretation:
+
+The total normal stress is the algebraic sum of the stresses produced by bending about the two principal axes.
+
+------------------------------------------------------------
+INTERPRETATION OF BENDING MOMENTS
+------------------------------------------------------------
+
+Mz:
+- Moment about the z-axis.
+- Causes bending in the xy-plane.
+
+My:
+- Moment about the y-axis.
+- Causes bending in the xz-plane.
+
+------------------------------------------------------------
+SOLID CIRCULAR CROSS-SECTIONS
+------------------------------------------------------------
+
+For a solid circular shaft subjected to bending moments My and Mz, the maximum bending stress is:
+
+           32
+σmax = -------- √(My² + Mz²)
+        πd³
+
+where:
+
+- d = Diameter of the shaft
+- My = Bending moment about the y-axis
+- Mz = Bending moment about the z-axis
+
+The quantity
+
+      √(My² + Mz²)
+
+represents the resultant bending moment.
+
+Hence,
+
+      MR = √(My² + Mz²)
+
+and the equation can be written as:
+
+           32MR
+σmax = --------
+          πd³
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+1. Bending Stress Equation
+
+      σx = -My/I
+
+2. Second Moment of Area
+
+      Iz = ∫y² dA
+
+3. Section Modulus
+
+      Z = I/c
+
+4. Maximum Bending Stress
+
+      σmax = Mc/I = M/Z
+
+5. Unsymmetrical Bending
+
+      σx = -(Mz y)/Iz + (My z)/Iy
+
+6. Resultant Bending Moment
+
+      MR = √(My² + Mz²)
+
+7. Maximum Bending Stress for a Solid Circular Section
+
+           32MR
+σmax = --------
+          πd³
+
+============================================================
+SUMMARY
+============================================================
+
+- Bending moments create normal stresses in beams and shafts.
+- The second moment of area (I) measures resistance to bending.
+- The section modulus (Z) relates geometry to bending strength.
+- Maximum bending stress occurs at the outermost fibre.
+- When bending occurs about two axes simultaneously, the resulting stress is obtained by superposition.
+- For a solid circular shaft, bending stress depends on the resultant bending moment and varies inversely with the cube of the diameter.
