@@ -1,0 +1,74 @@
+Journal Entry – December 7, 2026 | Week 57, Day 1
+==================================================
+
+ROBOTICS ROADMAP
+--------------------------------------------------
+Progress:
+- Updated and organized my online notes for Modern Robotics
+
+Key Takeaways:
+1. Organising notes helps consolidate understanding and makes future revision more efficient.
+2. Well-structured notes can reveal gaps in understanding that may not be obvious during initial study.
+3. Revision is most effective when concepts have already been condensed into personal notes.
+
+Next Step:
+- Review and refine the updated notes
+
+Time Spent:
+- 2 hours
+
+--------------------------------------------------
+
+PROJECTS
+--------------------------------------------------
+Project:
+- Three-Phase Induction Motor
+
+Work Completed:
+- Studied Bending Moments in Two-Dimensional and Three-Dimensional Structures
+
+Lessons Learned:
+1. Bending moments describe the tendency of a force to cause a structural member to bend.
+2. Three-dimensional loading conditions require consideration of bending about multiple axes.
+3. Understanding bending behaviour is important for the design of shafts, frames, and machine components.
+
+Next Steps:
+- Study Pressure Vessels and Thin-Walled Structures
+
+Time Spent:
+- 1 hour
+
+--------------------------------------------------
+
+PROFESSIONAL DEVELOPMENT
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
+
+Outcome:
+- Replaced a worn blade holder on a production machine
+
+Lesson Learned:
+- When replacing a faulty assembly containing multiple components, it is often worthwhile to retain the old assembly. Some of its individual parts may still be functional and useful for future maintenance work.
+
+--------------------------------------------------
+
+REFLECTION
+--------------------------------------------------
+Challenges:
+- Typing an entire Modern Robotics lesson using my phone was a slow and demanding process, causing delays to other planned activities.
+
+Solutions / Adjustments:
+- Break long lessons into smaller sections.
+- Update online notes after completing each section rather than waiting until the entire lesson is finished.
+- Use note-taking as a continuous process rather than a separate task at the end of studying.
+
+Observation:
+- Documentation is valuable, but the process should not interfere excessively with learning progress. A balance between studying and note-taking is necessary.
+
+Tomorrow's Focus:
+1. Complete Chapter 3 of Shigley's Mechanical Engineering Design
+2. Revise Modern Robotics Chapter 3
+3. Complete at least one lecture of MIT's Introduction to C++
+
+==================================================
