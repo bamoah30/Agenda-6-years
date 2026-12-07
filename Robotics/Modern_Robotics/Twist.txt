@@ -1,0 +1,537 @@
+Study Notes — Sunday, December 6, 2026
+
+============================================================
+ROTATION MATRICES, SO(3), SE(3), TWISTS,
+AND MATRIX EXPONENTIALS
+============================================================
+
+------------------------------------------------------------
+SKEW-SYMMETRIC MATRICES
+------------------------------------------------------------
+
+Definition:
+
+A matrix [x] is skew-symmetric if
+
+      [x] = -[x]ᵀ
+
+The set of all 3 × 3 real skew-symmetric matrices is denoted by:
+
+      so(3)
+
+The Lie algebra so(3) is associated with the rotation group SO(3).
+
+------------------------------------------------------------
+TRIGONOMETRIC SERIES EXPANSIONS
+------------------------------------------------------------
+
+The Taylor series expansions are:
+
+sin θ = θ - θ³/3! + θ⁵/5! - ...
+
+cos θ = 1 - θ²/2! + θ⁴/4! - ...
+
+These expansions form the basis for deriving the matrix exponential of rotations.
+
+------------------------------------------------------------
+RODRIGUES' FORMULA
+------------------------------------------------------------
+
+For a unit rotation axis ŵ and rotation angle θ:
+
+      Rot(ŵ, θ)
+      = exp([ŵ]θ)
+      = I + sin(θ)[ŵ]
+          + (1 - cos(θ))[ŵ]²
+
+where:
+
+- Rot(ŵ, θ) ∈ SO(3)
+- [ŵ] ∈ so(3)
+
+Rodrigues' Formula provides an efficient way of computing rotation matrices from an axis-angle representation.
+
+------------------------------------------------------------
+ROTATIONS IN SPACE FRAME VS BODY FRAME
+------------------------------------------------------------
+
+Space (Fixed-Frame) Rotation
+
+      R' = exp([ŵ]θ)R
+         = Rot(ŵ, θ)R
+
+Interpretation:
+
+R' is obtained by rotating R through an angle θ about axis ŵ as viewed from the fixed (space) frame.
+
+------------------------------------------------------------
+
+Body-Frame Rotation
+
+      R'' = R exp([ŵ]θ)
+          = R Rot(ŵ, θ)
+
+Interpretation:
+
+R'' is obtained by rotating R through an angle θ about axis ŵ as viewed from the body frame.
+
+------------------------------------------------------------
+EXPONENTIAL AND LOGARITHMIC MAPS
+------------------------------------------------------------
+
+Exponential Map
+
+      [ŵ]θ ∈ so(3)
+            ↓
+      R ∈ SO(3)
+
+      R = exp([ŵ]θ)
+
+------------------------------------------------------------
+
+Logarithmic Map
+
+      R ∈ SO(3)
+            ↓
+      [ŵ]θ ∈ so(3)
+
+      [ŵ]θ = log(R)
+
+These maps provide a bridge between the Lie algebra so(3) and the Lie group SO(3).
+
+------------------------------------------------------------
+SKEW-SYMMETRIC REPRESENTATION OF ω
+------------------------------------------------------------
+
+Given
+
+      ω = [ω₁ ω₂ ω₃]ᵀ
+
+its skew-symmetric representation is
+
+      [ω] = [  0   -ω₃   ω₂ ]
+             [ ω₃    0   -ω₁ ]
+             [-ω₂   ω₁    0 ]
+
+For a rotation matrix R,
+
+      [ω] = (1 / 2sinθ)(R - Rᵀ)
+
+------------------------------------------------------------
+TRACE OF A ROTATION MATRIX
+------------------------------------------------------------
+
+The trace of a matrix is the sum of its diagonal elements.
+
+For a rotation matrix:
+
+      tr(R) = r₁₁ + r₂₂ + r₃₃
+
+and
+
+      tr(R) = 1 + 2cosθ
+
+Thus,
+
+      θ = cos⁻¹[(tr(R) - 1)/2]
+
+------------------------------------------------------------
+MATRIX LOGARITHM OF A ROTATION MATRIX
+------------------------------------------------------------
+
+Given:
+
+      R ∈ SO(3)
+      θ ∈ [0, π]
+
+Case 1:
+
+If
+
+      R = I
+
+then
+
+      θ = 0
+
+and the rotation axis is undefined.
+
+------------------------------------------------------------
+
+Case 2:
+
+If
+
+      tr(R) = -1
+
+then
+
+      θ = π
+
+and the rotation axis may be obtained from any of the following expressions:
+
+      ŵ =
+      -----------------------
+      √(2(1 + r₁₁))
+
+      [1 + r₁₁]
+      [  r₂₁  ]
+      [  r₃₁  ]
+
+
+or
+
+
+      ŵ =
+      -----------------------
+      √(2(1 + r₂₂))
+
+      [ r₁₂ ]
+      [1+r₂₂]
+      [ r₃₂ ]
+
+
+or
+
+
+      ŵ =
+      -----------------------
+      √(2(1 + r₃₃))
+
+      [ r₁₃ ]
+      [ r₂₃ ]
+      [1+r₃₃]
+
+------------------------------------------------------------
+
+Case 3:
+
+If
+
+      R ≠ I
+
+and
+
+      tr(R) ≠ -1
+
+then
+
+      θ = cos⁻¹[(tr(R)-1)/2]
+
+and
+
+      [ŵ]
+      =
+      (1 / 2sinθ)(R - Rᵀ)
+
+------------------------------------------------------------
+SPECIAL EUCLIDEAN GROUP SE(3)
+------------------------------------------------------------
+
+Definition:
+
+SE(3) is the Special Euclidean Group.
+
+It represents all rigid-body motions in three-dimensional space.
+
+A homogeneous transformation matrix has the form:
+
+      T = [ R  p ]
+          [ 0  1 ]
+
+or
+
+      [ r₁₁ r₁₂ r₁₃ p₁ ]
+      [ r₂₁ r₂₂ r₂₃ p₂ ]
+      [ r₃₁ r₃₂ r₃₃ p₃ ]
+      [  0    0    0   1 ]
+
+where:
+
+      R ∈ SO(3)
+
+and
+
+      p = [p₁ p₂ p₃]ᵀ
+
+------------------------------------------------------------
+PROPERTIES OF TRANSFORMATION MATRICES
+------------------------------------------------------------
+
+Inverse:
+
+      T⁻¹
+      =
+      [ Rᵀ   -Rᵀp ]
+      [  0      1 ]
+
+This is analogous to:
+
+      R⁻¹ = Rᵀ
+
+for rotation matrices.
+
+------------------------------------------------------------
+TWISTS
+------------------------------------------------------------
+
+Body Twist
+
+The body twist is defined as:
+
+      [Vb] = T⁻¹Ṫ
+
+where
+
+      [Vb]
+      =
+      [ [ωb]  vb ]
+      [   0    0 ]
+
+and
+
+      [Vb] ∈ se(3)
+
+------------------------------------------------------------
+
+Spatial Twist
+
+The spatial twist is:
+
+      [Vs] = ṪT⁻¹
+
+where
+
+      [Vs]
+      =
+      [ [ωs]  vs ]
+      [   0    0 ]
+
+and
+
+      [Vs] ∈ se(3)
+
+------------------------------------------------------------
+THE ADJOINT REPRESENTATION
+------------------------------------------------------------
+
+Given
+
+      T = (R,p) ∈ SE(3)
+
+the adjoint transformation is
+
+      Ad(T)
+      =
+      [  R      0  ]
+      [ [p]R    R  ]
+
+where
+
+      Ad(T) ∈ ℝ⁶ˣ⁶
+
+------------------------------------------------------------
+PROPERTIES OF THE ADJOINT
+------------------------------------------------------------
+
+1. Composition Property
+
+      Ad(T₁)(Ad(T₂)V)
+      =
+      Ad(T₁T₂)V
+
+2. Inverse Property
+
+      Ad(T)⁻¹
+      =
+      Ad(T⁻¹)
+
+3. Frame Transformation
+
+      Vs = Ad(Tsb)Vb
+
+4. Inverse Transformation
+
+      Vb = Ad(Tbs)Vs
+
+------------------------------------------------------------
+SCREW AXIS REPRESENTATION
+------------------------------------------------------------
+
+A screw axis may be written as:
+
+      S
+      =
+      [ ω ]
+      [ v ]
+
+where
+
+      v = -ω × q + hω
+
+and
+
+- ω = Angular velocity direction
+- q = Any point on the screw axis
+- h = Pitch of the screw
+
+The pitch is defined as:
+
+      h =
+      Linear Velocity
+      ----------------
+      Angular Velocity
+
+------------------------------------------------------------
+OBTAINING SCREW PARAMETERS
+------------------------------------------------------------
+
+Case 1:
+
+If
+
+      ω ≠ 0
+
+then
+
+      S = V / ||ω||
+
+and
+
+      θ̇ = ||ω||
+
+Furthermore,
+
+      V = Sθ̇
+
+------------------------------------------------------------
+
+Case 2:
+
+If
+
+      ω = 0
+
+then
+
+      S =
+      (0, v/||v||)
+
+and
+
+      θ̇ = ||v||
+
+Again,
+
+      V = Sθ̇
+
+------------------------------------------------------------
+
+Pitch:
+
+      h = (ωᵀv)/(θ̇²)
+
+------------------------------------------------------------
+MATRIX EXPONENTIAL IN SE(3)
+------------------------------------------------------------
+
+Let
+
+      S=(ω,v)
+
+be a screw axis.
+
+------------------------------------------------------------
+
+Case 1: Pure Rotation / General Screw Motion
+
+If
+
+      ||ω|| = 1
+
+then
+
+      exp([S]θ)
+
+      =
+      [ exp([ω]θ)
+        (Iθ
+         +(1-cosθ)[ω]
+         +(θ-sinθ)[ω]²)v ]
+
+      [      0             1 ]
+
+------------------------------------------------------------
+
+Case 2: Pure Translation
+
+If
+
+      ω = 0
+      and
+      ||v|| = 1
+
+then
+
+      exp([S]θ)
+
+      =
+      [ I   vθ ]
+      [ 0    1 ]
+
+------------------------------------------------------------
+WRENCHES
+------------------------------------------------------------
+
+Definition:
+
+A wrench is a mathematical representation that combines:
+
+- Force
+- Moment (Torque)
+
+into a single six-dimensional vector.
+
+------------------------------------------------------------
+
+Pure Moment
+
+A wrench with zero force component is called a pure moment.
+
+------------------------------------------------------------
+FORCE TRANSFORMATION
+------------------------------------------------------------
+
+For force vectors expressed in different frames:
+
+      Fb = Ad(Tab)ᵀ Fa
+
+and
+
+      Fa = Ad(Tba)ᵀ Fb
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+1. so(3) = Set of all 3 × 3 skew-symmetric matrices.
+
+2. SO(3) = Set of all 3 × 3 rotation matrices.
+
+3. Rodrigues' Formula:
+
+      R = exp([ω]θ)
+
+4. Special Euclidean Group:
+
+      SE(3)
+
+represents rigid-body motions.
+
+5. Twists describe rigid-body velocities.
+
+6. Adjoint matrices transform twists and wrenches between frames.
+
+7. Matrix exponentials connect screw axes to rigid-body motions.
+
+8. A wrench combines force and moment into a single representation.
