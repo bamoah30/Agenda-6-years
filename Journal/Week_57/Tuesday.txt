@@ -1,0 +1,61 @@
+Journal Entry – December 8, 2026
+Week 57, Day 2
+
+
+ROBOTICS ROADMAP
+Topic Studied:
+Revised Ch3 notes of Modern Robotics
+
+Next Step: Start readkng chapter 4
+
+
+Time Spent: 30 mins
+
+
+
+
+PROJECTS
+Project:
+Three-phase induction motor
+
+Work Completed: shear Stress for beams in bending
+
+
+Time Spent: 45 mims 
+
+lesson: For any cross-sectional beam, if the beam length to height ratio is greater than 10, the transverse shear stress is negligible compares to the bending stress at any point within the cross section.
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Worked at Palate Foods 
+
+Outcome:
+- Fixed leakages in a poki machine 
+
+Lesson : Not fixing technical problems accurately will alwaus come back to bite you in multiple ways
+
+
+REFLECTION
+Challenges:
+1. Not  Concetrating fully on lessons because my brain tagged them as easy.
+2. Not understanding MIT Intro to C++ Lecture 8.
+
+Solutions / Adjustments:
+1.Re-read lessons and take note to mame the brain pick them as serious
+
+2. Read extra modern materials on C++
+
+
+General Obersavation:
+-Today, I faced a technical problem at work. There was no new lart to solve the problem and machine can't be down for long. I made a mental note of the solution.Then I went to my Chinese supervisor for solution to the problem. My solution was exactly what the supervisor recommended. This made me realised I'm gaining depth in providing innovative solutions to problem at the work place.
+
+Tomorrow’s Focus:
+1. Watch youtube videos on second moment of inertail and if there's more time, revise Shear Stress in beams
+
+2. Read Chapter 9 of MIT intro to C++
+
+3.Start Ch4 of Modern Robotics 
+
+
+
+
