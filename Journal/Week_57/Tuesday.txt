@@ -1,61 +1,82 @@
-Journal Entry – December 8, 2026
-Week 57, Day 2
-
+Journal Entry – December 8, 2026 | Week 57, Day 2
+==================================================
 
 ROBOTICS ROADMAP
+--------------------------------------------------
 Topic Studied:
-Revised Ch3 notes of Modern Robotics
+- Revision of Chapter 3 notes from Modern Robotics
 
-Next Step: Start readkng chapter 4
+Key Concepts Reviewed:
+- Rigid Body Motion
+- Rotation Matrices
+- Homogeneous Transformation Matrices
+- SO(3) and SE(3)
+- Exponential Coordinates
+- Angular and Linear Motion Representations
 
+Progress:
+- Revised and consolidated Chapter 3 notes
 
-Time Spent: 30 mins
+Next Step:
+- Begin reading Chapter 4
 
+Time Spent:
+- 30 minutes
 
-
+--------------------------------------------------
 
 PROJECTS
+--------------------------------------------------
 Project:
-Three-phase induction motor
+- Reverse Engineering a Three-Phase Induction Motor
 
-Work Completed: shear Stress for beams in bending
+Work Completed:
+- Studied Shear Stress in Beams under Bending
 
+Key Takeaway:
+- For many practical beam problems, when the beam length-to-height ratio exceeds 10, transverse shear stresses are generally much smaller than bending stresses and can often be neglected in analysis.
 
-Time Spent: 45 mims 
+Lessons Learned:
+1. Bending stresses usually dominate in slender beams.
+2. Shear stresses become more significant in short and deep beams.
+3. Engineering simplifications are often based on the geometry of the component being analysed.
 
-lesson: For any cross-sectional beam, if the beam length to height ratio is greater than 10, the transverse shear stress is negligible compares to the bending stress at any point within the cross section.
+Time Spent:
+- 45 minutes
 
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Worked at Palate Foods 
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
 Outcome:
-- Fixed leakages in a poki machine 
+- Resolved leakage issues on a Poki machine
 
-Lesson : Not fixing technical problems accurately will alwaus come back to bite you in multiple ways
+Lesson Learned:
+- Technical problems should be solved correctly the first time whenever possible. Temporary or incomplete fixes often lead to recurring failures, increased downtime, and additional maintenance effort.
 
+--------------------------------------------------
 
 REFLECTION
+--------------------------------------------------
 Challenges:
-1. Not  Concetrating fully on lessons because my brain tagged them as easy.
-2. Not understanding MIT Intro to C++ Lecture 8.
+1. Not giving full attention to certain lessons because they appeared easy at first glance.
+2. Struggling to understand MIT Introduction to C++ Lecture 8.
 
 Solutions / Adjustments:
-1.Re-read lessons and take note to mame the brain pick them as serious
+1. Revisit lessons with a deliberate mindset and treat even familiar topics seriously.
+2. Use additional learning resources and references to strengthen understanding of difficult C++ concepts.
 
-2. Read extra modern materials on C++
+General Observation:
+- Today, I encountered a technical problem at work that required immediate attention. There were no spare parts available, and the machine could not remain down for long. Before consulting my supervisor, I thought through a possible solution. When I later discussed the issue with my Chinese supervisor, his recommendation matched my proposed solution exactly.
 
+- This experience reinforced the idea that my troubleshooting ability is improving. I am becoming more confident in diagnosing problems and proposing practical solutions based on first principles and experience.
 
-General Obersavation:
--Today, I faced a technical problem at work. There was no new lart to solve the problem and machine can't be down for long. I made a mental note of the solution.Then I went to my Chinese supervisor for solution to the problem. My solution was exactly what the supervisor recommended. This made me realised I'm gaining depth in providing innovative solutions to problem at the work place.
+Tomorrow's Focus:
+1. Watch videos on the Second Moment of Area and, if time permits, revise Shear Stress in Beams
+2. Read Chapter 9 of MIT's Introduction to C++
+3. Begin Chapter 4 of Modern Robotics
 
-Tomorrow’s Focus:
-1. Watch youtube videos on second moment of inertail and if there's more time, revise Shear Stress in beams
-
-2. Read Chapter 9 of MIT intro to C++
-
-3.Start Ch4 of Modern Robotics 
-
-
-
-
+==================================================
