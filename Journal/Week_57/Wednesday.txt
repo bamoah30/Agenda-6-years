@@ -1,50 +1,59 @@
-Journal Entry – December 9, 2026
-Week 57, Day 3
-
+Journal Entry – December 9, 2026 | Week 57, Day 3
+==================================================
 
 PROJECTS
-Project: Three Phase Induction Motor
+--------------------------------------------------
+Project:
+- Three-Phase Induction Motor
 
-Work Completed: Revised lesson on second moment of inertia
+Work Completed:
+- Revised lessons on the Second Moment of Area (Moment of Inertia)
+
+Lessons Learned:
+1. The second moment of area measures a cross-section's resistance to bending.
+2. Larger values of the second moment of area generally indicate greater resistance to deflection.
+3. Cross-sectional geometry can be just as important as material selection in structural design.
 
 Next Steps:
--Conlcude lessons on Chalter 3 of shigley
+- Complete Chapter 3 of Shigley's Mechanical Engineering Design
 
 Time Spent:
-45mins
+- 45 minutes
+
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Work at Palate Foods
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
-Outcome:
--Changed the membrane of water treatement machine
--Serviced the heating member of a boiler 
+Outcomes:
+- Replaced the membrane of a water treatment machine
+- Serviced the heating element of a boiler
 
+Lesson Learned:
+- After replacing the membrane in a water treatment system, a backwash operation should be performed using only the feed pump to help ensure proper system operation.
 
-Lesson :
-After chsnging the membrane of the treatement machine, you perform backwash using o ly the feed pump.
-
+--------------------------------------------------
 
 REFLECTION
-Challenges: Too tired to go according to my daily schedule
+--------------------------------------------------
+Challenges:
+- Felt too fatigued to fully adhere to my planned daily schedule.
 
 Solutions / Adjustments:
--Pushed most of the work to the next day since there won't be work and spent mlst od the time watching youtube lessons.
-
+- Postponed most unfinished tasks to the following day, which was a non-working day.
+- Used the available time to continue learning through YouTube lessons rather than forcing intensive study sessions.
 
 Milestone:
-Ordered a sunflower elite andruino kit.
+- Ordered a SunFounder Elite Arduino Kit.
 
+General Observation:
+- Achieving financial freedom appears to require a high level of discipline, delayed gratification, and consistent control over spending habits.
 
+Tomorrow's Focus:
+1. Complete MIT's Introduction to C++
+2. Complete Chapter 3 of Shigley's Mechanical Engineering Design
+3. Begin Chapter 4 of Modern Robotics
 
-General Obersavation:
-- To be financially free, it takes an insane amount of discipline and a taint of wickedness or stinginess.
-
-Tomorrow’s Focus:
-1. Complete Intro To C++
-2.Complete Ch3 of Shigley
-3. Start Chapter 4 of Modern Roboics
-
-
-
-
+==================================================
