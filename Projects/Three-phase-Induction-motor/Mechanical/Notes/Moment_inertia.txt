@@ -1,22 +1,219 @@
-Wednesday, December 9, 2026
+Study Notes — Wednesday, December 9, 2026
 
-Area moment of inertia = second moment od area
+============================================================
+AREA MOMENT OF INERTIA AND RELATED PROPERTIES
+============================================================
 
-NB : Ix = £y²dA, x = reference axis, y= perpendicular distance from the x-axis to the start of the intereted area.
+------------------------------------------------------------
+AREA MOMENT OF INERTIA
+------------------------------------------------------------
 
-NB: Mass moment of inertia is for resistance to rotational motion.
+Definition:
 
-EI= Flexural rigidity (quantifies resistance to bending)
+The Area Moment of Inertia, also known as the Second Moment of Area, is a geometric property that measures a cross-section's resistance to bending.
 
+It depends only on the shape and distribution of the area about a reference axis.
 
-Radius of gyration represents the distance we can convert an area into a narrow strip to give the same moment of inertia.
-Rx = sqrt(Ix/A), where Rx = Radius of gyration
+------------------------------------------------------------
+SECOND MOMENT OF AREA
+------------------------------------------------------------
 
+About the x-axis:
 
-Polar moment of inertai, J  used to measure the  resistance to torsion, J = £ p² A
-Where p² = x² + y²
+      Ix = ∫ y² dA
 
-J = £ (x²+y²)dA  = £x²dA + £y²dA = Iy + Ix
+where:
 
+- Ix = Second moment of area about the x-axis
+- y = Perpendicular distance from the x-axis to the differential area element dA
+- dA = Differential area
 
-NB : Second moment of inertia can be added and subtracted if they are calculated about the same axis .
+Interpretation:
+
+Area elements that are farther from the reference axis contribute more to the moment of inertia because the distance is squared.
+
+Thus, material placed away from the neutral axis increases bending resistance significantly.
+
+------------------------------------------------------------
+MASS MOMENT OF INERTIA
+------------------------------------------------------------
+
+Definition:
+
+The Mass Moment of Inertia measures a body's resistance to rotational acceleration.
+
+Unlike the area moment of inertia, it depends on the mass distribution of the body.
+
+Applications:
+- Rotating shafts
+- Flywheels
+- Gears
+- Robotics and dynamics
+
+Important Note:
+
+Area Moment of Inertia → Resistance to bending
+
+Mass Moment of Inertia → Resistance to rotational motion
+
+------------------------------------------------------------
+FLEXURAL RIGIDITY
+------------------------------------------------------------
+
+Definition:
+
+      EI
+
+is called the flexural rigidity of a beam.
+
+where:
+
+- E = Young's Modulus
+- I = Second Moment of Area
+
+Interpretation:
+
+Flexural rigidity quantifies a beam's resistance to bending.
+
+A larger value of EI results in smaller deflections under loading.
+
+------------------------------------------------------------
+RADIUS OF GYRATION
+------------------------------------------------------------
+
+Definition:
+
+The radius of gyration is the distance from a reference axis at which the entire area may be assumed to be concentrated without changing its second moment of area.
+
+For the x-axis:
+
+      Rx = √(Ix/A)
+
+where:
+
+- Rx = Radius of gyration about the x-axis
+- Ix = Second moment of area about the x-axis
+- A = Total cross-sectional area
+
+Interpretation:
+
+The radius of gyration provides a measure of how far the area is distributed from the reference axis.
+
+Larger values indicate that the area is spread farther from the axis, which generally increases bending resistance.
+
+------------------------------------------------------------
+POLAR MOMENT OF INERTIA
+------------------------------------------------------------
+
+Definition:
+
+The Polar Moment of Inertia is used to measure a cross-section's resistance to torsion (twisting).
+
+It is denoted by:
+
+      J
+
+and is defined as:
+
+      J = ∫ ρ² dA
+
+where:
+
+- ρ = Radial distance from the polar axis
+- dA = Differential area element
+
+Since
+
+      ρ² = x² + y²
+
+then
+
+      J = ∫ (x² + y²)dA
+
+Expanding:
+
+      J = ∫ x² dA + ∫ y² dA
+
+Therefore,
+
+      J = Iy + Ix
+
+This relationship is known as the Perpendicular Axis Theorem.
+
+------------------------------------------------------------
+PERPENDICULAR AXIS THEOREM
+------------------------------------------------------------
+
+For a plane area:
+
+      J = Ix + Iy
+
+where:
+
+- J = Polar moment of inertia about the z-axis
+- Ix = Second moment of area about the x-axis
+- Iy = Second moment of area about the y-axis
+
+------------------------------------------------------------
+SUPERPOSITION OF SECOND MOMENTS OF AREA
+------------------------------------------------------------
+
+Important Note:
+
+Second moments of area may be added or subtracted provided they are calculated about the same reference axis.
+
+Examples:
+
+Composite Section:
+
+      ITotal = I1 + I2 + I3
+
+Section with a Hole:
+
+      ITotal = IOuter - IHole
+
+This principle is widely used in analysing built-up sections and sections containing holes or cut-outs.
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+1. Area Moment of Inertia
+   = Second Moment of Area
+
+2. Bending Resistance
+
+      Ix = ∫ y² dA
+
+3. Flexural Rigidity
+
+      EI
+
+4. Radius of Gyration
+
+      Rx = √(Ix/A)
+
+5. Polar Moment of Inertia
+
+      J = ∫ ρ² dA
+
+6. Perpendicular Axis Theorem
+
+      J = Ix + Iy
+
+7. Area moments of inertia can be added or subtracted only when referenced about the same axis.
+
+============================================================
+SUMMARY
+============================================================
+
+- The second moment of area measures resistance to bending.
+- The mass moment of inertia measures resistance to rotational acceleration.
+- Flexural rigidity (EI) quantifies the stiffness of a beam in bending.
+- The radius of gyration indicates how far an area is distributed from a reference axis.
+- The polar moment of inertia (J) measures resistance to torsion.
+- For plane areas:
+
+      J = Ix + Iy
+
+- Composite-section moments of inertia may be added or subtracted if referenced to the same axis.
