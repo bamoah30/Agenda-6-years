@@ -1,0 +1,22 @@
+Wednesday, December 9, 2026
+
+Area moment of inertia = second moment od area
+
+NB : Ix = £y²dA, x = reference axis, y= perpendicular distance from the x-axis to the start of the intereted area.
+
+NB: Mass moment of inertia is for resistance to rotational motion.
+
+EI= Flexural rigidity (quantifies resistance to bending)
+
+
+Radius of gyration represents the distance we can convert an area into a narrow strip to give the same moment of inertia.
+Rx = sqrt(Ix/A), where Rx = Radius of gyration
+
+
+Polar moment of inertai, J  used to measure the  resistance to torsion, J = £ p² A
+Where p² = x² + y²
+
+J = £ (x²+y²)dA  = £x²dA + £y²dA = Iy + Ix
+
+
+NB : Second moment of inertia can be added and subtracted if they are calculated about the same axis .
