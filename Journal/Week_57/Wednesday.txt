@@ -1,0 +1,50 @@
+Journal Entry – December 9, 2026
+Week 57, Day 3
+
+
+PROJECTS
+Project: Three Phase Induction Motor
+
+Work Completed: Revised lesson on second moment of inertia
+
+Next Steps:
+-Conlcude lessons on Chalter 3 of shigley
+
+Time Spent:
+45mins
+
+PROFESSIONAL DEVELOPMENT
+Activity: Work at Palate Foods
+
+Outcome:
+-Changed the membrane of water treatement machine
+-Serviced the heating member of a boiler 
+
+
+Lesson :
+After chsnging the membrane of the treatement machine, you perform backwash using o ly the feed pump.
+
+
+REFLECTION
+Challenges: Too tired to go according to my daily schedule
+
+Solutions / Adjustments:
+-Pushed most of the work to the next day since there won't be work and spent mlst od the time watching youtube lessons.
+
+
+Milestone:
+Ordered a sunflower elite andruino kit.
+
+
+
+General Obersavation:
+- To be financially free, it takes an insane amount of discipline and a taint of wickedness or stinginess.
+
+Tomorrow’s Focus:
+1. Complete Intro To C++
+2.Complete Ch3 of Shigley
+3. Start Chapter 4 of Modern Roboics
+
+
+
+
