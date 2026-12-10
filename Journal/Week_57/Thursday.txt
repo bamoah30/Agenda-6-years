@@ -1,0 +1,50 @@
+Journal Entry – December 10, 2026
+Week 57, Day 4
+
+
+ROBOTICS ROADMAP
+Topic Studied: Forward Kinematics
+
+Progress: Watched youtube video Ch4 of modern Robotics 
+
+Next Step: Read the book
+
+Key Takeaway (optional):
+-Forward kinemarics is for finding the orientation and position of the end effector from the orientation of the joints.
+
+Time Spent:
+35 mins
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Job at Palate Foods
+
+Outcome:
+-Helped install a new compressor, cooler and air  storage tanks.
+
+
+REFLECTION
+Challenges: Unexpected event at work made me not complete my goals for the day.
+
+Adjustments:
+- Switched to my normal routine after the days events.
+
+
+General Obersavation:
+-To make plans for greatness is easy but to follow through to the end is the difficult and most challenge way of life.
+
+
+Achievements:
+-Finished watching youtube videos on Forward kinematics, Chapter 4 of Modern Robotics
+-Read Lecture 9 of MIT's Intro to C++
+
+
+
+Tomorrow’s Focus:
+1. Complete Intro to C ++
+2. Finish Shigley Chapter 3
+
+
+
+
+
