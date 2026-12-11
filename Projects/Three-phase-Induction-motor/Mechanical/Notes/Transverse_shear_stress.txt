@@ -1,15 +1,211 @@
-First moment of area,Q = £ydA = ÿ'A, ÿ' = distance from the neutral axis to the centriod of A 
+Study Notes — Beam Shear Stress
 
-Transverse shear stress, t = VQ/Ib
-NB : Shear stress is maximus at the neutral axis and zero at the surface where A' = 0. The opposite applies to normal stress.
+============================================================
+FIRST MOMENT OF AREA AND TRANSVERSE SHEAR STRESS
+============================================================
 
+------------------------------------------------------------
+FIRST MOMENT OF AREA
+------------------------------------------------------------
 
-Beam shape                             Formula for t_max
-Rectangular                               3V/2A
-Circular                                      4V/3A
-Hollow, thin round walled        2V/A
-I-beam (thin-walled)                   V/Aweb
+Definition:
 
+The First Moment of Area is a geometric property used in the calculation of transverse shear stress in beams.
 
+It is defined as:
 
-NB: For any common cross section beam, if the beam length to heigjt ratio is greater than 10, the transvers shear streaa is negligible compared to the bending stress
+      Q = ∫ y dA
+
+or
+
+      Q = ȳ'A
+
+where:
+
+- Q = First moment of area
+- A = Area above (or below) the point where the shear stress is being evaluated
+- ȳ' = Distance from the neutral axis to the centroid of area A
+- dA = Differential area element
+
+Interpretation:
+
+The first moment of area measures how far an area is distributed from the neutral axis.
+
+------------------------------------------------------------
+TRANSVERSE SHEAR STRESS
+------------------------------------------------------------
+
+Definition:
+
+The transverse shear stress at a point in a beam is given by:
+
+      τ = VQ / Ib
+
+where:
+
+- τ = Transverse shear stress
+- V = Internal shear force acting on the cross-section
+- Q = First moment of area
+- I = Second moment of area about the neutral axis
+- b = Width (or thickness) of the beam at the point of interest
+
+------------------------------------------------------------
+DISTRIBUTION OF SHEAR STRESS
+------------------------------------------------------------
+
+Important Note:
+
+For most beam cross-sections:
+
+- Shear stress is maximum at the neutral axis.
+- Shear stress is zero at the outermost surfaces.
+
+Reason:
+
+At the outer surface,
+
+      A' = 0
+
+therefore,
+
+      Q = 0
+
+and hence,
+
+      τ = 0
+
+------------------------------------------------------------
+
+Relationship with Bending Stress:
+
+Shear Stress:
+
+      Maximum at the neutral axis
+           ↓
+      Zero at the outer fibres
+
+Normal (Bending) Stress:
+
+      Zero at the neutral axis
+           ↓
+      Maximum at the outer fibres
+
+Thus, the shear stress distribution is opposite to the bending stress distribution.
+
+------------------------------------------------------------
+MAXIMUM SHEAR STRESS FOR COMMON CROSS-SECTIONS
+------------------------------------------------------------
+
+Rectangular Section:
+
+      τmax = 3V/(2A)
+
+------------------------------------------------------------
+
+Solid Circular Section:
+
+      τmax = 4V/(3A)
+
+------------------------------------------------------------
+
+Thin-Walled Hollow Circular Section:
+
+      τmax = 2V/A
+
+------------------------------------------------------------
+
+Thin-Walled I-Section:
+
+      τmax ≈ V/Aweb
+
+where:
+
+- Aweb = Area of the web
+
+Most of the transverse shear force is carried by the web of the I-beam.
+
+------------------------------------------------------------
+SHEAR STRESS VS BENDING STRESS
+------------------------------------------------------------
+
+Engineering Rule of Thumb:
+
+For most common beam cross-sections,
+
+if
+
+      Length / Height > 10
+
+then
+
+      Transverse Shear Stress << Bending Stress
+
+and the transverse shear stress may often be neglected in preliminary beam analysis.
+
+This assumption forms the basis of the Euler-Bernoulli Beam Theory.
+
+------------------------------------------------------------
+PRACTICAL IMPLICATIONS
+------------------------------------------------------------
+
+Short, Deep Beams:
+
+- Shear stresses can be significant.
+- Shear deformation should be considered.
+
+Long, Slender Beams:
+
+- Bending stresses dominate.
+- Shear stresses are usually negligible.
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+First Moment of Area:
+
+      Q = ∫ y dA = ȳ'A
+
+Transverse Shear Stress:
+
+      τ = VQ/Ib
+
+Maximum Shear Stress:
+
+Rectangular Section:
+      τmax = 3V/(2A)
+
+Solid Circular Section:
+      τmax = 4V/(3A)
+
+Thin-Walled Circular Section:
+      τmax = 2V/A
+
+Thin-Walled I-Beam:
+      τmax ≈ V/Aweb
+
+Important Relationships:
+
+- Shear stress is maximum at the neutral axis.
+- Shear stress is zero at the outer surface.
+- Bending stress is zero at the neutral axis.
+- Bending stress is maximum at the outer surface.
+
+============================================================
+SUMMARY
+============================================================
+
+1. The first moment of area (Q) is used in shear-stress calculations.
+
+2. Transverse shear stress is given by:
+
+      τ = VQ/Ib
+
+3. Shear stress is maximum at the neutral axis and zero at the outer fibres.
+
+4. Bending stress follows the opposite distribution:
+   zero at the neutral axis and maximum at the outer fibres.
+
+5. For beams with Length/Height > 10, shear stresses are typically much smaller than bending stresses and may be neglected in many engineering analyses.
+
+6. In thin-walled I-beams, most shear force is carried by the web.
