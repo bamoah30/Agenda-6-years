@@ -1,4 +1,4 @@
-Study Notes — Beam Shear Stress
+  Study Notes — Beam Shear Stress
 
 ============================================================
 FIRST MOMENT OF AREA AND TRANSVERSE SHEAR STRESS
@@ -171,22 +171,22 @@ Transverse Shear Stress:
       τ = VQ/Ib
 
 Maximum Shear Stress:
-
+x4b. 3xrv. 6
+   3?lsunrp?yxh7d7bbnhbd   τmax = 3V/(2A)
 Rectangular Section:
-      τmax = 3V/(2A)
-
+3p=;<33
 Solid Circular Section:
       τmax = 4V/(3A)
 
-Thin-Walled Circular Section:
+Thin-Walled Circular Sect ion:
       τmax = 2V/A
 
 Thin-Walled I-Beam:
       τmax ≈ V/Aweb
 
 Important Relationships:
-
 - Shear stress is maximum at the neutral axis.
+x4h u x r? 
 - Shear stress is zero at the outer surface.
 - Bending stress is zero at the neutral axis.
 - Bending stress is maximum at the outer surface.
