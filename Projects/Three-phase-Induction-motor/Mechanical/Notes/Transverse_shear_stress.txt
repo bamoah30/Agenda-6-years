@@ -1,0 +1,15 @@
+First moment of area,Q = £ydA = ÿ'A, ÿ' = distance from the neutral axis to the centriod of A 
+
+Transverse shear stress, t = VQ/Ib
+NB : Shear stress is maximus at the neutral axis and zero at the surface where A' = 0. The opposite applies to normal stress.
+
+
+Beam shape                             Formula for t_max
+Rectangular                               3V/2A
+Circular                                      4V/3A
+Hollow, thin round walled        2V/A
+I-beam (thin-walled)                   V/Aweb
+
+
+
+NB: For any common cross section beam, if the beam length to heigjt ratio is greater than 10, the transvers shear streaa is negligible compared to the bending stress
