@@ -1,36 +1,53 @@
-Journal Entry – December 11, 2026
-Week 57, Day 5
+Journal Entry – December 11, 2026 | Week 57, Day 5
+==================================================
 
 PROJECTS
-Project: Three Phase Induction Motor
+--------------------------------------------------
+Project:
+- Three-Phase Induction Motor
 
-Work Completed: Bending Shear stress in Beams 
+Work Completed:
+- Studied Bending Shear Stress in Beams
+
+
 
 Next Steps:
--Read Torsion
+- Begin studying Torsion
+
 Time Spent:
-45mins
+- 45 minutes
+
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Worked at Palate Foods
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
 Outcome:
--Solved leakage problems in poki machines
+- Resolved leakage issues on Poki machines
 
+Lesson Learned:
+- Consistently identifying and addressing the root cause of leakages is essential for reducing downtime and improving machine reliability.
+
+--------------------------------------------------
 
 REFLECTION
-Challenges: Difficult in sticking to my daily budget  
+--------------------------------------------------
+Challenges:
+- Difficulty staying within my daily budget.
 
 Solutions / Adjustments:
-- Make room for buffer in drawing budgets 
+- Include a buffer in future budgets to account for unexpected expenses while still maintaining financial discipline.
 
-General Obersavation:
--My energy level before the start of my new routine  and first two weeks into the routine are way higher than now.
+General Observation:
+- My energy levels before starting my new routine, and during the first two weeks of following it, were noticeably higher than they are now.
 
-Tomorrow’s Focus:
-1.Switch to weekend Reads
+Reflection:
+- This may indicate that some aspects of the routine need adjustment. Factors such as sleep quality, workload, nutrition, recovery, or the novelty of the routine may be influencing my current energy levels.
 
+Tomorrow's Focus:
+1. Switch to Weekend Reads
+2. Use the time to recover mentally while maintaining the habit of learning
 
-
-
-
+==================================================
