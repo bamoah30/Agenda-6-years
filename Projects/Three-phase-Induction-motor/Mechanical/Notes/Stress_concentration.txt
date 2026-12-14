@@ -1,0 +1,13 @@
+
+-Stress raisers are discontinuity in the geometry of a member.
+-They occur in areas of stress concentration.
+
+kt = ơmax/ơo.        kts = xmax/ xo , x = tao
+
+
+
+kt and kts are stress concentration factors used to relate actual maximum stress at the discontinuity to the nominal stress.
+
+
+
+NB: the nominal stress , ơo or xo, is the stress calculated by using elementary stress equations and net area or net cross section.

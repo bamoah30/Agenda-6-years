@@ -2,9 +2,9 @@ Jo  ?urnal Entry – December 10, 2026 | Week 57, Day 4
 ==================================================
 '  ' 
 ROBOTICS ROADMAP
---------------------------------------------- 6？-----
+--------------------------------------------------
 Topic Studied:
-- Forwa?2l? ?rd Kinematics
+- Forward Kinematics
 
 Progress:
 - Completed the Chapter 4 video lectures from Modern Robotics

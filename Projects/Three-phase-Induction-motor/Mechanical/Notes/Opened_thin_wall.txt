@@ -1,0 +1,8 @@
+Whem the median line is not closed, we have opened section.
+tao = z  theta = x
+
+z = Gx1c = 3T/lc²
+
+
+c = thickness of the wall.
+

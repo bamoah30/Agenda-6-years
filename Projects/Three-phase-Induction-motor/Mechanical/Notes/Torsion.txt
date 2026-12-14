@@ -1,0 +1,29 @@
+Let z = theta x = tao
+For solid round bar 
+z = Tl/GJ
+ T= torque, l = length, G = modulus of rigidity, J = Polar moment of area
+
+x= Tp/J,    x_max = Tr/J
+
+
+J = pie d⁴/32  ( solid round section)
+
+
+For rectangular section of b×c, where b = longest side and c = shortest side 
+
+z = Tl/ɓbc²G.       ɓ = beta
+xmax = T / (alpha(bc²)) = (T/bc²)(3+1.8/(b/c))
+
+
+
+H=FV/33000. = 2pieTn/33000(12)   = Tn/63025
+Where H= power, hp
+T= torque,lbf.in,     n = shaft speed , rev/min.      , F = force, lbf           V = velocity , ft/min
+
+
+Note H = Tŵ where 
+H= power, W,        T = torque, N.m.       ŵ = angular velocity , rad/s
+
+
+
+T÷ 9.55H/n,      n in rev/ min

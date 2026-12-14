@@ -1,0 +1,8 @@
+tao = z       theta = x
+
+z = T/(2Amt) and x1 = Tlm/(2GAm²t)
+
+
+Where: Am = area enclosed by the section median line .
+x1 = angular twist( radian) per unit length
+lm = length of section median line 
