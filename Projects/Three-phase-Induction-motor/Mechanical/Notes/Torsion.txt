@@ -1,29 +1,301 @@
-Let z = theta x = tao
-For solid round bar 
-z = Tl/GJ
- T= torque, l = length, G = modulus of rigidity, J = Polar moment of area
+Study Notes — Torsion of Shafts and Power Transmission
 
-x= Tp/J,    x_max = Tr/J
+============================================================
+TORSION OF SHAFTS
+============================================================
 
+------------------------------------------------------------
+ANGLE OF TWIST
+------------------------------------------------------------
 
-J = pie d⁴/32  ( solid round section)
+Notation:
 
+      θ = Angle of Twist (radians)
+      τ = Shear Stress
 
-For rectangular section of b×c, where b = longest side and c = shortest side 
+For a solid circular shaft:
 
-z = Tl/ɓbc²G.       ɓ = beta
-xmax = T / (alpha(bc²)) = (T/bc²)(3+1.8/(b/c))
+            TL
+      θ = ------
+           GJ
 
+where:
 
+- θ = Angle of twist (rad)
+- T = Applied torque
+- L = Length of shaft
+- G = Shear modulus of elasticity (modulus of rigidity)
+- J = Polar moment of inertia
 
-H=FV/33000. = 2pieTn/33000(12)   = Tn/63025
-Where H= power, hp
-T= torque,lbf.in,     n = shaft speed , rev/min.      , F = force, lbf           V = velocity , ft/min
+Interpretation:
 
+The angle of twist increases with:
+- Applied torque (T)
+- Shaft length (L)
 
-Note H = Tŵ where 
-H= power, W,        T = torque, N.m.       ŵ = angular velocity , rad/s
+The angle of twist decreases with:
+- Shear modulus (G)
+- Polar moment of inertia (J)
 
+------------------------------------------------------------
+SHEAR STRESS IN CIRCULAR SHAFTS
+------------------------------------------------------------
 
+The shear stress at any radial distance ρ from the centre is:
 
-T÷ 9.55H/n,      n in rev/ min
+            Tρ
+      τ = ----
+            J
+
+where:
+
+- τ = Shear stress
+- T = Applied torque
+- ρ = Radial distance from shaft centre
+- J = Polar moment of inertia
+
+------------------------------------------------------------
+
+Maximum Shear Stress
+
+Since the maximum stress occurs at the outer surface:
+
+      ρ = r
+
+therefore
+
+            Tr
+      τmax = ----
+             J
+
+where:
+
+- r = Shaft radius
+
+------------------------------------------------------------
+POLAR MOMENT OF INERTIA
+------------------------------------------------------------
+
+For a solid circular shaft:
+
+             πd⁴
+      J = --------
+              32
+
+where:
+
+- d = Diameter of shaft
+
+------------------------------------------------------------
+TORSION OF RECTANGULAR SECTIONS
+------------------------------------------------------------
+
+For a rectangular section of dimensions:
+
+- b = Longer side
+- c = Shorter side
+
+the angle of twist is approximately:
+
+             TL
+      θ = ------------
+           βbc³G
+
+where:
+
+- β = Torsional coefficient
+- T = Torque
+- L = Length
+- G = Shear modulus
+- b = Longer side
+- c = Shorter side
+
+------------------------------------------------------------
+
+Maximum Shear Stress
+
+             T
+      τmax = --------
+            αbc²
+
+where:
+
+- α = Stress coefficient
+
+A commonly used approximation is:
+
+                   T
+      τmax = -------------- 
+               bc²
+
+               (3 + 1.8/(b/c))
+
+This expression shows that the maximum shear stress depends strongly on the aspect ratio of the rectangle.
+
+------------------------------------------------------------
+POWER TRANSMISSION BY SHAFTS
+------------------------------------------------------------
+
+Imperial Units
+
+Power transmitted by a rotating shaft is:
+
+      H = FV/33000
+
+where:
+
+- H = Power (horsepower, hp)
+- F = Force (lbf)
+- V = Velocity (ft/min)
+
+------------------------------------------------------------
+
+Since
+
+      V = 2πrn
+
+and
+
+      T = Fr
+
+it can be shown that:
+
+            Tn
+      H = --------
+           63025
+
+where:
+
+- H = Horsepower (hp)
+- T = Torque (lbf·in)
+- n = Shaft speed (rev/min)
+
+This is a widely used shaft-power equation in imperial units.
+
+------------------------------------------------------------
+POWER-TORQUE RELATIONSHIP (SI UNITS)
+------------------------------------------------------------
+
+In SI units:
+
+      P = Tω
+
+where:
+
+- P = Power (W)
+- T = Torque (N·m)
+- ω = Angular velocity (rad/s)
+
+Interpretation:
+
+Power transmitted by a rotating shaft equals torque multiplied by angular velocity.
+
+------------------------------------------------------------
+RELATIONSHIP BETWEEN POWER AND SPEED
+------------------------------------------------------------
+
+Since
+
+            2πn
+      ω = -------
+              60
+
+where n is measured in rev/min,
+
+substituting into
+
+      P = Tω
+
+gives
+
+            9550P
+      T = --------
+              n
+
+or equivalently
+
+            9.55P
+      T = --------
+             n
+
+when:
+
+- P is expressed in kW
+- T is expressed in N·m
+- n is expressed in rev/min
+
+This equation is commonly used in machine design and power-transmission calculations.
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+Angle of Twist:
+
+            TL
+      θ = ------
+           GJ
+
+Shear Stress:
+
+            Tρ
+      τ = ----
+            J
+
+Maximum Shear Stress:
+
+            Tr
+      τmax = ----
+             J
+
+Polar Moment of Inertia:
+
+             πd⁴
+      J = --------
+              32
+
+Power (SI):
+
+      P = Tω
+
+Torque-Power-Speed Relation:
+
+            9550P
+      T = --------
+              n
+
+============================================================
+SUMMARY
+============================================================
+
+1. Torsion causes shafts to twist and develop shear stresses.
+
+2. The angle of twist of a circular shaft is:
+
+            TL
+      θ = ------
+           GJ
+
+3. The maximum shear stress occurs at the outer surface:
+
+            Tr
+      τmax = ----
+             J
+
+4. For a solid circular shaft:
+
+             πd⁴
+      J = --------
+              32
+
+5. Power transmitted by a rotating shaft is:
+
+      P = Tω
+
+6. In machine design, torque can be calculated from power and speed using:
+
+            9550P
+      T = --------
+              n
+
+7. Increasing shaft diameter significantly improves torsional strength because J is proportional to d⁴.

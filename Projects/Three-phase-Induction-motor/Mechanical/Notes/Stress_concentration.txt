@@ -1,13 +1,182 @@
+Study Notes — Stress Concentration and Stress Raisers
 
--Stress raisers are discontinuity in the geometry of a member.
--They occur in areas of stress concentration.
+============================================================
+STRESS RAISERS AND STRESS CONCENTRATION
+============================================================
 
-kt = ơmax/ơo.        kts = xmax/ xo , x = tao
+------------------------------------------------------------
+STRESS RAISERS
+------------------------------------------------------------
 
+Definition:
 
+Stress raisers are geometric discontinuities in a machine member or structural component that cause local increases in stress.
 
-kt and kts are stress concentration factors used to relate actual maximum stress at the discontinuity to the nominal stress.
+Examples include:
 
+- Holes
+- Keyways
+- Grooves
+- Threads
+- Sharp corners
+- Notches
+- Sudden changes in cross-section
 
+These features disturb the uniform flow of stress through the component.
 
-NB: the nominal stress , ơo or xo, is the stress calculated by using elementary stress equations and net area or net cross section.
+------------------------------------------------------------
+STRESS CONCENTRATION
+------------------------------------------------------------
+
+Definition:
+
+Stress concentration is the localized increase in stress that occurs near a geometric discontinuity.
+
+The highest stress usually occurs at or near the discontinuity and can be significantly greater than the average stress in the member.
+
+------------------------------------------------------------
+STRESS CONCENTRATION FACTORS
+------------------------------------------------------------
+
+Normal Stress Concentration Factor
+
+      Kt = σmax / σo
+
+where:
+
+- Kt = Stress concentration factor
+- σmax = Actual maximum stress at the discontinuity
+- σo = Nominal stress
+
+------------------------------------------------------------
+
+Shear Stress Concentration Factor
+
+      Kts = τmax / τo
+
+where:
+
+- Kts = Shear stress concentration factor
+- τmax = Actual maximum shear stress at the discontinuity
+- τo = Nominal shear stress
+
+------------------------------------------------------------
+INTERPRETATION
+------------------------------------------------------------
+
+Stress concentration factors relate the actual peak stress at a discontinuity to the stress predicted by elementary strength-of-materials equations.
+
+Thus:
+
+      Actual Stress
+      =
+      Stress Concentration Factor
+      ×
+      Nominal Stress
+
+For normal stress:
+
+      σmax = Ktσo
+
+For shear stress:
+
+      τmax = Ktsτo
+
+------------------------------------------------------------
+NOMINAL STRESS
+------------------------------------------------------------
+
+Definition:
+
+Nominal stress is the stress calculated using elementary stress formulas without accounting for stress concentration effects.
+
+It is typically computed using:
+
+- Net cross-sectional area
+- Net section properties
+
+Examples:
+
+Axial Stress:
+
+      σo = P/A
+
+Bending Stress:
+
+      σo = Mc/I
+
+Shear Stress:
+
+      τo = VQ/Ib
+
+where the effects of holes, grooves, fillets, and other discontinuities are ignored.
+
+------------------------------------------------------------
+IMPORTANCE IN MACHINE DESIGN
+------------------------------------------------------------
+
+Stress concentrations are critical because failure often begins at locations of maximum stress rather than locations of average stress.
+
+Areas containing stress raisers are common sites for:
+
+- Crack initiation
+- Fatigue failure
+- Fracture
+- Material yielding
+
+For this reason, machine designers frequently use:
+
+- Fillets
+- Rounded corners
+- Smooth geometric transitions
+
+to reduce stress concentrations.
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+Stress Raiser:
+   A geometric discontinuity that increases local stress.
+
+Stress Concentration:
+   Localized increase in stress near a discontinuity.
+
+Normal Stress Concentration Factor:
+
+      Kt = σmax / σo
+
+Shear Stress Concentration Factor:
+
+      Kts = τmax / τo
+
+Actual Normal Stress:
+
+      σmax = Ktσo
+
+Actual Shear Stress:
+
+      τmax = Ktsτo
+
+Nominal Stress:
+   Stress calculated using elementary equations and net section properties.
+
+============================================================
+SUMMARY
+============================================================
+
+1. Stress raisers are geometric discontinuities such as holes, notches, keyways, and grooves.
+
+2. These discontinuities create stress concentrations.
+
+3. The stress concentration factor quantifies how much the local stress exceeds the nominal stress.
+
+      Kt = σmax / σo
+
+      Kts = τmax / τo
+
+4. Nominal stress is calculated using elementary stress formulas and ignores local geometric effects.
+
+5. Most fatigue cracks and failures initiate at locations of stress concentration.
+
+6. Smooth transitions, fillets, and larger radii help reduce stress concentrations.

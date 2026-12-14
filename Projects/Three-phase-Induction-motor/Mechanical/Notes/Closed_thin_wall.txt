@@ -1,8 +1,182 @@
-tao = z       theta = x
+Study Notes — Torsion of Thin-Walled Closed Sections
 
-z = T/(2Amt) and x1 = Tlm/(2GAm²t)
+============================================================
+TORSION OF THIN-WALLED CLOSED SECTIONS
+============================================================
 
+------------------------------------------------------------
+CLOSED THIN-WALLED SECTIONS
+------------------------------------------------------------
 
-Where: Am = area enclosed by the section median line .
-x1 = angular twist( radian) per unit length
-lm = length of section median line 
+Definition:
+
+A thin-walled section is said to be closed when its median line forms a closed loop.
+
+Examples:
+
+- Circular tubes
+- Rectangular tubes
+- Box sections
+- Hollow structural sections
+
+Closed sections possess significantly greater torsional rigidity than open sections.
+
+------------------------------------------------------------
+SHEAR STRESS IN CLOSED THIN-WALLED SECTIONS
+------------------------------------------------------------
+
+For a single-cell thin-walled closed section of uniform thickness:
+
+      τ = T/(2Aₘt)
+
+where:
+
+- τ = Shear stress
+- T = Applied torque
+- Aₘ = Area enclosed by the median line
+- t = Wall thickness
+
+This relationship is known as the Bredt-Batho equation.
+
+------------------------------------------------------------
+ANGLE OF TWIST PER UNIT LENGTH
+------------------------------------------------------------
+
+The rate of twist (angle of twist per unit length) is given by:
+
+            Tlₘ
+θ' = ----------------
+      2GAₘ²t
+
+where:
+
+- θ' = Angle of twist per unit length (rad/m)
+- T = Applied torque
+- lₘ = Length of the median line
+- G = Shear modulus of elasticity
+- Aₘ = Area enclosed by the median line
+- t = Wall thickness
+
+Interpretation:
+
+The rate of twist increases with:
+
+- Higher torque (T)
+- Longer median line length (lₘ)
+
+and decreases with:
+
+- Larger enclosed area (Aₘ)
+- Greater wall thickness (t)
+- Higher shear modulus (G)
+
+------------------------------------------------------------
+AREA ENCLOSED BY THE MEDIAN LINE
+------------------------------------------------------------
+
+Aₘ = Area enclosed by the median line of the thin-walled section.
+
+The median line is an imaginary line passing through the middle of the wall thickness.
+
+For thin-walled sections, calculations are performed using the median-line geometry rather than the outer or inner dimensions.
+
+------------------------------------------------------------
+LENGTH OF THE MEDIAN LINE
+------------------------------------------------------------
+
+lₘ = Total length of the median line around the closed section.
+
+For example:
+
+- Circular tube:
+      lₘ = πDₘ
+
+where Dₘ is the median diameter.
+
+------------------------------------------------------------
+EFFECT OF GEOMETRY
+------------------------------------------------------------
+
+Observe from
+
+            Tlₘ
+θ' = ----------------
+      2GAₘ²t
+
+that:
+
+      θ' ∝ 1/Aₘ²
+
+This means that increasing the enclosed area greatly reduces the angle of twist.
+
+Therefore, hollow closed sections are extremely efficient in resisting torsion.
+
+------------------------------------------------------------
+COMPARISON WITH OPEN SECTIONS
+------------------------------------------------------------
+
+Open Sections:
+- Low torsional rigidity
+- Significant warping
+- Large angles of twist
+
+Examples:
+- I-sections
+- Channel sections
+- Angle sections
+
+------------------------------------------------------------
+
+Closed Sections:
+- High torsional rigidity
+- Small angles of twist
+- More uniform shear-stress distribution
+
+Examples:
+- Tubes
+- Box sections
+- Hollow shafts
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+Shear Stress:
+
+      τ = T/(2Aₘt)
+
+Rate of Twist:
+
+            Tlₘ
+θ' = ----------------
+      2GAₘ²t
+
+where:
+
+- Aₘ = Area enclosed by the median line
+- lₘ = Length of the median line
+- t = Wall thickness
+- G = Shear modulus
+- T = Applied torque
+
+============================================================
+SUMMARY
+============================================================
+
+1. A closed section has a median line that forms a closed loop.
+
+2. The shear stress in a thin-walled closed section is:
+
+      τ = T/(2Aₘt)
+
+3. The angle of twist per unit length is:
+
+            Tlₘ
+θ' = ----------------
+      2GAₘ²t
+
+4. Increasing wall thickness, enclosed area, or shear modulus reduces twisting.
+
+5. Closed sections are much more efficient in resisting torsion than open sections.
+
+6. Hollow tubes and box sections are widely used because they provide high torsional rigidity for relatively low weight.
