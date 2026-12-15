@@ -1,47 +1,74 @@
-Journal Entry – December 15, 2026
-Week 58, Day 2
-
-
+Journal Entry – December 15, 2026 | Week 58, Day 2
+==================================================
 
 ROBOTICS ROADMAP
-Course: Robotics 101
-Topic Studied: Coordinate Transformation and Forward Kinematics
+--------------------------------------------------
+Course:
+- Robotics 101
+
+Topic Studied:
+- Coordinate Transformations
+- Forward Kinematics
 
 
+Progress:
+- Continued studying the relationship between robot joint configurations and end-effector pose.
 
+Key Takeaways:
+1. In forward kinematics, the robot's geometric parameters and joint variables are known.
+2. The objective is to determine the position and orientation of the end-effector.
+3. Forward kinematics answers the question:
+   "Given the joint values, where is the robot's end-effector located and how is it oriented?"
 
+Time Spent:
+- 45 minutes
 
-Key Takeaway:
-In forward kinematics, robots parameters are given and you are supposed to determone the position and orientation of the robot
-
-Time Spent:45 mins
-
-
+--------------------------------------------------
 
 PROJECTS
-Project: Three phase induction motor
+--------------------------------------------------
+Project:
+- Three-Phase Induction Motor
 
-Work Completed: Maximum Shear Stress theory
+Work Completed:
+- Studied the Maximum Shear Stress Theory (Tresca Failure Theory)
+
+Key Concepts:
+- Maximum Shear Stress Theory:
+  A failure criterion stating that yielding begins when the maximum shear stress in a material reaches the maximum shear stress observed at yielding during a simple tensile test.
 
 
-Time Spent: 1 hour
+Time Spent:
+- 1 hour
 
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Job at Palate Foods
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
 Outcome:
-Serviced the heating element of a boiler machine
+- Serviced the heating element of a boiler machine
 
+Lesson Learned:
+- Periodic inspection and maintenance of heating elements can help prevent unexpected equipment downtime and maintain efficient operation.
 
-General Obersavation:
-Most of the youth in Africa have no skills to earn income.We jist hustle away through survival and at our old age, living becomes expensive 
+--------------------------------------------------
 
-Tomorrow’s Focus:
-1. Finish lesson of failure theories
-2. Complete Rob 101
+REFLECTION
+--------------------------------------------------
+General Observation:
+- A significant number of young people focus primarily on day-to-day survival and income generation without developing marketable skills. Long-term financial stability often depends on acquiring valuable skills that can create opportunities and generate income over time.
 
+Observation:
+- Technical skills compound in value. The more skills developed and applied consistently, the greater the potential for future opportunities and career growth.
 
+--------------------------------------------------
 
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Complete the lessons on Failure Theories
+2. Complete Robotics 101
 
-
+==================================================
