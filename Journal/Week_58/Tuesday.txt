@@ -1,0 +1,47 @@
+Journal Entry – December 15, 2026
+Week 58, Day 2
+
+
+
+ROBOTICS ROADMAP
+Course: Robotics 101
+Topic Studied: Coordinate Transformation and Forward Kinematics
+
+
+
+
+
+Key Takeaway:
+In forward kinematics, robots parameters are given and you are supposed to determone the position and orientation of the robot
+
+Time Spent:45 mins
+
+
+
+PROJECTS
+Project: Three phase induction motor
+
+Work Completed: Maximum Shear Stress theory
+
+
+Time Spent: 1 hour
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Job at Palate Foods
+
+Outcome:
+Serviced the heating element of a boiler machine
+
+
+General Obersavation:
+Most of the youth in Africa have no skills to earn income.We jist hustle away through survival and at our old age, living becomes expensive 
+
+Tomorrow’s Focus:
+1. Finish lesson of failure theories
+2. Complete Rob 101
+
+
+
+
+
