@@ -1,11 +1,214 @@
+Study Notes — Maximum Shear Stress (MSS) Theory
+(Tresca Theory / Guest Theory)
 
-Maximum Shesr Stress (MSS) theory also know as Tresca or Guest  theory predicts that yielding begins whenever the maximum shesr stress jn any element equals or exceeda the maximum shear stress in a tension-test specimen of the same material when that specimen begins to yield.
- tmax = (ơ1 -ơ2)/2 >= Sy/2
+============================================================
+MAXIMUM SHEAR STRESS (MSS) THEORY
+============================================================
 
-Ssy= 0.5Sy
+------------------------------------------------------------
+OVERVIEW
+------------------------------------------------------------
 
+The Maximum Shear Stress Theory (MSS), also known as the:
 
-Adding factor of safety:
-tmax = Sy/2n.   
+- Tresca Theory
+- Guest Theory
 
-Or ơ1-ơ2 = Sy/n
+predicts that yielding begins when the maximum shear stress in a component reaches or exceeds the maximum shear stress at yield in a uniaxial tension test of the same material.
+
+The theory is primarily used for:
+
+- Ductile materials
+- Steel components
+- Shafts and machine elements
+
+------------------------------------------------------------
+YIELDING CRITERION
+------------------------------------------------------------
+
+For a general state of stress with principal stresses:
+
+      σ₁ ≥ σ₂ ≥ σ₃
+
+the maximum shear stress is:
+
+              σ₁ - σ₃
+      τmax = --------
+               2
+
+According to the MSS Theory, yielding begins when:
+
+              σ₁ - σ₃
+      τmax = -------- ≥ Sy/2
+               2
+
+where:
+
+- τmax = Maximum shear stress
+- Sy = Yield strength of the material
+
+------------------------------------------------------------
+SHEAR YIELD STRENGTH
+------------------------------------------------------------
+
+The shear yield strength is defined as:
+
+      Ssy = Sy/2
+
+where:
+
+- Ssy = Shear yield strength
+- Sy = Tensile yield strength
+
+Thus, yielding occurs when:
+
+      τmax ≥ Ssy
+
+------------------------------------------------------------
+FACTOR OF SAFETY
+------------------------------------------------------------
+
+Including a factor of safety n:
+
+            Sy
+      τmax = ----
+             2n
+
+or equivalently,
+
+           σ₁ - σ₃         Sy
+      ---------------- = ----
+           2              2n
+
+Multiplying both sides by 2 gives:
+
+      σ₁ - σ₃ = Sy/n
+
+This form is commonly used in machine design calculations.
+
+------------------------------------------------------------
+DESIGN EQUATIONS
+------------------------------------------------------------
+
+Yield Condition:
+
+              σ₁ - σ₃
+      τmax = --------
+                2
+
+------------------------------------------------------------
+
+Failure Criterion:
+
+           σ₁ - σ₃         Sy
+      ---------------- ≥ ----
+             2             2
+
+------------------------------------------------------------
+
+Safe Design Criterion:
+
+           σ₁ - σ₃         Sy
+      ---------------- ≤ ----
+              2            2n
+
+------------------------------------------------------------
+
+Alternative Form:
+
+      σ₁ - σ₃ ≤ Sy/n
+
+------------------------------------------------------------
+SPECIAL CASE: UNIAXIAL TENSION
+------------------------------------------------------------
+
+For a tensile test:
+
+      σ₁ = Sy
+      σ₂ = 0
+      σ₃ = 0
+
+Therefore:
+
+              Sy - 0
+      τmax = -------
+               2
+
+              Sy
+      τmax = ----
+              2
+
+This result forms the basis of the MSS Theory.
+
+------------------------------------------------------------
+ADVANTAGES OF MSS THEORY
+------------------------------------------------------------
+
+1. Simple and easy to apply.
+2. Provides conservative designs for ductile materials.
+3. Widely used in machine design.
+4. Gives good predictions for many steel components under static loading.
+
+------------------------------------------------------------
+LIMITATIONS
+------------------------------------------------------------
+
+1. Best suited for ductile materials.
+2. Less accurate than the Distortion Energy (Von Mises) Theory for predicting yielding in complex stress states.
+3. Often produces slightly more conservative designs.
+
+------------------------------------------------------------
+KEY CONCEPTS
+------------------------------------------------------------
+
+Maximum Shear Stress Theory
+   = Tresca Theory
+   = Guest Theory
+
+Maximum Shear Stress:
+
+             σ₁ - σ₃
+      τmax = --------
+               2
+
+Shear Yield Strength:
+
+      Ssy = Sy/2
+
+Yielding Occurs When:
+
+           σ₁ - σ₃
+      ---------------- ≥ Sy/2
+             2
+
+Design Equation with Factor of Safety:
+
+      σ₁ - σ₃ ≤ Sy/n
+
+============================================================
+SUMMARY
+============================================================
+
+1. The Maximum Shear Stress Theory is commonly known as the Tresca or Guest Theory.
+
+2. Yielding begins when the maximum shear stress reaches the shear stress at yield in a tension-test specimen.
+
+3. The maximum shear stress is:
+
+              σ₁ - σ₃
+      τmax = --------
+                2
+
+4. The shear yield strength is:
+
+      Ssy = Sy/2
+
+5. Including a factor of safety n:
+
+      τmax ≤ Sy/(2n)
+
+6. An equivalent design form is:
+
+      σ₁ - σ₃ ≤ Sy/n
+
+7. The MSS Theory is mainly used for ductile materials and is generally conservative.
