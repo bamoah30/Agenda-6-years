@@ -1,0 +1,11 @@
+
+Maximum Shesr Stress (MSS) theory also know as Tresca or Guest  theory predicts that yielding begins whenever the maximum shesr stress jn any element equals or exceeda the maximum shear stress in a tension-test specimen of the same material when that specimen begins to yield.
+ tmax = (ơ1 -ơ2)/2 >= Sy/2
+
+Ssy= 0.5Sy
+
+
+Adding factor of safety:
+tmax = Sy/2n.   
+
+Or ơ1-ơ2 = Sy/n
