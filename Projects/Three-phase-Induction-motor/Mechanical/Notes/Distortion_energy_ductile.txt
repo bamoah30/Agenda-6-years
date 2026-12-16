@@ -1,0 +1,34 @@
+Distortion energy theory = The von Mises or Von Mises-Hencky theory= The shear energy theory = The octahedral-shear-stress theory.
+
+Yielding occurs when the distortion strain energy per unit volume reaches or exceeds the distortion strain energy per unit volume for yield in simple tension or compression of the same material.
+
+Ơav = (ơ1+ơ2+ơ3)/3
+ơav = hydrostatic stress= stress causimg volumetric deformation.
+
+
+
+Strain energy per unot volume for simple tension is given by :
+u= 1/2 ɛơ
+
+
+For 3-D:
+u= 1/2E [ơ1² + ơ2² + ơ3²- 2v(ơ1ơ2 + ơ2ơ3 + ơ3ơ1]
+
+
+ơ' >= Sy, ơ' = von Mises stress =
+[((ơ1-ơ2)² + (ơ2-ơ3)² + (ơ3-ơ1)²)/2]^(½)
+
+
+For principal Stress:
+ơ' = (ơA²  - ơAơB + ơB²)^(1/2)
+
+
+Using the xyz components in 3-D :
+ơ' = (1/sqrt(2))[(ơx - ơy)² + (ơy - ơz)² + (ơz- ơx)² + 6 ( txy² + tyz² + tzx²)]^½
+
+For plane :
+ơ' = (ơx² -ơxy + ơy² +3txy²)^½
+ txy = Sy/sqrt(3) = 0.577Sy
+NB: t = tao
+
+ơ' = Sy/n
