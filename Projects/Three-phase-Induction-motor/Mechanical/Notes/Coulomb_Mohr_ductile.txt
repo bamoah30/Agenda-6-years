@@ -1,0 +1,8 @@
+Coulomb-Mohr Theory for ductile material is used when the material has different tensile and compressive strength
+
+
+design equation:
+ơ1/St. - ơ3/Sc = 1/n
+
+
+Ssy= (SytSyc)/(Syt + Syc)

@@ -1,0 +1,8 @@
+Maximum-Normal-stress for brittle material theory state that failure occurs whenever one of the three principal stresses equal or exceeds the strength of the material.
+
+
+ơ1>= Sut or ơ3 <= -Suc
+
+Sut and Suc are ultiamte tensile and compressive strength.
+
+ơA = Sut/n.           ơB = -Suc/n
