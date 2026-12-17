@@ -1,34 +1,537 @@
-Distortion energy theory = The von Mises or Von Mises-Hencky theory= The shear energy theory = The octahedral-shear-stress theory.
+Study Notes — Distortion Energy Theory (Von Mises)
 
-Yielding occurs when the distortion strain energy per unit volume reaches or exceeds the distortion strain energy per unit volume for yield in simple tension or compression of the same material.
+============================================================
+DISTORTION ENERGY THEORY (DET)
+============================================================
 
-Ơav = (ơ1+ơ2+ơ3)/3
-ơav = hydrostatic stress= stress causimg volumetric deformation.
+------------------------------------------------------------
+1. INTRODUCTION
+------------------------------------------------------------
 
+The Distortion Energy Theory (DET) is also known as:
 
+- Von Mises Theory
+- Von Mises-Hencky Theory
+- Maximum Distortion Energy Theory
+- Octahedral Shear Stress Theory
 
-Strain energy per unot volume for simple tension is given by :
-u= 1/2 ɛơ
+The theory is primarily used to predict the onset of
+yielding in ductile materials subjected to combined stresses.
 
+------------------------------------------------------------
+2. DEFINITION
+------------------------------------------------------------
 
-For 3-D:
-u= 1/2E [ơ1² + ơ2² + ơ3²- 2v(ơ1ơ2 + ơ2ơ3 + ơ3ơ1]
+The Distortion Energy Theory states that:
 
+Yielding begins when the distortion strain energy per
+unit volume in a stressed material reaches or exceeds
+the distortion strain energy per unit volume required
+to cause yielding in a simple tensile test of the same
+material.
 
-ơ' >= Sy, ơ' = von Mises stress =
-[((ơ1-ơ2)² + (ơ2-ơ3)² + (ơ3-ơ1)²)/2]^(½)
+Mathematically:
 
+      ud >= ud,y
 
-For principal Stress:
-ơ' = (ơA²  - ơAơB + ơB²)^(1/2)
+where:
 
+- ud   = Distortion strain energy per unit volume
+- ud,y = Distortion strain energy density at yielding
 
-Using the xyz components in 3-D :
-ơ' = (1/sqrt(2))[(ơx - ơy)² + (ơy - ơz)² + (ơz- ơx)² + 6 ( txy² + tyz² + tzx²)]^½
+------------------------------------------------------------
+3. CONCEPT OF DISTORTION ENERGY
+------------------------------------------------------------
 
-For plane :
-ơ' = (ơx² -ơxy + ơy² +3txy²)^½
- txy = Sy/sqrt(3) = 0.577Sy
-NB: t = tao
+When a material is subjected to external stresses,
+strain energy is stored within the material.
 
-ơ' = Sy/n
+This energy can be separated into two components:
+
+1. Volumetric Strain Energy
+2. Distortion Strain Energy
+
+Therefore:
+
+      u = uv + ud
+
+where:
+
+- u  = Total strain energy density
+- uv = Volumetric strain energy density
+- ud = Distortion strain energy density
+
+Volumetric Strain Energy:
+
+Energy associated with a change in the volume of
+the material without changing its shape.
+
+Distortion Strain Energy:
+
+Energy associated with a change in the shape of
+the material without changing its volume.
+
+IMPORTANT:
+
+According to the von Mises theory, yielding in ductile
+materials is governed by distortion energy rather than
+volumetric strain energy.
+
+------------------------------------------------------------
+4. HYDROSTATIC STRESS
+------------------------------------------------------------
+
+Definition:
+
+Hydrostatic stress is the average of the three
+principal normal stresses.
+
+      σm = (σ1 + σ2 + σ3)/3
+
+where:
+
+- σm = Mean or hydrostatic stress
+- σ1 = First principal stress
+- σ2 = Second principal stress
+- σ3 = Third principal stress
+
+Interpretation:
+
+Hydrostatic stress produces volumetric deformation.
+
+For a purely hydrostatic stress state:
+
+      σ1 = σ2 = σ3
+
+The material experiences a change in volume but
+no distortion of shape.
+
+IMPORTANT:
+
+The von Mises yield criterion is independent of
+hydrostatic stress.
+
+------------------------------------------------------------
+5. STRAIN ENERGY PER UNIT VOLUME
+------------------------------------------------------------
+
+For a linear elastic material subjected to simple
+uniaxial tension:
+
+      u = (1/2)σε
+
+where:
+
+- u = Strain energy per unit volume
+- σ = Normal stress
+- ε = Normal strain
+
+Using Hooke's Law:
+
+      ε = σ/E
+
+Substituting:
+
+      u = σ²/(2E)
+
+where:
+
+      E = Young's modulus
+
+------------------------------------------------------------
+6. STRAIN ENERGY UNDER THREE-DIMENSIONAL STRESS
+------------------------------------------------------------
+
+For a linear elastic, homogeneous, isotropic material
+subjected to three principal stresses:
+
+      u = (1/2)(σ1ε1 + σ2ε2 + σ3ε3)
+
+Using the generalised Hooke's Law:
+
+      u = (1/2E)[σ1² + σ2² + σ3²
+          - 2ν(σ1σ2 + σ2σ3 + σ3σ1)]
+
+where:
+
+- σ1, σ2, σ3 = Principal stresses
+- ε1, ε2, ε3 = Principal strains
+- E = Young's modulus
+- ν = Poisson's ratio
+
+This represents the total elastic strain energy
+stored per unit volume.
+
+------------------------------------------------------------
+7. DISTORTION STRAIN ENERGY
+------------------------------------------------------------
+
+For an isotropic, linear elastic material:
+
+      ud = (1 + ν)/(6E)
+           [(σ1 - σ2)² + (σ2 - σ3)²
+           + (σ3 - σ1)²]
+
+Since:
+
+      E = 2G(1 + ν)
+
+the distortion energy can also be expressed as:
+
+      ud = 1/(12G)
+           [(σ1 - σ2)² + (σ2 - σ3)²
+           + (σ3 - σ1)²]
+
+where:
+
+      G = Shear modulus of elasticity
+
+IMPORTANT:
+
+Distortion energy depends on the differences between
+principal stresses.
+
+If:
+
+      σ1 = σ2 = σ3
+
+then:
+
+      ud = 0
+
+Therefore, a purely hydrostatic stress state
+produces no distortion energy.
+
+------------------------------------------------------------
+8. VON MISES EQUIVALENT STRESS
+------------------------------------------------------------
+
+Definition:
+
+The von Mises equivalent stress is a single stress
+value representing the combined effect of the stresses
+acting at a point.
+
+It is denoted by:
+
+      σVM
+
+It is also called:
+
+- Equivalent stress
+- Effective stress
+- Von Mises stress
+
+For a general three-dimensional stress state:
+
+      σVM = √{[(σ1 - σ2)² + (σ2 - σ3)²
+              + (σ3 - σ1)²]/2}
+
+where:
+
+      σ1, σ2, σ3 = Principal stresses
+
+------------------------------------------------------------
+9. VON MISES YIELD CRITERION
+------------------------------------------------------------
+
+According to the Distortion Energy Theory:
+
+Yielding begins when:
+
+      σVM >= Sy
+
+where:
+
+- σVM = Von Mises equivalent stress
+- Sy = Tensile yield strength
+
+For elastic design without a factor of safety:
+
+      σVM < Sy
+
+At the onset of yielding:
+
+      σVM = Sy
+
+------------------------------------------------------------
+10. VON MISES STRESS FOR PLANE STRESS
+------------------------------------------------------------
+
+For a plane stress condition:
+
+      σ3 = 0
+
+Using the two in-plane principal stresses:
+
+      σVM = √(σ1² - σ1σ2 + σ2²)
+
+where:
+
+- σ1 = First in-plane principal stress
+- σ2 = Second in-plane principal stress
+
+Note:
+
+The third principal stress is zero but is not
+necessarily the smallest principal stress.
+
+------------------------------------------------------------
+11. GENERAL THREE-DIMENSIONAL STRESS EQUATION
+------------------------------------------------------------
+
+Using the Cartesian stress components:
+
+      σVM = (1/√2)
+            √[(σx - σy)²
+            + (σy - σz)²
+            + (σz - σx)²
+            + 6(τxy² + τyz² + τzx²)]
+
+where:
+
+- σx, σy, σz = Normal stresses
+- τxy, τyz, τzx = Shear stresses
+
+This equation is used when the stress components
+are known but the principal stresses have not
+been calculated.
+
+------------------------------------------------------------
+12. VON MISES STRESS FOR PLANE STRESS
+------------------------------------------------------------
+
+For plane stress:
+
+      σz = 0
+      τyz = 0
+      τzx = 0
+
+Therefore:
+
+      σVM = √(σx² - σxσy + σy² + 3τxy²)
+
+where:
+
+- σx = Normal stress in the x-direction
+- σy = Normal stress in the y-direction
+- τxy = In-plane shear stress
+
+This is one of the most frequently used von Mises
+equations in machine design.
+
+------------------------------------------------------------
+13. PURE SHEAR CONDITION
+------------------------------------------------------------
+
+For a material subjected to pure shear:
+
+      σx = 0
+      σy = 0
+
+Substituting into the plane stress equation:
+
+      σVM = √(3τ²)
+
+Therefore:
+
+      σVM = √3|τ|
+
+At yielding:
+
+      σVM = Sy
+
+Hence:
+
+      √3|τ| = Sy
+
+Therefore:
+
+      Ssy = Sy/√3
+
+or:
+
+      Ssy ≈ 0.577Sy
+
+where:
+
+- Ssy = Shear yield strength
+- Sy = Tensile yield strength
+
+IMPORTANT:
+
+According to von Mises Theory:
+
+      Ssy = 0.577Sy
+
+According to Tresca Theory:
+
+      Ssy = 0.500Sy
+
+------------------------------------------------------------
+14. FACTOR OF SAFETY
+------------------------------------------------------------
+
+Including a factor of safety, n:
+
+The design requirement becomes:
+
+      σVM <= Sy/n
+
+where:
+
+- σVM = Von Mises equivalent stress
+- Sy = Yield strength
+- n = Required factor of safety
+
+Alternatively, the actual factor of safety
+against yielding is:
+
+      n = Sy/σVM
+
+At the design limit:
+
+      σVM = Sy/n
+
+IMPORTANT:
+
+The inequality is used to establish whether
+a design satisfies the required safety factor.
+
+------------------------------------------------------------
+15. APPLICATIONS IN MACHINE DESIGN
+------------------------------------------------------------
+
+The Distortion Energy Theory is useful when
+analysing ductile machine components subjected
+to combined loading.
+
+Examples include:
+
+1. Shafts subjected to bending and torsion.
+2. Bolts subjected to tension and shear.
+3. Machine frames subjected to combined stresses.
+4. Robot links carrying complex loads.
+5. Pressure vessels.
+6. Structural brackets and supports.
+
+------------------------------------------------------------
+16. COMPARISON: TRESCA VS VON MISES
+------------------------------------------------------------
+
+TRESCA THEORY
+
+Also known as:
+Maximum Shear Stress Theory (MSS)
+
+Yielding Criterion:
+
+      (σmax - σmin)/2 >= Sy/2
+
+Shear Yield Strength:
+
+      Ssy = 0.500Sy
+
+Characteristics:
+
+- Based on maximum shear stress.
+- Generally more conservative.
+- Relatively simple to apply.
+
+------------------------------------------------------------
+
+VON MISES THEORY
+
+Also known as:
+Distortion Energy Theory (DET)
+
+Yielding Criterion:
+
+      σVM >= Sy
+
+Shear Yield Strength:
+
+      Ssy = 0.577Sy
+
+Characteristics:
+
+- Based on distortion strain energy.
+- Generally less conservative than Tresca.
+- Particularly useful for combined stress analysis.
+
+------------------------------------------------------------
+17. KEY EQUATIONS
+------------------------------------------------------------
+
+Hydrostatic Stress:
+
+      σm = (σ1 + σ2 + σ3)/3
+
+Uniaxial Strain Energy Density:
+
+      u = (1/2)σε = σ²/(2E)
+
+Three-Dimensional Strain Energy Density:
+
+      u = (1/2E)[σ1² + σ2² + σ3²
+          - 2ν(σ1σ2 + σ2σ3 + σ3σ1)]
+
+Von Mises Equivalent Stress:
+
+      σVM = √{[(σ1 - σ2)² + (σ2 - σ3)²
+              + (σ3 - σ1)²]/2}
+
+Plane Stress:
+
+      σVM = √(σx² - σxσy + σy² + 3τxy²)
+
+Pure Shear Yield Strength:
+
+      Ssy = Sy/√3 = 0.577Sy
+
+Factor of Safety:
+
+      n = Sy/σVM
+
+Safe Design:
+
+      σVM <= Sy/n
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+1. Distortion Energy Theory predicts yielding
+   in ductile materials.
+
+2. Strain energy consists of volumetric and
+   distortion energy.
+
+3. Hydrostatic stress causes volumetric deformation.
+
+4. Distortion energy causes a change in shape.
+
+5. Von Mises yielding depends on distortion energy,
+   not hydrostatic stress.
+
+6. Von Mises stress combines multiple stresses
+   into a single equivalent stress.
+
+7. Yielding begins when:
+
+      σVM >= Sy
+
+8. For pure shear:
+
+      Ssy = 0.577Sy
+
+9. For safe design:
+
+      σVM <= Sy/n
+
+10. Tresca is generally more conservative than
+    von Mises Theory.
+
+============================================================
+END OF NOTES
+============================================================

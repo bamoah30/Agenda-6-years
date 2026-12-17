@@ -1,8 +1,365 @@
-Maximum-Normal-stress for brittle material theory state that failure occurs whenever one of the three principal stresses equal or exceeds the strength of the material.
+Study Notes — Maximum Normal Stress Theory
+             (Rankine Theory)
 
+============================================================
+MAXIMUM NORMAL STRESS THEORY (MNST)
+============================================================
 
-ơ1>= Sut or ơ3 <= -Suc
+------------------------------------------------------------
+1. INTRODUCTION
+------------------------------------------------------------
 
-Sut and Suc are ultiamte tensile and compressive strength.
+The Maximum Normal Stress Theory (MNST), also
+known as the Rankine Theory, is a failure theory
+primarily used for brittle materials.
 
-ơA = Sut/n.           ơB = -Suc/n
+The theory predicts failure based on the maximum
+tensile or compressive principal stress acting
+within a material.
+
+Unlike ductile materials, brittle materials
+typically undergo little plastic deformation
+before fracture.
+
+------------------------------------------------------------
+2. DEFINITION
+------------------------------------------------------------
+
+The Maximum Normal Stress Theory states that:
+
+Failure occurs when any principal normal stress
+reaches or exceeds the corresponding ultimate
+strength of the material in tension or compression.
+
+In other words:
+
+A brittle material is predicted to fracture when:
+
+1. The maximum tensile principal stress reaches
+   the ultimate tensile strength.
+
+OR
+
+2. The maximum compressive principal stress
+   reaches the ultimate compressive strength.
+
+------------------------------------------------------------
+3. PRINCIPAL STRESSES
+------------------------------------------------------------
+
+For a three-dimensional stress state:
+
+      σ1 ≥ σ2 ≥ σ3
+
+where:
+
+- σ1 = Maximum principal stress
+- σ2 = Intermediate principal stress
+- σ3 = Minimum principal stress
+
+Sign Convention:
+
+- Tensile stress is positive.
+- Compressive stress is negative.
+
+------------------------------------------------------------
+4. MATERIAL STRENGTHS
+------------------------------------------------------------
+
+The material properties required are:
+
+      Sut = Ultimate tensile strength
+
+      Suc = Ultimate compressive strength
+
+These strengths are expressed as positive values.
+
+For many brittle materials:
+
+      Suc > Sut
+
+This means that the material can withstand greater
+compressive stress than tensile stress.
+
+------------------------------------------------------------
+5. FAILURE CRITERION
+------------------------------------------------------------
+
+According to the Maximum Normal Stress Theory,
+failure occurs when either:
+
+      σ1 ≥ Sut
+
+OR
+
+      σ3 ≤ -Suc
+
+where:
+
+- σ1 = Maximum principal stress
+- σ3 = Minimum principal stress
+- Sut = Ultimate tensile strength
+- Suc = Ultimate compressive strength
+
+IMPORTANT:
+
+Only one of these conditions needs to be satisfied
+for failure to be predicted.
+
+------------------------------------------------------------
+6. FACTOR OF SAFETY
+------------------------------------------------------------
+
+Introducing a factor of safety, n:
+
+For tensile loading:
+
+      σ1 ≤ Sut/n
+
+For compressive loading:
+
+      σ3 ≥ -Suc/n
+
+Therefore, the general safe design conditions are:
+
+      σ1 ≤ Sut/n
+
+AND
+
+      σ3 ≥ -Suc/n
+
+Both conditions must be satisfied simultaneously.
+
+------------------------------------------------------------
+7. DESIGN LIMIT EQUATIONS
+------------------------------------------------------------
+
+At the tensile design limit:
+
+      σ1 = Sut/n
+
+At the compressive design limit:
+
+      σ3 = -Suc/n
+
+These represent the allowable limits for the
+principal stresses.
+
+------------------------------------------------------------
+8. FACTOR OF SAFETY CALCULATION
+------------------------------------------------------------
+
+For tensile loading:
+
+      nt = Sut/σ1
+
+      (when σ1 > 0)
+
+For compressive loading:
+
+      nc = Suc/|σ3|
+
+      (when σ3 < 0)
+
+The governing factor of safety is:
+
+      n = min(nt, nc)
+
+where:
+
+- nt = Tensile factor of safety
+- nc = Compressive factor of safety
+
+If only tensile stress is present, the tensile
+criterion governs.
+
+If only compressive stress is present, the
+compressive criterion governs.
+
+------------------------------------------------------------
+9. PLANE STRESS CONDITION
+------------------------------------------------------------
+
+For a plane stress condition:
+
+      σz = 0
+
+Suppose the two in-plane principal stresses are:
+
+      σA ≥ σB
+
+The complete principal stress state consists of:
+
+      σA, σB, 0
+
+The maximum and minimum values are:
+
+      σmax = max(σA, σB, 0)
+
+      σmin = min(σA, σB, 0)
+
+The safe design conditions become:
+
+      σmax ≤ Sut/n
+
+AND
+
+      σmin ≥ -Suc/n
+
+------------------------------------------------------------
+10. SPECIAL CASE: UNIAXIAL TENSION
+------------------------------------------------------------
+
+For simple tensile loading:
+
+      σ1 = σ
+
+      σ2 = 0
+
+      σ3 = 0
+
+Failure occurs when:
+
+      σ ≥ Sut
+
+Including a factor of safety:
+
+      σ ≤ Sut/n
+
+------------------------------------------------------------
+11. SPECIAL CASE: UNIAXIAL COMPRESSION
+------------------------------------------------------------
+
+For simple compressive loading:
+
+      σ1 = 0
+
+      σ2 = 0
+
+      σ3 = -σc
+
+where σc is the positive magnitude of the
+compressive stress.
+
+Failure occurs when:
+
+      σc ≥ Suc
+
+Including a factor of safety:
+
+      σc ≤ Suc/n
+
+------------------------------------------------------------
+12. APPLICATIONS
+------------------------------------------------------------
+
+The Maximum Normal Stress Theory can be used
+for preliminary failure analysis of brittle
+components subjected to static loading.
+
+Examples include:
+
+1. Cast-iron machine components.
+2. Ceramic mechanical components.
+3. Brittle structural members.
+4. Components subjected to tensile or
+   compressive principal stresses.
+
+------------------------------------------------------------
+13. LIMITATIONS
+------------------------------------------------------------
+
+1. The theory is primarily intended for
+   brittle materials.
+
+2. It considers the extreme principal
+   normal stresses.
+
+3. It does not explicitly account for
+   interactions between principal stresses.
+
+4. Other brittle failure theories, such as
+   Coulomb-Mohr and Modified Mohr, may provide
+   better predictions for certain combined
+   stress states.
+
+------------------------------------------------------------
+14. KEY EQUATIONS
+------------------------------------------------------------
+
+Principal Stress Ordering:
+
+      σ1 ≥ σ2 ≥ σ3
+
+Tensile Failure:
+
+      σ1 ≥ Sut
+
+Compressive Failure:
+
+      σ3 ≤ -Suc
+
+Allowable Tensile Stress:
+
+      σallow,t = Sut/n
+
+Allowable Compressive Stress Magnitude:
+
+      σallow,c = Suc/n
+
+Safe Design Conditions:
+
+      σ1 ≤ Sut/n
+
+      σ3 ≥ -Suc/n
+
+Tensile Factor of Safety:
+
+      nt = Sut/σ1
+
+Compressive Factor of Safety:
+
+      nc = Suc/|σ3|
+
+Governing Factor of Safety:
+
+      n = min(nt, nc)
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+1. Maximum Normal Stress Theory is also
+   called Rankine Theory.
+
+2. It is primarily used for brittle materials.
+
+3. The theory predicts fracture when a principal
+   normal stress reaches the corresponding
+   ultimate material strength.
+
+4. Failure occurs when:
+
+      σ1 ≥ Sut
+
+   OR
+
+      σ3 ≤ -Suc
+
+5. For safe design:
+
+      σ1 ≤ Sut/n
+
+   AND
+
+      σ3 ≥ -Suc/n
+
+6. Brittle materials generally fracture with
+   little plastic deformation.
+
+7. The theory is based on normal stress rather
+   than maximum shear stress or distortion energy.
+
+============================================================
+END OF NOTES
+============================================================

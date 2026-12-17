@@ -1,8 +1,321 @@
-Coulomb-Mohr Theory for ductile material is used when the material has different tensile and compressive strength
+Study Notes — Ductile Coulomb-Mohr Theory
 
+============================================================
+DUCTILE COULOMB-MOHR (DCM) THEORY
+============================================================
 
-design equation:
-ơ1/St. - ơ3/Sc = 1/n
+------------------------------------------------------------
+1. INTRODUCTION
+------------------------------------------------------------
 
+The Ductile Coulomb-Mohr Theory is a failure theory
+used to predict yielding in ductile materials whose
+tensile and compressive yield strengths are different.
 
-Ssy= (SytSyc)/(Syt + Syc)
+Unlike Tresca and von Mises theories, the Ductile
+Coulomb-Mohr Theory accounts for differences between
+tensile and compressive strengths.
+
+------------------------------------------------------------
+2. DEFINITION
+------------------------------------------------------------
+
+The Ductile Coulomb-Mohr Theory predicts yielding
+using the maximum and minimum principal stresses
+and the material's tensile and compressive yield
+strengths.
+
+The theory is particularly useful for materials
+that exhibit unequal yield strengths in tension
+and compression.
+
+------------------------------------------------------------
+3. PRINCIPAL STRESSES
+------------------------------------------------------------
+
+For a general three-dimensional stress state:
+
+      σ1 ≥ σ2 ≥ σ3
+
+where:
+
+- σ1 = Maximum principal stress
+- σ2 = Intermediate principal stress
+- σ3 = Minimum principal stress
+
+Sign Convention:
+
+- Tensile stress is positive.
+- Compressive stress is negative.
+
+------------------------------------------------------------
+4. MATERIAL STRENGTHS
+------------------------------------------------------------
+
+The material properties used are:
+
+      Syt = Tensile yield strength
+
+      Syc = Compressive yield strength
+
+Both strengths are expressed as positive magnitudes.
+
+For materials with unequal strengths:
+
+      Syt ≠ Syc
+
+------------------------------------------------------------
+5. DUCTILE COULOMB-MOHR FAILURE CRITERION
+------------------------------------------------------------
+
+For a combined tensile-compressive stress state:
+
+      σ1 ≥ 0 ≥ σ3
+
+The failure criterion is:
+
+      σ1/Syt - σ3/Syc ≥ 1
+
+At the onset of yielding:
+
+      σ1/Syt - σ3/Syc = 1
+
+where:
+
+- σ1 = Maximum principal stress
+- σ3 = Minimum principal stress
+- Syt = Tensile yield strength
+- Syc = Compressive yield strength
+
+------------------------------------------------------------
+6. FACTOR OF SAFETY
+------------------------------------------------------------
+
+Including a factor of safety, n:
+
+      σ1/Syt - σ3/Syc ≤ 1/n
+
+At the design limit:
+
+      σ1/Syt - σ3/Syc = 1/n
+
+Rearranging:
+
+      n = 1/(σ1/Syt - σ3/Syc)
+
+IMPORTANT:
+
+These equations apply when:
+
+      σ1 ≥ 0 ≥ σ3
+
+For other principal stress combinations, the
+appropriate tensile or compressive criterion
+must be used.
+
+------------------------------------------------------------
+7. GENERAL DESIGN CONDITIONS
+------------------------------------------------------------
+
+CASE 1: ALL PRINCIPAL STRESSES ARE TENSILE
+
+If:
+
+      σ1 ≥ σ2 ≥ σ3 ≥ 0
+
+then:
+
+      σ1 ≤ Syt/n
+
+------------------------------------------------------------
+
+CASE 2: COMBINED TENSION AND COMPRESSION
+
+If:
+
+      σ1 ≥ 0 ≥ σ3
+
+then:
+
+      σ1/Syt - σ3/Syc ≤ 1/n
+
+------------------------------------------------------------
+
+CASE 3: ALL PRINCIPAL STRESSES ARE COMPRESSIVE
+
+If:
+
+      0 ≥ σ1 ≥ σ2 ≥ σ3
+
+then:
+
+      |σ3| ≤ Syc/n
+
+------------------------------------------------------------
+8. SHEAR YIELD STRENGTH
+------------------------------------------------------------
+
+For pure shear:
+
+      σ1 = τ
+      σ2 = 0
+      σ3 = -τ
+
+Substituting into the Coulomb-Mohr criterion:
+
+      τ/Syt - (-τ)/Syc = 1
+
+Therefore:
+
+      τ(1/Syt + 1/Syc) = 1
+
+At yielding:
+
+      τ = Ssy
+
+Hence:
+
+      Ssy = (Syt × Syc)/(Syt + Syc)
+
+where:
+
+- Ssy = Shear yield strength
+- Syt = Tensile yield strength
+- Syc = Compressive yield strength
+
+------------------------------------------------------------
+9. SPECIAL CASE: EQUAL YIELD STRENGTHS
+------------------------------------------------------------
+
+Suppose:
+
+      Syt = Syc = Sy
+
+Substituting:
+
+      Ssy = (Sy × Sy)/(Sy + Sy)
+
+Simplifying:
+
+      Ssy = Sy²/(2Sy)
+
+Therefore:
+
+      Ssy = Sy/2
+
+This is the same shear yield strength predicted
+by the Maximum Shear Stress (Tresca) Theory.
+
+------------------------------------------------------------
+10. COMPARISON WITH OTHER YIELD THEORIES
+------------------------------------------------------------
+
+TRESCA THEORY:
+
+      Ssy = 0.500Sy
+
+Based on maximum shear stress.
+
+------------------------------------------------------------
+
+VON MISES THEORY:
+
+      Ssy = 0.577Sy
+
+Based on distortion strain energy.
+
+------------------------------------------------------------
+
+DUCTILE COULOMB-MOHR THEORY:
+
+      Ssy = (Syt × Syc)/(Syt + Syc)
+
+Accounts for unequal tensile and compressive
+yield strengths.
+
+------------------------------------------------------------
+11. APPLICATIONS
+------------------------------------------------------------
+
+The Ductile Coulomb-Mohr Theory may be considered
+when designing components made from ductile materials
+with significantly different tensile and compressive
+yield strengths.
+
+The appropriate theory should be selected using
+the material's measured mechanical properties.
+
+------------------------------------------------------------
+12. KEY EQUATIONS
+------------------------------------------------------------
+
+Maximum Principal Stress:
+
+      σ1
+
+Minimum Principal Stress:
+
+      σ3
+
+Tensile Yield Strength:
+
+      Syt
+
+Compressive Yield Strength:
+
+      Syc
+
+Yield Criterion (Combined Tension and Compression):
+
+      σ1/Syt - σ3/Syc ≥ 1
+
+Safe Design Criterion:
+
+      σ1/Syt - σ3/Syc ≤ 1/n
+
+Factor of Safety:
+
+      n = 1/(σ1/Syt - σ3/Syc)
+
+Shear Yield Strength:
+
+      Ssy = (Syt × Syc)/(Syt + Syc)
+
+Special Case:
+
+      If Syt = Syc = Sy,
+
+      Ssy = Sy/2
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+1. The Ductile Coulomb-Mohr Theory predicts yielding
+   in ductile materials with unequal tensile and
+   compressive yield strengths.
+
+2. The theory uses the maximum and minimum principal
+   stresses.
+
+3. For combined tension and compression:
+
+      σ1/Syt - σ3/Syc = 1/n
+
+   at the design limit.
+
+4. The shear yield strength is:
+
+      Ssy = (Syt × Syc)/(Syt + Syc)
+
+5. When tensile and compressive yield strengths
+   are equal:
+
+      Ssy = Sy/2
+
+6. In this special case, the theory reduces to
+   the Tresca yielding criterion.
+
+============================================================
+END OF NOTES
+============================================================
