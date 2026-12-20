@@ -32,11 +32,11 @@ Continuation of factory work
 ## Structure
 
 Agenda-6-years/
-├── AI/          # AI concepts I learn
-├── Journal/     # Daily review of what I did in relation to the goal
-├── Maths/       # Mathematical lesson notes
-├── Projects/    # Notes on concepts tied to a project, and the project itself
-├── Roadmaps/    # Roadmaps I'm following
-├── Robotics/    # Robotics concepts, e.g. from Modern Robotics
-├── Tools/       # Notes on tools I'm using
+├── AI/        # AI concepts I learn
+├── Journal/   # Daily review 
+├── Maths/     # Mathematical lessons
+├── Projects/  #Studied project concpets
+├── Roadmaps/ 
+├── Robotics/  # Robotics concepts
+├── Tools/       # Notes on tools
 └── assets/      # Pictures related to the goal
