@@ -31,5 +31,12 @@ Continuation of factory work
 
 ## Structure
 
-- `Factory-Floor/` — generic engineering lessons from March 2026 onwards (public)
-- Archived — ai-data-analyzer and early Python courses are Year 1 work, now closed
+Agenda-6-years/
+├── AI/          # AI concepts I learn
+├── Journal/     # Daily review of what I did in relation to the goal
+├── Maths/       # Mathematical lesson notes
+├── Projects/    # Notes on concepts tied to a project, and the project itself
+├── Roadmaps/    # Roadmaps I'm following
+├── Robotics/    # Robotics concepts, e.g. from Modern Robotics
+├── Tools/       # Notes on tools I'm using
+└── assets/      # Pictures related to the goal
