@@ -1,47 +1,77 @@
-Journal Entry – December 21, 2026
-Week 59 Day 1
+Journal Entry – December 21, 2026 | Week 59, Day 1
+==================================================
 
 ROBOTICS ROADMAP
-Topic Studied: Revised Chapter 3 of Modern Robotics: Mechanics, Planning and Control .
+--------------------------------------------------
+Topic Studied:
+- Revision of Chapter 3 of Modern Robotics:
+  Mechanics, Planning, and Control
 
-
+Progress:
+- Reviewed concepts from Chapter 3 to reinforce
+  understanding of rigid-body motion and transformations.
 
 Next Step:
-Start reading chapter 4
-
+- Begin reading Chapter 4 of Modern Robotics
 
 Time Spent:
-45 mins
+- 45 minutes
 
-
-
+--------------------------------------------------
 
 PROFESSIONAL DEVELOPMENT
-Activity: Worked at Palate Foods Gh
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
 
-Outcome: 
-1. First tine to change power all by myself
-2. Switched on all the machines needed for production ( pnuematic units, boiler machine, cup machine , milk machines amd poki machines)
-3. Solved common leakage problems in milk and poki machines.
+Outcomes:
+1. Independently performed the power supply changeover
+   for the first time.
 
+2. Successfully started all the machines required for
+   production, including:
+   - Pneumatic systems
+   - Boiler
+   - Cup filling and sealing machines
+   - Milk production machines
+   - VFFS (Poki) machines
 
-Lesson :
-Understodd how the power source for each machine are inter-connected.
+3. Diagnosed and resolved common leakage problems
+   on milk and Poki machines.
 
+Lesson Learned:
+- Gained a clearer understanding of how the power
+  supplies of different production machines are
+  interconnected within the plant.
+
+- Recognised the importance of understanding the
+  relationships between individual machines and
+  the overall production system.
+
+--------------------------------------------------
 
 REFLECTION
-Challenges: Feeling sleepy during my morning sections due to inadequate sleep the previous night.
+--------------------------------------------------
+Challenges:
+- Experienced drowsiness during my morning study
+  sessions due to insufficient sleep the previous night.
 
-Solutions :
-Strictly protect my sleeping window
+Solutions / Adjustments:
+- Prioritise adequate sleep by strictly protecting
+  my designated sleeping hours.
 
-Tomorrow’s Focus:
-1.Start Chapter 4 of Modern Robotics
+- Maintain a consistent sleep routine to support
+  concentration, productivity, and learning.
 
-2.  Continue reading cpp
+--------------------------------------------------
 
-3. Start Reading Chapter 6 of Shigley.
+TOMORROW'S FOCUS
+--------------------------------------------------
+1. Begin Chapter 4 of Modern Robotics
 
+2. Continue studying C++ programming
 
+3. Begin Chapter 6 of Shigley's Mechanical
+   Engineering Design
 
-
+==================================================
