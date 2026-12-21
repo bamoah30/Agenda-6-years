@@ -1,0 +1,47 @@
+Journal Entry – December 21, 2026
+Week 59 Day 1
+
+ROBOTICS ROADMAP
+Topic Studied: Revised Chapter 3 of Modern Robotics: Mechanics, Planning and Control .
+
+
+
+Next Step:
+Start reading chapter 4
+
+
+Time Spent:
+45 mins
+
+
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Worked at Palate Foods Gh
+
+Outcome: 
+1. First tine to change power all by myself
+2. Switched on all the machines needed for production ( pnuematic units, boiler machine, cup machine , milk machines amd poki machines)
+3. Solved common leakage problems in milk and poki machines.
+
+
+Lesson :
+Understodd how the power source for each machine are inter-connected.
+
+
+REFLECTION
+Challenges: Feeling sleepy during my morning sections due to inadequate sleep the previous night.
+
+Solutions :
+Strictly protect my sleeping window
+
+Tomorrow’s Focus:
+1.Start Chapter 4 of Modern Robotics
+
+2.  Continue reading cpp
+
+3. Start Reading Chapter 6 of Shigley.
+
+
+
+
