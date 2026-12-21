@@ -1,0 +1,31 @@
+
+1. Computer program is a sequence of instructions that tells computer what to do in a specific order
+
+2.Programming Language: An invented language that facilitates the writing of instructions for computers.
+
+3.Programming : The act and art of writing programs.
+
+
+4. Running or executing :The act of the computer performing the instructions in a program.
+
+5. CPU : The brain of the computer that executes or runs  the instructions .
+
+6.Memory: Where programs are loaded before executuon happens.
+
+7.Interactive devices  ( mouse, keyboard, touchscreen, etc) : helps humans interact or communicate with the computer.
+
+8. Storage devices:  Save information  or installed programs even whe the computer is off.
+
+9. Software: Program on systems designed to be runned on hardware.
+
+10.Platform: Compatible set of hardware and software( os) that provides environment  for programs to run.
+
+11. Porting : Modifying a program to run on another platform.
+
+12. Instruction set : The set of all machine language instructions that a given CPU can understand.
+
+
+NB: Machine Language written for a specific CPU family cannot  be read by CPU in a different family
+
+
+Instruction Set Architecture ( ISA): Any CPU family is called ISA.
