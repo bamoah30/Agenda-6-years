@@ -17,6 +17,22 @@ Continuation of factory work
 - Pneumatics and sensor logic
 - PLC basics, electrical troubleshooting
 - Documenting generic lessons
+Current Focus
+
+Active Learning:
+
+- C++ Programming
+- Modern Robotics
+
+Active Engineering Project:
+
+- Reverse-engineering a three-phase induction motor.
+
+Professional Development:
+
+- Continuing industrial automation experience.
+- Documenting engineering concepts and practical lessons.
+- Building a public record of projects and technical knowledge.
 
 ## Plan Ahead
 
