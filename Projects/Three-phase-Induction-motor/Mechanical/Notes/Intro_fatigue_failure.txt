@@ -1,0 +1,46 @@
+-Aim of the chapter: 
+1. Know machine part fail under variable loading.
+2. Know how to proportion machine part to successfully resist such condition.
+
+
+Fatigue failure occurs when the actual maximum stresses on part are way below the ultimate strength and even below yield strength of material but due to it been applied very large number of times, part fails.
+
+Static failures give warnings before fracture. Fatigue failures give no warnings. It sudden and dangerous.
+
+
+Comparring Fatigue failure and brittle failure:
+1.factigue failure has no necking but brittle failure has necking 
+2.Fatigue and brittle failure fracuture surfaces are flat and perpendicular to stress axis.
+
+
+
+Stages in Fatigue Failure:
+Stage 1: Initiation of one or more micro-cracks due to cyclic plastic deformation followed by crystallographic propagation extending to two to five grains about origin.
+
+
+Stage 2: Progression from microcracks to macrocracks forming parallel plateau-like  fracture surfaces separated by longitudinal ridges.
+
+Notes:
+
+1.Plateaus are generally smooth and normal to the direction of maximum tensile stress. They can be wavy dark and light bands referred to as beach marks or clamshell marks.
+
+2.During cyclic loading , these cracked surfaces open and close , rubbing together and the beach mark appearance depends on the changes in the level of frequency of loading and the corrosive nature of the environment.
+
+
+
+Stage 3: Occurs during final cycle when the remaining material cannot support the loads  resulting in sudden fast fracture. The fracture can be brittle , ductile or combination of both.
+
+
+NB: If beach marks exists, then possible pattern in the stage 3 fracture called Chevron lines point toward the origins of the initial cracks.
+
+
+Discontinuity is a member is any thing in the member that increases stress concentration
+
+
+
+Conditions that accelerate cracks initiation:
+1. Residual tensile stresses
+2.Elevated temperatures
+3.Temperature cycling 
+4.Corrosive environment 
+5. High frequency cycling 
