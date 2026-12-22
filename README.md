@@ -17,6 +17,22 @@ Continuation of factory work
 - Pneumatics and sensor logic
 - PLC basics, electrical troubleshooting
 - Documenting generic lessons
+Current Focus
+
+Active Learning:
+
+- C++ Programming
+- Modern Robotics
+
+Active Engineering Project:
+
+- Reverse-engineering a three-phase induction motor.
+
+Professional Development:
+
+- Continuing industrial automation experience.
+- Documenting engineering concepts and practical lessons.
+- Building a public record of projects and technical knowledge.
 
 ## Plan Ahead
 
@@ -31,5 +47,14 @@ Continuation of factory work
 
 ## Structure
 
-- `Factory-Floor/` — generic engineering lessons from March 2026 onwards (public)
-- Archived — ai-data-analyzer and early Python courses are Year 1 work, now closed
+```
+Agenda-6-years/
+├── AI/          # AI concepts I learn
+├── Journal/     # Daily review
+├── Maths/       # Mathematical lessons
+├── Projects/    # Studied project concepts
+├── Roadmaps/    # Roadmaps I'm following
+├── Robotics/    # Robotics concepts
+├── Tools/       # Notes on tools
+└── assets/      # Pictures related to the goal
+```

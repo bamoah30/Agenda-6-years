@@ -1,0 +1,341 @@
+Study Notes — Learning C++ Programming
+
+============================================================
+C++ PROGRAMMING: LEARNING OBJECTIVES AND STRATEGIES
+============================================================
+
+REFERENCE MATERIAL
+
+Website:
+https://www.learncpp.com
+
+Resource:
+LearnCpp.com — Free Modern C++ Tutorials
+
+------------------------------------------------------------
+1. MAIN OBJECTIVE
+------------------------------------------------------------
+
+Develop a solid understanding of C++ programming,
+including:
+
+1. How to write correct, efficient, and maintainable
+   C++ programs.
+
+2. How to recognise and avoid poor programming
+   practices and common mistakes.
+
+3. How to approach programming problems logically.
+
+4. How to debug, test, and improve C++ programs.
+
+5. How to apply C++ concepts to practical problems.
+
+CORE PRINCIPLE:
+
+Learning C++ involves understanding both:
+
+- How to write good code.
+- How NOT to write code.
+
+------------------------------------------------------------
+2. IMPORTANT ADVICE: DEBUGGING
+------------------------------------------------------------
+
+Debugging can sometimes take considerably more
+time than writing the original code.
+
+Therefore, it is important to develop patience
+and a systematic approach to troubleshooting.
+
+Recommended Practices:
+
+1. Take regular breaks to prevent mental exhaustion.
+
+2. Avoid repeatedly changing code without
+   understanding the problem.
+
+3. Read compiler errors carefully.
+
+4. Identify and isolate the source of errors.
+
+5. Test programs incrementally rather than waiting
+   until the entire program has been written.
+
+6. Treat debugging as an essential programming
+   skill rather than an interruption to learning.
+
+IMPORTANT:
+
+When debugging becomes frustrating, take a break
+and return with a fresh perspective.
+
+------------------------------------------------------------
+3. STRATEGIES FOR LEARNING C++
+------------------------------------------------------------
+
+STRATEGY 1: TYPE EXAMPLES MANUALLY
+
+Type the code examples yourself instead of
+simply copying and pasting them.
+
+Benefits:
+
+- Develops familiarity with C++ syntax.
+- Improves attention to detail.
+- Encourages active engagement with the code.
+- Helps identify common typing and syntax errors.
+
+------------------------------------------------------------
+
+STRATEGY 2: SOLVE PROBLEMS INDEPENDENTLY
+
+Attempt to solve programming problems before
+consulting external resources or requesting help.
+
+Recommended Approach:
+
+1. Understand the problem.
+2. Identify the required inputs and outputs.
+3. Break the problem into smaller steps.
+4. Develop a possible solution.
+5. Write and test the code.
+6. Seek help when genuinely necessary.
+
+IMPORTANT:
+
+The objective is to develop independent
+problem-solving skills, not merely to obtain
+working solutions.
+
+------------------------------------------------------------
+
+STRATEGY 3: EXPERIMENT WITH CODE EXAMPLES
+
+Do not limit yourself to running examples exactly
+as presented in the tutorials.
+
+Instead:
+
+1. Modify variable values.
+2. Change program inputs.
+3. Experiment with different expressions.
+4. Predict the program's behaviour.
+5. Run the modified program.
+6. Compare the actual output with your prediction.
+
+This approach helps develop a deeper understanding
+of how C++ programs behave.
+
+------------------------------------------------------------
+
+STRATEGY 4: COMPLETE THE QUIZZES
+
+Attempt the quizzes provided throughout the
+learning material.
+
+Recommended Approach:
+
+1. Complete the relevant lessons.
+2. Attempt the quiz without checking the solution.
+3. Review incorrect answers.
+4. Identify concepts that require revision.
+5. Retry challenging questions.
+
+IMPORTANT:
+
+Use quizzes to assess understanding rather than
+simply memorising answers.
+
+------------------------------------------------------------
+
+STRATEGY 5: WRITE PRACTICAL APPLICATIONS
+
+For every major programming concept learnt,
+write a small application that demonstrates
+its practical use.
+
+Examples:
+
+Variables:
+- Unit conversion calculator.
+
+Conditional Statements:
+- Simple grading system.
+
+Loops:
+- Multiplication table generator.
+
+Functions:
+- Engineering formula calculator.
+
+Arrays and Vectors:
+- Numerical data analyser.
+
+Classes:
+- Simple mechanical component model.
+
+IMPORTANT:
+
+Understanding a concept is different from
+being able to apply it independently.
+
+Practical application strengthens understanding.
+
+------------------------------------------------------------
+
+STRATEGY 6: MANAGE DIFFICULT TOPICS
+
+When you become genuinely stuck on a topic:
+
+1. Identify the specific concept causing difficulty.
+2. Make a reasonable attempt to understand it.
+3. Record the unanswered questions.
+4. Mark the topic for future revision.
+5. Continue to the next suitable lesson.
+6. Return to the difficult topic later.
+
+IMPORTANT:
+
+Do not allow one difficult concept to prevent
+progress through the entire learning material.
+
+However, revisit essential prerequisite concepts
+before progressing to topics that depend on them.
+
+------------------------------------------------------------
+
+STRATEGY 7: USE REFERENCE RESOURCES
+
+Use the available reference materials to deepen
+your understanding of unfamiliar concepts.
+
+Recommended Resources:
+
+1. LearnCpp.com Site Index
+
+   Use the index to locate lessons and explanations
+   relating to specific C++ topics.
+
+2. C++ Glossary
+
+   Use a programming glossary to understand
+   unfamiliar terminology.
+
+3. Bjarne Stroustrup's C++ Resources
+
+   Consult resources associated with Bjarne
+   Stroustrup, the creator of C++, for additional
+   explanations and references.
+
+IMPORTANT:
+
+Develop the habit of consulting documentation
+and reference materials independently.
+
+------------------------------------------------------------
+4. RECOMMENDED LEARNING WORKFLOW
+------------------------------------------------------------
+
+For each new programming concept:
+
+STEP 1:
+Read the lesson carefully.
+
+STEP 2:
+Type and execute the provided examples.
+
+STEP 3:
+Explain the concept in your own words.
+
+STEP 4:
+Modify the examples and predict the results.
+
+STEP 5:
+Complete the associated exercises or quizzes.
+
+STEP 6:
+Build a small application using the concept.
+
+STEP 7:
+Debug and improve your application.
+
+STEP 8:
+Document what you learnt and any difficulties.
+
+STEP 9:
+Review the concept periodically.
+
+------------------------------------------------------------
+5. PERSONAL LEARNING PRINCIPLES
+------------------------------------------------------------
+
+1. Prioritise understanding over memorisation.
+
+2. Learn by writing code, not just reading it.
+
+3. Make predictions before executing programs.
+
+4. Treat errors as opportunities to learn.
+
+5. Practise independent problem-solving.
+
+6. Build practical applications regularly.
+
+7. Avoid getting permanently stuck on one topic.
+
+8. Develop good programming habits early.
+
+9. Review previously learnt concepts.
+
+10. Maintain consistency without sacrificing
+    rest and recovery.
+
+============================================================
+QUICK SUMMARY
+============================================================
+
+MAIN OBJECTIVE:
+
+Learn how to write good C++ programs and recognise
+poor programming practices.
+
+LEARNING STRATEGY:
+
+Read
+  |
+  v
+Type Examples
+  |
+  v
+Experiment
+  |
+  v
+Solve Problems
+  |
+  v
+Complete Quizzes
+  |
+  v
+Build Applications
+  |
+  v
+Debug and Improve
+  |
+  v
+Review
+
+KEY REMINDERS:
+
+- Type code examples manually.
+- Attempt problems independently.
+- Experiment with code.
+- Complete quizzes.
+- Build applications.
+- Mark difficult topics and revisit them.
+- Use reference materials.
+- Take breaks when debugging becomes exhausting.
+
+============================================================
+END OF NOTES
+============================================================
