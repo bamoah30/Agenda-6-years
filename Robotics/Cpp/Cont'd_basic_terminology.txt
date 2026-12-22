@@ -1,13 +1,47 @@
-1. aseembly language :Programming language that functions as a more human-readable  machine language.
+C++ FUNDAMENTALS
+BASIC COMPUTER AND PROGRAMMING TERMINOLOGY
+PART 2
+==================================================
 
-2. Register :Fast memory lacoation that are part of the CPU.
+1. ASSEMBLY LANGUAGE
 
-3. Assembler translate assembly languahe toachine langiage.
+Assembly language is a low-level programming
+language that provides a more human-readable
+representation of machine-language instructions.
+
+It uses symbolic instructions (mnemonics) instead
+of binary machine code.
 
 
-4. Compiler: A program ( or collection of programs) that reads the source code of one language ( usually a high level) and translate  it into another language ( usually anlow level language)
+2. REGISTER
 
-5.Interpreter: A program that directly executes the instructions in the source code without requiring them to be compiled first.
+A register is a small, high-speed storage location
+within the CPU used to temporarily hold data,
+instructions, or addresses during processing.
 
 
-6. A program is called cross paltform if it csn run on multiple platforms.
+3. ASSEMBLER
+
+An assembler is a program that translates
+assembly-language instructions into machine code
+that a CPU can execute.
+
+
+4. COMPILER
+
+A compiler is a program (or collection of programs)
+that translates source code written in one
+programming language, usually a high-level language,
+into another language, often a lower-level language
+such as machine code.
+
+NOTE:
+A compiler typically translates the source code
+before the resulting program is executed.
+
+
+5. INTERPRETER
+
+An interpreter is a program that executes
+instructions from source code without requiring
+the entire program to be compiled

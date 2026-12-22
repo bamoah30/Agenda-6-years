@@ -1,46 +1,544 @@
--Aim of the chapter: 
-1. Know machine part fail under variable loading.
-2. Know how to proportion machine part to successfully resist such condition.
+Study Notes — Fatigue Failure Under Variable Loading
 
+============================================================
+FATIGUE FAILURE IN MACHINE COMPONENTS
+============================================================
 
-Fatigue failure occurs when the actual maximum stresses on part are way below the ultimate strength and even below yield strength of material but due to it been applied very large number of times, part fails.
+------------------------------------------------------------
+1. CHAPTER OBJECTIVES
+------------------------------------------------------------
 
-Static failures give warnings before fracture. Fatigue failures give no warnings. It sudden and dangerous.
+The main objectives of this chapter are to:
 
+1. Understand how and why machine components fail
+   under variable or cyclic loading.
 
-Comparring Fatigue failure and brittle failure:
-1.factigue failure has no necking but brittle failure has necking 
-2.Fatigue and brittle failure fracuture surfaces are flat and perpendicular to stress axis.
+2. Understand the mechanisms responsible for
+   fatigue crack initiation and propagation.
 
+3. Learn how to design and proportion machine
+   components to resist fatigue failure.
 
+4. Identify factors that influence fatigue life.
 
-Stages in Fatigue Failure:
-Stage 1: Initiation of one or more micro-cracks due to cyclic plastic deformation followed by crystallographic propagation extending to two to five grains about origin.
+------------------------------------------------------------
+2. FATIGUE FAILURE
+------------------------------------------------------------
 
+Definition:
 
-Stage 2: Progression from microcracks to macrocracks forming parallel plateau-like  fracture surfaces separated by longitudinal ridges.
+Fatigue failure is the progressive damage and eventual
+fracture of a material subjected to repeated or
+fluctuating stresses.
 
-Notes:
+Fatigue failure can occur even when the nominal
+maximum stress is significantly lower than:
 
-1.Plateaus are generally smooth and normal to the direction of maximum tensile stress. They can be wavy dark and light bands referred to as beach marks or clamshell marks.
+- The ultimate tensile strength (Sut).
+- The yield strength (Sy).
 
-2.During cyclic loading , these cracked surfaces open and close , rubbing together and the beach mark appearance depends on the changes in the level of frequency of loading and the corrosive nature of the environment.
+This happens because repeated loading can initiate
+microscopic cracks, which gradually propagate
+until the remaining material can no longer
+support the applied load.
 
+IMPORTANT:
 
+A machine component that safely withstands a
+single application of a load may eventually fail
+when the same load is applied repeatedly.
 
-Stage 3: Occurs during final cycle when the remaining material cannot support the loads  resulting in sudden fast fracture. The fracture can be brittle , ductile or combination of both.
+------------------------------------------------------------
+3. STATIC FAILURE VS FATIGUE FAILURE
+------------------------------------------------------------
 
+STATIC FAILURE:
 
-NB: If beach marks exists, then possible pattern in the stage 3 fracture called Chevron lines point toward the origins of the initial cracks.
+- Generally results from a single excessive load
+  or a sustained loading condition.
 
+- Ductile materials may exhibit noticeable
+  plastic deformation before fracture.
 
-Discontinuity is a member is any thing in the member that increases stress concentration
+- Failure may be preceded by visible deformation,
+  depending on the material and loading conditions.
 
+FATIGUE FAILURE:
 
+- Results from repeated or fluctuating loading.
 
-Conditions that accelerate cracks initiation:
-1. Residual tensile stresses
-2.Elevated temperatures
-3.Temperature cycling 
-4.Corrosive environment 
-5. High frequency cycling 
+- Can occur at stresses below the material's
+  yield strength.
+
+- Often develops without noticeable macroscopic
+  plastic deformation.
+
+- May result in sudden final fracture.
+
+- Can be difficult to detect without inspection.
+
+IMPORTANT:
+
+Fatigue failure is particularly dangerous because
+cracks may grow internally or at the surface
+without obvious warning.
+
+------------------------------------------------------------
+4. FATIGUE FAILURE VS BRITTLE FRACTURE
+------------------------------------------------------------
+
+SIMILARITIES:
+
+1. Both may occur without significant necking.
+
+2. Both may produce relatively flat fracture
+   surfaces.
+
+3. Both may result in sudden fracture.
+
+4. Both may exhibit little visible plastic
+   deformation before final failure.
+
+------------------------------------------------------------
+
+DIFFERENCES:
+
+FATIGUE FAILURE:
+
+- Caused by repeated or cyclic loading.
+- Involves progressive crack initiation and growth.
+- May exhibit beach marks or fatigue striations.
+- Final fracture occurs when the remaining
+  cross-section becomes insufficient.
+
+BRITTLE FRACTURE:
+
+- May occur under a single loading event.
+- Involves little plastic deformation.
+- Crack propagation can be extremely rapid.
+- Does not necessarily require repeated loading.
+
+IMPORTANT CORRECTION:
+
+Brittle fracture generally does NOT exhibit
+significant necking.
+
+Necking is more characteristic of ductile
+tensile fracture.
+
+------------------------------------------------------------
+5. STAGES OF FATIGUE FAILURE
+------------------------------------------------------------
+
+Fatigue failure generally occurs in three stages:
+
+1. Crack Initiation
+2. Crack Propagation
+3. Final Fracture
+
+------------------------------------------------------------
+STAGE 1: CRACK INITIATION
+------------------------------------------------------------
+
+Definition:
+
+Crack initiation is the formation of one or more
+microscopic cracks within or on the surface of
+a material subjected to cyclic loading.
+
+Mechanism:
+
+Repeated loading can produce localised cyclic
+plastic deformation.
+
+This may lead to the formation of microscopic
+slip bands and small cracks.
+
+In crystalline materials, early crack growth
+may occur along crystallographic slip planes.
+
+Cracks commonly initiate at:
+
+- Surface scratches
+- Notches
+- Holes
+- Keyways
+- Sharp corners
+- Material inclusions
+- Corrosion pits
+- Other stress concentrations
+
+IMPORTANT:
+
+Fatigue cracks frequently initiate at locations
+where the local stress is higher than the
+nominal stress.
+
+------------------------------------------------------------
+STAGE 2: CRACK PROPAGATION
+------------------------------------------------------------
+
+Definition:
+
+Crack propagation is the progressive growth
+of microscopic cracks into larger cracks
+under repeated loading.
+
+As loading cycles continue:
+
+1. Microscopic cracks grow.
+
+2. Cracks may change their propagation direction.
+
+3. The effective load-bearing area decreases.
+
+4. The stress carried by the remaining material
+   increases.
+
+5. The crack continues growing towards a
+   critical size.
+
+------------------------------------------------------------
+6. FATIGUE FRACTURE SURFACE FEATURES
+------------------------------------------------------------
+
+Fatigue fracture surfaces may contain distinctive
+features that provide information about the
+crack propagation process.
+
+These include:
+
+1. Plateaus
+2. Ridges
+3. Beach Marks
+4. Fatigue Striations
+
+------------------------------------------------------------
+PLATEAUS AND RIDGES
+------------------------------------------------------------
+
+During crack propagation, the fracture surface
+may develop relatively smooth, plateau-like
+regions separated by ridges.
+
+These features may result from the growth and
+interaction of multiple crack fronts.
+
+The fracture surface is often approximately
+perpendicular to the direction of maximum
+tensile stress during the main propagation stage.
+
+------------------------------------------------------------
+BEACH MARKS (CLAMSHELL MARKS)
+------------------------------------------------------------
+
+Definition:
+
+Beach marks are visible bands or curved markings
+that may appear on fatigue fracture surfaces.
+
+They often indicate successive positions
+of the advancing crack front.
+
+Characteristics:
+
+- May appear as alternating light and dark bands.
+- Often curve around the crack initiation region.
+- May help identify the direction of crack growth.
+
+Their appearance may be influenced by:
+
+1. Changes in loading magnitude.
+2. Changes in operating conditions.
+3. Environmental exposure.
+4. Corrosion or oxidation.
+
+IMPORTANT:
+
+Beach marks are not necessarily produced
+during every loading cycle.
+
+Their absence does not rule out fatigue failure.
+
+------------------------------------------------------------
+FATIGUE STRIATIONS
+------------------------------------------------------------
+
+Definition:
+
+Fatigue striations are microscopic markings
+associated with progressive crack growth
+under cyclic loading.
+
+Unlike beach marks, fatigue striations generally
+require microscopic examination.
+
+IMPORTANT DISTINCTION:
+
+Beach Marks:
+- Macroscopic features.
+- May be visible without magnification.
+
+Fatigue Striations:
+- Microscopic features.
+- Usually require specialised examination.
+
+------------------------------------------------------------
+7. CRACK OPENING AND CLOSURE
+------------------------------------------------------------
+
+During cyclic loading, fatigue cracks may
+repeatedly open and close.
+
+This behaviour can influence:
+
+- Crack growth rate.
+- Contact between fracture surfaces.
+- Surface wear.
+- Appearance of fracture markings.
+
+Environmental conditions may also influence
+the appearance of the fracture surface.
+
+------------------------------------------------------------
+STAGE 3: FINAL FRACTURE
+------------------------------------------------------------
+
+Definition:
+
+Final fracture occurs when the remaining
+uncracked material can no longer withstand
+the applied load.
+
+At this stage:
+
+1. The crack has reached a critical size.
+
+2. The remaining load-bearing area is insufficient.
+
+3. Rapid fracture occurs.
+
+The final fracture may exhibit:
+
+- Brittle characteristics.
+- Ductile characteristics.
+- A combination of both.
+
+IMPORTANT:
+
+The final fracture may occur suddenly even
+though fatigue damage has accumulated over
+many loading cycles.
+
+------------------------------------------------------------
+8. CHEVRON MARKS
+------------------------------------------------------------
+
+Definition:
+
+Chevron marks are V-shaped or arrow-like
+features that may appear on certain
+fracture surfaces.
+
+They can provide information about the
+direction of crack propagation.
+
+The markings often point towards the
+region where fracture originated.
+
+IMPORTANT:
+
+Chevron marks are not unique to fatigue
+failure and may also occur in rapid
+brittle fracture.
+
+They should not be confused with beach marks.
+
+------------------------------------------------------------
+9. GEOMETRIC DISCONTINUITIES
+------------------------------------------------------------
+
+Definition:
+
+A geometric discontinuity is a change or
+interruption in the shape of a component.
+
+Examples:
+
+- Holes
+- Grooves
+- Notches
+- Threads
+- Keyways
+- Sharp corners
+- Sudden changes in cross-section
+
+These features may act as stress raisers.
+
+------------------------------------------------------------
+STRESS CONCENTRATION
+------------------------------------------------------------
+
+Definition:
+
+Stress concentration is the local increase
+in stress caused by geometric discontinuities
+or other material irregularities.
+
+The theoretical stress concentration factor is:
+
+      Kt = σmax/σnom
+
+where:
+
+- Kt = Theoretical stress concentration factor
+- σmax = Maximum local stress
+- σnom = Nominal stress
+
+IMPORTANT:
+
+Stress concentrations can accelerate fatigue
+crack initiation.
+
+------------------------------------------------------------
+10. FACTORS THAT ACCELERATE FATIGUE DAMAGE
+------------------------------------------------------------
+
+Several factors can reduce the fatigue life
+of machine components.
+
+------------------------------------------------------------
+1. RESIDUAL TENSILE STRESSES
+------------------------------------------------------------
+
+Residual tensile stresses may increase the
+effective tensile stress experienced by
+a component during cyclic loading.
+
+This can encourage crack initiation and growth.
+
+------------------------------------------------------------
+2. ELEVATED TEMPERATURES
+------------------------------------------------------------
+
+High operating temperatures may affect:
+
+- Material strength.
+- Microstructure.
+- Oxidation behaviour.
+- Fatigue resistance.
+
+The effect depends on the material and
+operating conditions.
+
+------------------------------------------------------------
+3. TEMPERATURE CYCLING
+------------------------------------------------------------
+
+Repeated heating and cooling can cause
+thermal expansion and contraction.
+
+When expansion or contraction is restrained,
+thermal stresses may develop.
+
+Repeated thermal stresses can contribute
+to thermal fatigue.
+
+------------------------------------------------------------
+4. CORROSIVE ENVIRONMENTS
+------------------------------------------------------------
+
+Corrosion may accelerate fatigue damage by:
+
+- Creating surface pits.
+- Producing local stress concentrations.
+- Promoting crack initiation.
+- Accelerating crack propagation.
+
+The combined action of corrosion and cyclic
+loading is called corrosion fatigue.
+
+------------------------------------------------------------
+5. LOADING FREQUENCY
+------------------------------------------------------------
+
+Loading frequency is the number of loading
+cycles applied per unit time.
+
+Frequency can influence fatigue behaviour,
+particularly when environmental effects,
+temperature changes, or time-dependent
+material behaviour are significant.
+
+IMPORTANT:
+
+Higher loading frequency does not always
+mean fewer cycles to failure.
+
+Its influence depends on the material,
+environment, and loading conditions.
+
+------------------------------------------------------------
+11. OTHER IMPORTANT FACTORS
+------------------------------------------------------------
+
+Additional factors affecting fatigue life include:
+
+1. Stress amplitude.
+2. Mean stress.
+3. Surface roughness.
+4. Component geometry.
+5. Material defects.
+6. Manufacturing processes.
+7. Residual stress distribution.
+8. Environmental conditions.
+
+------------------------------------------------------------
+12. FATIGUE DESIGN CONSIDERATIONS
+------------------------------------------------------------
+
+To improve resistance to fatigue failure:
+
+1. Minimise unnecessary stress concentrations.
+
+2. Use smooth transitions between cross-sections.
+
+3. Avoid sharp corners where possible.
+
+4. Select materials with suitable fatigue properties.
+
+5. Consider surface finish and manufacturing quality.
+
+6. Account for cyclic stresses during design.
+
+7. Consider environmental and thermal effects.
+
+8. Establish appropriate inspection and
+   maintenance procedures.
+
+------------------------------------------------------------
+13. KEY CONCEPTS
+------------------------------------------------------------
+
+Fatigue Failure:
+   Progressive damage caused by repeated loading.
+
+Crack Initiation:
+   Formation of microscopic cracks.
+
+Crack Propagation:
+   Progressive growth of existing cracks.
+
+Final Fracture:
+   Rapid failure of the remaining load-bearing area.
+
+Beach Marks:
+   Macroscopic markings associated with
+   successive crack-front positions.
+
+Fatigue Striations:
+   Microscopic markings associated with
+   cyclic crack growth.
+
+Stress Concentration:
+   Local increase in stress near discontinu

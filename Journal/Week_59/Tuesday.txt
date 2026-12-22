@@ -1,5 +1,59 @@
 Journal Entry – December 22, 2026
-Week59, Day 2
+Week59Journal Entry – December 22, 2026 | Week 59, Day 2
+==================================================
+
+PROJECTS
+--------------------------------------------------
+Project:
+- Reverse Engineering a Three-Phase Induction Motor
+
+Work Completed:
+- Studied the introduction to Fatigue Failure
+
+Key Takeaways:
+1. Fatigue failure occurs when a material experiences
+   repeated or fluctuating stresses over time.
+
+2. A component may experience fatigue failure even
+   when the applied stresses are below its static
+   yield strength.
+
+3. Understanding fatigue is essential when designing
+   rotating machine components such as shafts.
+
+Next Step:
+- Continue studying fatigue failure and its
+  applications in machine design.
+
+Time Spent:
+- 45 minutes
+
+--------------------------------------------------
+
+PROFESSIONAL DEVELOPMENT
+--------------------------------------------------
+Activity:
+- Worked at Palate Foods Ghana
+
+Outcomes:
+- Diagnosed and resolved leakage problems in milk
+  and VFFS (Poki) machines.
+
+Lessons Learned:
+- Several factors can contribute to leakage problems
+  in VFFS (Poki) machines, including:
+
+  1. Incorrect sensor sensitivity settings.
+  2. Excessively high or low sealing temperatures.
+  3. Misalignment of cutting blades.
+  4. Excessive tension in the film-pulling mechanism.
+
+- Effective troubleshooting requires examining
+  multiple possible causes rather than assuming
+  that every leakage problem has the same origin.
+
+==================================================
+ Day 2
 
 PROJECTS
 Project: Three Phase Induction Motor
