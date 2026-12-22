@@ -1,0 +1,13 @@
+1. aseembly language :Programming language that functions as a more human-readable  machine language.
+
+2. Register :Fast memory lacoation that are part of the CPU.
+
+3. Assembler translate assembly languahe toachine langiage.
+
+
+4. Compiler: A program ( or collection of programs) that reads the source code of one language ( usually a high level) and translate  it into another language ( usually anlow level language)
+
+5.Interpreter: A program that directly executes the instructions in the source code without requiring them to be compiled first.
+
+
+6. A program is called cross paltform if it csn run on multiple platforms.
