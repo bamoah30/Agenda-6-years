@@ -1,13 +1,13 @@
-Journal Entry – December 23, 2026
+Journal Entry - December 23, 2026
 Week 59, Day 3
 
 PROJECTS
 Project: Three Phase Induction Motor
 
-Work Completed: Obtained  a faulty motor from my supervisor
+Work Completed: Obtained a faulty motor from my supervisor
 
 Blockers / Next Steps:
-Disassembly it and  take measurement
+Disassemble it and take measurements
 
 PROFESSIONAL DEVELOPMENT
 Activity: Worked at Palate Foods
@@ -15,34 +15,29 @@ Activity: Worked at Palate Foods
 Outcome:
 1. Changed power
 2. Fixed rolls for poki and milk machines
-3. Solved leakahe problems in poki machine 
+3. Solved leakage problems in poki machine
 
-Lesson :
-Changing power folows a chronological order:
-1.Off the boiler and water treatement machines.
-2. Off milk, poki and cup machines. 
+Lesson:
+Changing power follows a chronological order:
+1. Off the boiler and water treatment machines.
+2. Off milk, poki and cup machines.
 3. Off the compressor and the cooling machines
-4. Off the breakers ur all the machines
+4. Off the breakers of all the machines
 5. Change power.
 6. Do the reverse of step 4 to 1
 
-
 REFLECTION
 Challenges:
-1. My block for learning Modern Robotics was overtakened by my codokg lessons and irrisitible desire to reply whatsapp messages.
+1. My block for learning Modern Robotics was overtaken by my coding lessons and irresistible desire to reply WhatsApp messages.
 
-2. My three phase induction motor had no proper roadmap and deliverables. I was repeating th happit of learnon punch of concept and then et ot as to  how to go blit tje mdn design phase.
+2. My three phase induction motor had no proper roadmap and deliverables. I was repeating the habit of learning a bunch of concepts and then getting stuck as to how to go about the design phase.
 
 Solutions / Adjustments:
-- Do away with  all ditractions when about to learn and switch learning alarm goes postpondong the remaining.
+1. Do away with all distractions when about to learn and switch learning alarm goes postponing the remaining.
 
-2. Re-analye my approach and develop a new strategy of attack.
+2. Re-analyze my approach and develop a new strategy of attack.
 
-Tomorrow’s Focus:
-1.Continue Shigle Chapter 6
-2. Continue cpp
-3. Start Ch4 of modern robotics
-
-
-
-
+Tomorrow's Focus:
+1. Continue Shigle Chapter 6
+2. Continue C++
+3. Start Ch4 of Modern Robotics
