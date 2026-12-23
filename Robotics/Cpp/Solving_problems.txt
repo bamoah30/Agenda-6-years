@@ -1,22 +1,23 @@
-1. Define the problem 
+STEPS IN PROGRAM DEVELOPMENT
+
+1. Define the problem
 2. Design the solution
-3. Write a program that implement the solution
-4.Compile the program
-5. Link object files 
-6.Test program
-7.Debug
+3. Write a program that implements the solution
+4. Compile the program
+5. Link object files
+6. Test program
+7. Debug
 
 Note:
--A bug is any kind of programming error that prevents the program from operating correctly
-- In c++, a common standard is to name the first/primary file main.cpp
--an object file: is the file produced after compilation. The usually end with .o or .obj, example name.o or name.obj
--Library files: Collection of pre-compiled code ( object code) that have been " packaged up" for reuse in other programs.
--Building : Full process of converting source code files into an executable that can run.
--Build: The product from building 
--IDE ( integrated Development Environment): A piece of software designed to make it easy to develop, build , and debug your program.
+- A bug is any kind of programming error that prevents the program from operating correctly
+- In C++, a common standard is to name the first/primary file main.cpp
+- An object file: is the file produced after compilation. They usually end with .o or .obj, example name.o or name.obj
+- Library files: Collection of pre-compiled code (object code) that have been "packaged up" for reuse in other programs.
+- Building: Full process of converting source code files into an executable that can run.
+- Build: The product from building
+- IDE (Integrated Development Environment): A piece of software designed to make it easy to develop, build, and debug your program.
 
-Examples of c++ compilers :
-1. GCC/G+++
-2. clang ++8,
-3.Visual Studio 2017 15.7
-
+Examples of C++ compilers:
+1. GCC/G++
+2. Clang++
+3. Visual Studio 2017 15.7
