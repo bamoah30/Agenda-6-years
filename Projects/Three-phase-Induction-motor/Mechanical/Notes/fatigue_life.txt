@@ -1,20 +1,16 @@
 Major fatigue life methods used in design and analysis:
-1.Stress-life method
+1. Stress-life method
 2. The strain-life method
-3.Linear-elastic fracture mechanics method
+3. Linear-elastic fracture mechanics method
 
+NB: These methods attempt to predict the life in number of cycles to failure, N, for a specific level of loading.
 
-NB: These methods attempts to predict the lofe in number of cycles to failure, N for a specific level of loading.
-
-1<= N<=10³ ( low cycle failure)
-N>= 10³      ( high cycle failure)
-
+1 <= N <= 10^3 (low-cycle failure)
+N >= 10^3 (high-cycle failure)
 
 NB:
-1. The stress -life cycle method is the least accurate especially for low cycle loading but represents high-cycle applications adequately.
+1. The stress-life method is the least accurate, especially for low-cycle loading, but represents high-cycle applications adequately.
 
+2. The strain-life method involves more detailed analysis of the plastic deformation of localised regions where the stresses and strains are considered for life estimates.
 
-2. The strain life method involves more detailed analysis of the plastic deformation of localised regions where the stresses and strain are considered for life estimates.
-
-
-3. The fracture method assumes fracture has occured and it's detected
+3. The fracture mechanics method assumes a fracture has occurred and it is detected.

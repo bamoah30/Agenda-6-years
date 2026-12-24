@@ -1,4 +1,3 @@
--Engineers use science to solve their problems if the science is available. But available or not , the problem must be solved , and whatever form the solution takes under these conditions is called engineering.
+- Engineers use science to solve their problems if the science is available. But available or not, the problem must be solved, and whatever form the solution takes under these conditions is called engineering.
 
-
--Conduct test program on the material to be employed in design and manufacturing. This is necessary to guard against fatigue failure.
+- Conduct a test program on the material to be employed in design and manufacturing. This is necessary to guard against fatigue failure.
