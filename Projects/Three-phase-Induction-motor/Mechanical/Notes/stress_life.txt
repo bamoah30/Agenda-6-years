@@ -1,0 +1,17 @@
+1.The member is first subjected  stress below the material's ultimate strength and the numbet of cycle taken before failure is recorded as N. Sf for the stress.
+
+2.The second test: the stress is reduced and number of cycle required before failure are counted and recorded.
+
+3. The test is repeated a number of times with each time a reduced stress, Sf and counted N.
+
+4. The result is plotted on a semi-log paper or log-log paper as S-N diagram.
+
+NB: 1. For ferrous metals and alloys, after sometime, the graph becomes horizontal.
+
+2. The ordinate of the diagram is called fatigue Strength, Sf: which alwaus goes with N.
+ 
+3. Steel have endurance limit but non-ferrous metals and alloys do not have endurance limits.
+
+
+Endurance limit is the stress below  which any stress applied on the material does not cause fatigue failure.
+Endurance limit = fatigue limit.
