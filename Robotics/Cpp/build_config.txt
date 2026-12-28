@@ -1,0 +1,5 @@
+-A build configuration = build target is a collection of projects settings that determines how your IDE  will build your project.
+
+IDE provides two build configurations :
+1. Debug configuration: No optimazation and used for devloping your program.
+2. Release configuration: No debug added and optimazation on. Mostly for consumers.

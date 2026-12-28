@@ -25,4 +25,7 @@ Se' = Rotary-beam test specimen endurance limit.
 Se = Endurance Limit at the critical location of machine part in the geometry and condition of use .
 
 NB: When endurance tests of parts are not available, estimations are made by applying Marin Factors endurance limit.
- Marin Factors are ka - kf ( in the above equation)
+
+ Marin Factors are the  ka - kf ( in the above equation)
+
+ And theor values can be deyeome by following some equation amd conditions. pleaee refer to Shigley's Mechanical design Chapter 6, section 9 for more details.
