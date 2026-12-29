@@ -1,0 +1,13 @@
+Cooments are programmer-readable notes thar are inserted directly into the source code.
+
+In c++:
+"//" for singloe line comment
+"/*      */"" for multi-line comments.
+
+How to use comments.
+1. At the library, function or program level, use comment describe the "what "of the code.
+2. Inside the library, function or program level, use comment tk describe the "how " of the code.
+3. At the satement level, comments are used to describe the "why" of the code.
+
+
+NB : Comments  should be written in a way that someone who has no idea what the program does will be able to read or understand.

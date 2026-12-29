@@ -1,0 +1,58 @@
+
+Journal Entry – December 29, 2027
+Week 60, Day 2
+
+
+ROBOTICS ROADMAP
+Topic Studied: C++
+
+Progress: learnt comments in cpp and  good way to comment
+
+Next Step: read chapter 1.3 onwards
+
+Key Takeaway (optional):
+-Comments the the charscter level should describe the why; at the program or function level, the what; and inside the function or the prgoram, the how.
+
+
+Time Spent: 45 mins
+
+
+
+PROJECTS
+Project: Three Phase Induction Motor
+
+Work Completed:
+- Read fatigue failure
+- Re-strategise on how I'm going to approach the project.
+
+ Next Steps:
+- Torsional strength in flactuating fatigue stresses.
+
+
+Time Spent:
+1 hr
+
+
+PROFESSIONAL DEVELOPMENT
+Activity:  Worked at Palate Foods
+
+Outcome:
+-Single handedly changed power.
+-Solved leakages problems in a poki machine.
+
+
+
+
+REFLECTION
+Challenges:  Hallucinating due to lack of enough sleep
+
+Adjustments:
+- Rescheduled  Modern Robotics in my daily rountine to make enough time for sleep.
+
+Tomorrow’s Focus:
+1. Work at Palate
+2. Continue Shigley before work and C++ after work.
+
+
+
+

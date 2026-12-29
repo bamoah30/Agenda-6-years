@@ -9,3 +9,5 @@
 5. Turn your warning levels up, especially while you are learning. The additional diagnostic information may help in identifying programming mistakes that can cause your program to malfunction.
 
 6. Enable "Treat warnings as errors". This will force you to resolve all issues causing warnings.
+
+7.Comment your code as if speaking to someone who has no idea what the code does.
