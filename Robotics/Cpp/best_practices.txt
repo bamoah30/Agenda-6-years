@@ -1,16 +1,11 @@
-1. Use debug build configuration when developing your program.
+1. Use the Debug build configuration when developing your program.
 
+2. When you are ready to release your executable to others, or want to test performance, use the Release build configuration.
 
-2.When you are ready to release your executable to others, or want to test performance , use the release build configuration.
+3. Disable compiler extensions to ensure your program (and coding practices) remain compliant with C++ standards and will work on any system.
 
+4. Don't let warnings pile up. Resolve them as you encounter them (as if they were errors). Otherwise, a warning about a serious issue may be lost amongst warnings about non-serious issues.
 
-3.Disable compiler extensions to ensure your program ( and codong practices) remain compliant with c++ standards and will work on ant system.
+5. Turn your warning levels up, especially while you are learning. The additional diagnostic information may help in identifying programming mistakes that can cause your program to malfunction.
 
-
-4. Don't let warnong pile up. Resolve them as you encounter them ( as of they were errors). Otherwise a warning about a serious issue may be lost amongst warnings about non-serious issues.
-
-
-5.Turn your warning levels up, especially while you are learning. The additional diagnostic information may help in identifying programming mistakes that can cause your program to malfunction.
-
-
-6.Enable "Treat warnings as errors". This will force ypu to resolve all issues causing warnings.
+6. Enable "Treat warnings as errors". This will force you to resolve all issues causing warnings.

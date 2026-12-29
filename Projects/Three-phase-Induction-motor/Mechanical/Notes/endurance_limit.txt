@@ -1,31 +1,27 @@
--The endurance limit refers to the stress below which the machine component does not fail of fracture.
+- The endurance limit refers to the stress level below which a machine component will not fail by fatigue fracture, even after a very large number of load cycles.
 
-Stress testing is preferred to strain testing for endurance limit.
+Stress-controlled testing is preferred to strain-controlled testing for determining the endurance limit.
 
-Question worth to investigate:
-1. What is stress testing and how do we perform it?
-2. What is strain testing ahdn how do we perform it?
-3. In which cases are one more preferable than the other?.
-
+Questions worth investigating:
+1. What is stress-controlled testing, and how is it performed?
+2. What is strain-controlled testing, and how is it performed?
+3. In which cases is one more preferable than the other?
 
 Note:
 It is unrealistic to expect the endurance limit of a mechanical or structural member to match the values obtained in the laboratory.
 
+Se = ka kb kc kd ke kf Se'
 
-Se= kakbkckdkekfSe'
-
-Where :
+Where:
 ka = Surface condition modification factor
 kb = Size modification factor
 kc = Load modification factor
 kd = Temperature modification factor
 ke = Reliability factor
-kf = miscellaneous effects modification factor.
-Se' = Rotary-beam test specimen endurance limit.
-Se = Endurance Limit at the critical location of machine part in the geometry and condition of use .
+kf = Miscellaneous-effects modification factor
+Se' = Endurance limit of the rotary-beam test specimen
+Se = Endurance limit at the critical location of the machine part, in its actual geometry and conditions of use
 
-NB: When endurance tests of parts are not available, estimations are made by applying Marin Factors endurance limit.
+NB: When endurance test results for actual parts are not available, estimations are made by applying the Marin factors to the endurance limit.
 
- Marin Factors are the  ka - kf ( in the above equation)
-
- And theor values can be deyeome by following some equation amd conditions. pleaee refer to Shigley's Mechanical design Chapter 6, section 9 for more details.
+The Marin factors are ka to kf in the equation above, and their values can be determined using certain equations and conditions. Please refer to Shigley's Mechanical Engineering Design, Chapter 6, Section 9, for more details.
