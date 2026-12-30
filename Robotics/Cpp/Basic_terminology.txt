@@ -97,6 +97,16 @@ machine-language instructions that a particular
 CPU architecture can understand and execute.
 
 
+13. Data 
+Any information that can be moved processed , or stored by a computer.
+
+
+NOTES:
+1.A single piece of data is called value.
+2. An object represents a region of storage ( RAM or CPU register) that can hold value.
+3. Instantiation is the process wjere by a value is being created ( allocated) and initialized.
+
+
 ==================================================
 IMPORTANT CONCEPT: MACHINE LANGUAGE
 AND CPU COMPATIBILITY
@@ -154,6 +164,8 @@ that architecture follow.
 Different CPU models can implement the same ISA,
 allowing them to execute compatible
 machine-language programs.
+
+
 
 
 ==================================================

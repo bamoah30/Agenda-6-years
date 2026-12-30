@@ -1,0 +1,39 @@
+Journal Entry – December 30, 2026
+Week 60, Day 3
+
+
+ROBOTICS ROADMAP
+Topic Studied: C++ : Introduction to objects and variables
+
+Progress: Done with 1.4
+
+Next Step: Read 1.5
+
+Key Takeaway (optional):
+1. Objects are storage or memory allocations that hold values.
+2. Variables are obkect with names.
+
+Time Spent: 30 mins 
+
+
+
+
+PROFESSIONAL DEVELOPMENT
+Activity: Worked at Palate Foods
+
+Outcome:
+- Solved leakage problems in automatic liquid packaging machines.
+- Successfully changed power
+
+Lesson :
+- Before machime break down, there are symptoms, especially, their sound of operation changes.
+
+
+Tomorrow’s Focus:
+1. C++
+2. Shigley 
+3. Work: figure out how electricity is circulated within the plant.
+
+
+
+
